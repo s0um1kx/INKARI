@@ -3,7 +3,9 @@
    Language-aware guideline sheets & primary alphabet pipeline.
    ========================================================================== */
 
-document.addEventListener("DOMContentLoaded", () => {
+import { compileFontInBrowser } from "./pipeline/client.js";
+
+function initInkariApp() {
   const $ = (s) => document.querySelector(s);
   const $$ = (s) => document.querySelectorAll(s);
 
@@ -127,9 +129,11 @@ document.addEventListener("DOMContentLoaded", () => {
   let currentScript = 'en';
   let activeUploadId = null;
   let activeSelectedFile = null;
+  let activeFontBytes = null;
+  let activeFontFormat = 'ttf';
+  let activeFontBlobUrl = null;
+  let remoteShareId = null;
   let currentLoadedFontFamily = null;
-  let isSimulating = false;
-  let progressTimer = null;
   let skippedBlankGlyphs = new Set();
   let toastTimer = null;
 
@@ -587,82 +591,57 @@ document.addEventListener("DOMContentLoaded", () => {
     if (monitorProgressbar) monitorProgressbar.setAttribute('aria-valuenow', percent);
   }
 
-  function startProgressPulse() {
-    isSimulating = true;
-    let current = 0;
-    const steps = [
-      { percent: 18, text: "Reading sheet and removing photo metadata...", duration: 600 },
-      { percent: 36, text: "Straightening and cropping page...", duration: 750 },
-      { percent: 58, text: "Isolating character boxes...", duration: 750 },
-      { percent: 78, text: "Tracing ink strokes into vector curves...", duration: 950 },
-      { percent: 92, text: "Finalizing font file...", duration: 1100 }
-    ];
-
-    function runStep() {
-      if (!isSimulating) return;
-      if (current < steps.length) {
-        const s = steps[current];
-        updateProgressState(s.percent, current + 1, steps.length, s.text);
-        current++;
-        if (current < steps.length) {
-          progressTimer = setTimeout(runStep, s.duration);
-        } else {
-          // Server compilation hold: subtle pulse at 92-95%
-          const holdTexts = [
-            "Tracing ink strokes into vector curves...",
-            "Refining character outlines...",
-            "Calculating character widths and spacing...",
-            "Finishing installable font..."
-          ];
-          let holdIdx = 0;
-          function holdPulse() {
-            if (!isSimulating) return;
-            updateProgressState(95, 5, 5, holdTexts[holdIdx % holdTexts.length]);
-            holdIdx++;
-            progressTimer = setTimeout(holdPulse, 1200);
-          }
-          progressTimer = setTimeout(holdPulse, 1100);
-        }
-      }
-    }
-    runStep();
-  }
-
-  function stopProgressPulse() {
-    isSimulating = false;
-    if (progressTimer) {
-      clearTimeout(progressTimer);
-      progressTimer = null;
-    }
-  }
-
   function getApiBase() {
-    if (window.location.protocol === 'file:') return 'http://127.0.0.1:8000';
-    const isLocal = ['localhost', '127.0.0.1'].includes(window.location.hostname);
-    if (isLocal && window.location.port && window.location.port !== '8000') return 'http://127.0.0.1:8000';
+    if (window.location.protocol === 'file:') return 'http://127.0.0.1:8787';
     return '';
   }
 
-  async function loadStudioFont(id) {
+  async function publishCurrentFont() {
+    if (remoteShareId) return remoteShareId;
+    if (!activeFontBytes || !activeFontBytes.byteLength) {
+      throw new Error('Compile a font first to generate a share link.');
+    }
+    const res = await fetch(`${getApiBase()}/api/fonts`, {
+      method: 'POST',
+      headers: { 'Content-Type': activeFontFormat === 'otf' ? 'font/otf' : 'font/ttf' },
+      body: activeFontBytes,
+    });
+    if (!res.ok) {
+      const errData = await res.json().catch(() => ({}));
+      throw new Error(errData.detail || `Could not publish shared link (HTTP ${res.status}).`);
+    }
+    const data = await res.json();
+    remoteShareId = data.id;
+    activeUploadId = data.id;
+    if (window.history && window.history.replaceState) {
+      history.replaceState({ view: 'studio', font: data.id }, '', `#font=${data.id}`);
+    }
+    return data.id;
+  }
+
+  async function loadStudioFontFromSource(family, source) {
     if (previewNote) previewNote.hidden = true;
     try {
-      const family = `INKARI-${id}`;
-      const apiBase = getApiBase();
-      const face = new FontFace(family, `url(${apiBase}/download-font/${id}?inline=true)`);
+      const face = new FontFace(family, source);
       await face.load();
       document.fonts.add(face);
       currentLoadedFontFamily = family;
-      const fallbackFont = currentScript === 'en' 
-        ? "'INKARI', 'Kalam', cursive" 
+      const fallbackFont = currentScript === 'en'
+        ? "'INKARI', 'Kalam', cursive"
         : (currentScript === 'hi' ? "'INKARI Hindi', 'Tiro Devanagari Hindi', 'Kalam', serif" : "'INKARI Bangla', 'Tiro Bangla', serif");
       if (previewText) previewText.style.fontFamily = `"${family}", ${fallbackFont}`;
       applyStudioSize();
     } catch (err) {
       if (previewNote) {
-        previewNote.textContent = 'Webfont preview could not load inline, but your font files are ready to download below.';
+        previewNote.textContent = 'Webfont preview could not load inline, but your font file is ready to download below.';
         previewNote.hidden = false;
       }
     }
+  }
+
+  async function loadStudioFont(id) {
+    const apiBase = getApiBase();
+    await loadStudioFontFromSource(`INKARI-${id}`, `url(${apiBase}/download-font/${id}?inline=true)`);
   }
 
   function applyStudioSize() {
@@ -965,13 +944,19 @@ document.addEventListener("DOMContentLoaded", () => {
   async function loadSharedFont(id) {
     if (!id) return;
     activeUploadId = id;
+    remoteShareId = id;
+    activeFontBytes = null;
     switchView('studio', false);
     setStudioStage('workbench');
     if (studioEmptyState) studioEmptyState.hidden = true;
     if (studioProcessingState) studioProcessingState.hidden = true;
     if (stepResult) stepResult.hidden = false;
     const apiBase = getApiBase();
-    if (downloadFontLink) downloadFontLink.href = `${apiBase}/download-font/${id}`;
+    if (downloadFontLink) {
+      downloadFontLink.href = `${apiBase}/download-font/${id}`;
+      downloadFontLink.setAttribute('download', `inkari-${id}.ttf`);
+      downloadFontLink.textContent = 'Download Font (.ttf)';
+    }
     if (previewText) {
       if (currentScript === 'en') {
         previewText.value = 'The quick brown fox jumps over the lazy dog. 12345';
@@ -1069,7 +1054,7 @@ document.addEventListener("DOMContentLoaded", () => {
     legalCheckbox.addEventListener('change', updateCompileButtonState);
   }
 
-  // Font Compilation Handler
+  // Font Compilation Handler (runs locally in Web Worker, zero cold start)
   if (btnCompile) {
     btnCompile.addEventListener('click', async () => {
       const fileToUpload = activeSelectedFile || (fileInput ? fileInput.files[0] : null);
@@ -1088,57 +1073,40 @@ document.addEventListener("DOMContentLoaded", () => {
       if (studioProcessingState) studioProcessingState.hidden = false;
       if (stepResult) stepResult.hidden = true;
 
-      startProgressPulse();
-
-      const controller = new AbortController();
-      const timeoutId = setTimeout(() => controller.abort(), 45000);
-
       try {
-        const apiBase = getApiBase();
-        const formData = new FormData();
-        formData.append('file', fileToUpload);
-
-        const ingestRes = await fetch(`${apiBase}/ingest`, {
-          method: 'POST',
-          body: formData,
-          signal: controller.signal
+        const genData = await compileFontInBrowser(fileToUpload, {
+          script: currentScript,
+          consent: true,
+          onProgress: (p) => updateProgressState(p.percent, p.step, p.total, p.message),
         });
 
-        if (!ingestRes.ok) {
-          const errData = await ingestRes.json().catch(() => ({}));
-          throw new Error(errData.detail || `Upload failed with HTTP ${ingestRes.status}`);
-        }
-
-        const { id } = await ingestRes.json();
-        activeUploadId = id;
-
-        const genRes = await fetch(`${apiBase}/generate/${id}?script=${currentScript}`, {
-          method: 'POST',
-          signal: controller.signal
-        });
-
-        if (!genRes.ok) {
-          const errData = await genRes.json().catch(() => ({}));
-          throw new Error(errData.detail || `Vector tracing & compilation failed.`);
-        }
-
-        clearTimeout(timeoutId);
-
-        const genData = await genRes.json();
-        stopProgressPulse();
         updateProgressState(100, 5, 5, "Font ready!");
         if (genData.script && genData.script !== currentScript) {
           setScript(genData.script);
         }
-        skippedBlankGlyphs = new Set(genData.skipped_blank || []);
+
+        if (activeFontBlobUrl) {
+          URL.revokeObjectURL(activeFontBlobUrl);
+        }
+        activeFontBytes = genData.bytes;
+        activeFontFormat = genData.format || 'ttf';
+        remoteShareId = null;
+        activeUploadId = null;
+        const blob = new Blob([activeFontBytes], { type: genData.mimeType || 'font/ttf' });
+        activeFontBlobUrl = URL.createObjectURL(blob);
+        skippedBlankGlyphs = new Set(genData.skippedBlank || []);
 
         setTimeout(() => {
           if (stepProgress) stepProgress.hidden = true;
           if (studioProcessingState) studioProcessingState.hidden = true;
           if (stepResult) stepResult.hidden = false;
-        }, 350);
+        }, 200);
 
-        if (downloadFontLink) downloadFontLink.href = `${apiBase}/download-font/${id}`;
+        if (downloadFontLink) {
+          downloadFontLink.href = activeFontBlobUrl;
+          downloadFontLink.setAttribute('download', `inkari-${genData.script}.${activeFontFormat}`);
+          downloadFontLink.textContent = `Download Font (.${activeFontFormat})`;
+        }
 
         if (previewText) {
           if (currentScript === 'en') {
@@ -1156,33 +1124,22 @@ document.addEventListener("DOMContentLoaded", () => {
             previewNote.hidden = false;
           }
           showToast(`Note: ${genData.warnings[0]}`);
-        } else if (genData.skipped_blank && genData.skipped_blank.length > 0) {
+        } else if (genData.skippedBlank && genData.skippedBlank.length > 0) {
           if (previewNote) {
-            previewNote.textContent = `${genData.skipped_blank.length} empty cells were omitted from the font.`;
+            previewNote.textContent = `${genData.skippedBlank.length} empty cells were omitted from the font.`;
             previewNote.hidden = false;
           }
         }
 
-        await loadStudioFont(id);
+        const localFamily = `INKARI-local-${Date.now()}`;
+        await loadStudioFontFromSource(localFamily, activeFontBytes);
         renderStudioGlyphMatrix();
-        if (window.history && window.history.replaceState) {
-          history.replaceState({ view: 'studio', font: id }, '', `#font=${id}`);
-        }
       } catch (err) {
-        clearTimeout(timeoutId);
-        stopProgressPulse();
         if (stepProgress) stepProgress.hidden = true;
         if (studioProcessingState) studioProcessingState.hidden = true;
         if (studioEmptyState) studioEmptyState.hidden = false;
 
-        let errorMsg = err.message || 'Processing failed.';
-        if (err.name === 'AbortError') {
-          errorMsg = 'Request timed out after 45 seconds. The server may be busy or the image took too long to process.';
-        } else if (err.message && (err.message.includes('Failed to fetch') || err.message.includes('NetworkError'))) {
-          errorMsg = 'Cannot connect to the INKARI backend server at http://127.0.0.1:8000. Please ensure the backend server is running.';
-        }
-
-        lastPipelineError = errorMsg;
+        lastPipelineError = (err && err.message) || 'Processing failed.';
         const shouldReport = confirm(`Processing notice:\n\n${lastPipelineError}\n\nWould you like to report this issue to help fix it?`);
         if (shouldReport) {
           openFeedbackModal('bug', lastPipelineError);
@@ -1196,17 +1153,27 @@ document.addEventListener("DOMContentLoaded", () => {
   // Specimen preview font size
   if (previewSize) previewSize.addEventListener('input', applyStudioSize);
 
-  // CSS snippet copy button (absolute origin URL for external code & coding agents)
+  // CSS snippet copy button (publishes compact font to Workers KV on demand for external URLs)
   if (btnCopyCss) {
-    btnCopyCss.addEventListener('click', () => {
-      const family = currentLoadedFontFamily || (activeUploadId ? `INKARI-${activeUploadId}` : 'INKARI-Personal');
-      const fontUrl = activeUploadId
-        ? `${window.location.origin}/download-font/${activeUploadId}`
+    btnCopyCss.addEventListener('click', async () => {
+      let id = remoteShareId || activeUploadId;
+      if (!id && activeFontBytes) {
+        try {
+          showToast('Publishing shareable webfont URL...');
+          id = await publishCurrentFont();
+        } catch (err) {
+          showToast(err.message || 'Could not publish font URL.');
+        }
+      }
+      const family = currentLoadedFontFamily || (id ? `INKARI-${id}` : 'INKARI-Personal');
+      const fmtHint = activeFontFormat === 'otf' ? 'opentype' : 'truetype';
+      const fontUrl = id
+        ? `${window.location.origin}/download-font/${id}`
         : `${window.location.origin}/download-font/demo`;
       const fallback = currentScript === 'en'
         ? 'Kalam, cursive'
         : (currentScript === 'hi' ? "'Tiro Devanagari Hindi', 'Kalam', serif" : "'Tiro Bangla', serif");
-      const snippet = `/* INKARI Handwriting Web Font */\n@font-face {\n  font-family: "${family}";\n  src: url("${fontUrl}") format("opentype");\n  font-display: swap;\n}\n\nbody, .handwriting {\n  font-family: "${family}", ${fallback};\n}`;
+      const snippet = `/* INKARI Handwriting Web Font */\n@font-face {\n  font-family: "${family}";\n  src: url("${fontUrl}") format("${fmtHint}");\n  font-display: swap;\n}\n\nbody, .handwriting {\n  font-family: "${family}", ${fallback};\n}`;
 
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(snippet).then(() => {
@@ -1220,23 +1187,31 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
-  // Share link copy button
+  // Share link copy button (uploads only compiled ~16 KB font to Workers KV when clicked)
   if (btnShareFont) {
     btnShareFont.addEventListener('click', async () => {
-      if (!activeUploadId) {
+      if (!remoteShareId && !activeFontBytes) {
         showToast('Compile a font first to generate a share link.');
         return;
       }
-      const shareUrl = `${window.location.origin}${window.location.pathname}#font=${activeUploadId}`;
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        try {
-          await navigator.clipboard.writeText(shareUrl);
-          showToast('Shareable font link copied to clipboard!');
-        } catch {
+      try {
+        btnShareFont.disabled = true;
+        const id = remoteShareId || (await publishCurrentFont());
+        const shareUrl = `${window.location.origin}${window.location.pathname}#font=${id}`;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          try {
+            await navigator.clipboard.writeText(shareUrl);
+            showToast('Shareable font link copied (stored 30 days).');
+          } catch {
+            prompt('Copy share link:', shareUrl);
+          }
+        } else {
           prompt('Copy share link:', shareUrl);
         }
-      } else {
-        prompt('Copy share link:', shareUrl);
+      } catch (err) {
+        showToast(err.message || 'Could not create share link.');
+      } finally {
+        btnShareFont.disabled = false;
       }
     });
   }
@@ -1295,4 +1270,10 @@ document.addEventListener("DOMContentLoaded", () => {
   setStudioStage('sheet');
   updateCompileButtonState();
   handleRoute();
-});
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initInkariApp);
+} else {
+  initInkariApp();
+}

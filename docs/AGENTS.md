@@ -28,7 +28,7 @@ The initial engineering pipeline kill-test (Milestone 1) has been successfully c
 ## 3. Format & Architecture
 
 - **Web Application:** Desktop-first with fluid, accessible mobile responsiveness. Not a native app.
-- **Stack:** FastAPI backend (`backend/app/main.py`) paired with vanilla HTML5, CSS3, and ES6 JavaScript (`frontend/`). No heavy frontend frameworks or bloated dependencies.
+- **Stack:** Unified Cloudflare Worker (`cloudflare/worker.js` + `wrangler.toml`) serving vanilla HTML5, CSS3, and ES6 JavaScript (`frontend/`) via Workers Static Assets, with an on-device Web Worker font pipeline (`frontend/pipeline/`) and Cloudflare Workers KV for optional 30-day shared fonts and feedback. `backend/app/main.py` and `backend/app/cli.py` remain as the local/CLI Python reference engine. No heavy frontend frameworks or bloated dependencies.
 - **Accountless:** No user accounts, no login walls, no registration forms, no tracking cookies.
 - **100% Free & Open Source:** Released under the MIT license with no paywalls, checkout flows, or subscription traps.
 
@@ -119,10 +119,10 @@ background:
 
 | Data Category | Retention Limit | Storage Location | Purge Mechanism |
 | :--- | :--- | :--- | :--- |
-| **Raw Uploaded Photo** | Single processing run | `uploads/{uuid}.img` | Unlinked immediately upon font compilation (max 24h on error). |
-| **Compiled Font (.otf)** | 30 days | `output/{uuid}.otf` | Auto-purged by hourly background sweep task. |
-| **Consent Record** | Single session | Request lifecycle | Purged together with the submission. |
-| **Rejected Upload Hashes** | 90 days | `output/rejected_hashes.log` | SHA-256 hashes only. No image data retained. |
+| **Raw Uploaded Photo** | Never uploaded (hosted) / single run (local CLI) | Browser memory / local `uploads/{uuid}.img` | Discarded after local compile; local CLI unlinks immediately. |
+| **Shared Font (.ttf/.otf)** | 30 days (only when user clicks Share) | Cloudflare KV `fonts/{uuid}.{ext}` | Native 30-day KV `expirationTtl`. |
+| **Consent Record** | Single session | Local browser session | Never transmitted to a server. |
+| **Feedback Record** | As needed for triage | Cloudflare KV `feedback/{date}/{uuid}.json` | SHA-256 IP prefix only; no image data retained. |
 | **Telemetry** | Indefinite | Memory / Aggregated | Strictly anonymized count metrics. |
 
 **Zero AI Model Training:** Uploaded handwriting is never used to train machine learning models — ours, a partner's, or anyone else's.

@@ -6,15 +6,15 @@ INKARI turns your handwriting into a font. That means we briefly hold something 
 
 - We never use your handwriting to train any model — ours or anyone else's. Not by default, not with an opt-out. There's no opt-in path either, because it isn't on offer.
 - We don't ask you to make an account. Which means we can't recognize you next time — and we designed the rest of this policy around that on purpose.
-- Your uploaded photo is deleted as soon as your font is generated. We're not a photo storage service.
-- Your finished font is kept for 30 days so you can download it again if you need to, then it's removed from our servers too.
+- Your handwriting photo is processed locally inside your browser Web Worker. It is never uploaded to our servers.
+- Only if you explicitly click Share Link or copy an external `@font-face` URL is your finished font stored in Cloudflare Workers KV for 30 days, then automatically expired.
 - If you want something deleted sooner, you can just ask. See below.
 
 ## What we collect, and for how long
 
-**The photo of your handwriting.** Used once — to build your font — then deleted immediately. If something goes wrong and your font can't be generated, we delete it within 24 hours regardless. We don't hold onto raw photos "just in case."
+**The photo of your handwriting.** Processed strictly on your device inside a browser Web Worker. Raw photos never cross the network and are never stored on any server.
 
-**Your generated font.** This is the actual thing you came here for, so we keep it available to download for 30 days from when it's created, in case you lose the link or need it again. After that window, it's purged from our servers. It's already yours — the font file lives on your machine the moment you download it — this is just about how long our copy sticks around.
+**Your generated font.** Compiled locally as a `.ttf` download immediately available in your browser. If you choose to click Share Link or copy an external `@font-face` URL, we upload only the compiled font binary to Cloudflare Workers KV where a 30-day TTL deletes it automatically.
 
 **The consent you give us.** When you submit your handwriting, we ask you to confirm it's actually yours to submit. That confirmation is tied to that one submission and is deleted along with it — it's not a standing record we keep about you.
 

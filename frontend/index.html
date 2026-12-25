@@ -532,7 +532,7 @@
                 </div>
                 <span class="monitor-percent" id="monitor-percent">15%</span>
               </div>
-              <h4 class="monitor-phase-text" id="progress-text">Reading sheet and removing photo metadata...</h4>
+              <h4 class="monitor-phase-text" id="progress-text">Reading sheet and keeping photo on your device...</h4>
               <div class="monitor-progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="15" id="monitor-progressbar">
                 <div class="monitor-progress-fill" id="monitor-progress-fill" style="width: 15%;"></div>
               </div>
@@ -582,7 +582,7 @@
                     <span>Share Link</span>
                   </button>
                   <a class="btn btn-primary" id="download-font" href="#" download>
-                    Download Font (.otf)
+                    Download Font (.ttf)
                   </a>
                 </div>
               </div>
@@ -723,24 +723,24 @@
               </thead>
               <tbody>
                 <tr>
-                  <td><strong>Uploaded Photo</strong></td>
-                  <td>Used once during compilation</td>
-                  <td>Deleted immediately upon font creation (max 24h on failure)</td>
+                  <td><strong>Handwriting Photo</strong></td>
+                  <td>Never uploaded</td>
+                  <td>Processed locally inside your browser Web Worker; stays on your device</td>
                 </tr>
                 <tr>
-                  <td><strong>Generated Font</strong></td>
-                  <td>30 days</td>
-                  <td>Purged permanently from server storage</td>
+                  <td><strong>Shared Font (Optional)</strong></td>
+                  <td>30 days (only if you click Share)</td>
+                  <td>Auto-expired after 30 days via Cloudflare Workers KV TTL</td>
                 </tr>
                 <tr>
                   <td><strong>Submission Consent</strong></td>
-                  <td>Single session</td>
-                  <td>Deleted together with underlying upload</td>
+                  <td>Local session only</td>
+                  <td>Checked in-browser before compilation; not stored on a server</td>
                 </tr>
                 <tr>
-                  <td><strong>Rejected Upload Hashes</strong></td>
-                  <td>90-day rolling window</td>
-                  <td>SHA-256 hash only (never the image) to spot abuse &amp; DoS attacks</td>
+                  <td><strong>Feedback Submissions</strong></td>
+                  <td>As needed for triage</td>
+                  <td>Isolated JSON note in Workers KV with hashed IP prefix (no photos)</td>
                 </tr>
               </tbody>
             </table>
@@ -797,6 +797,6 @@
   <!-- Toast Notification Pill -->
   <div id="toast" class="toast-pill" role="status" aria-live="polite" hidden></div>
 
-  <script src="script.js?v=4.8"></script>
+  <script type="module" src="script.js?v=5.0"></script>
 </body>
 </html>

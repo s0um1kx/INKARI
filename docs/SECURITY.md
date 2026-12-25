@@ -32,15 +32,14 @@ INKARI operates without user accounts or persistent identity. Because of this ar
   - `Image.MAX_IMAGE_PIXELS = 36_000_000` is set in `backend/pipeline/ingest.py`. Pillow aborts during header inspection and raises `Image.DecompressionBombError` before raster memory allocation.
   - Hard cap of `MAX_PIXEL_DIMENSION = 6000` per side is verified on opened image headers.
 
-### C. Resource Starvation & CPU Flooding
-- **Attack Vector:** Scripted botnets flooding the CPU-intensive Potrace vectorization and TrueType/OpenType compilation engine.
+### C. Edge Rate Limiting & Worker Protection (Cloudflare Production)
+- **Attack Vector:** Scripted bots flooding `/api/fonts` or `/api/feedback` on the hosted Cloudflare Worker.
 - **Implemented Mitigation:**
-  - **Sliding-Window Rate Limiting:** In-memory rate limiting per IP address:
-    - `/ingest`: max 15 requests per 60-second window.
-    - `/generate`: max 6 requests per 60-second window.
-    - Exceeding requests receive `HTTP 429 Too Many Requests`.
-  - **Reverse Proxy IP Resolution:** `get_client_ip()` correctly parses `CF-Connecting-IP`, `X-Forwarded-For`, and `X-Real-IP` behind Cloudflare, Nginx, or Caddy.
-  - **Concurrency Throttling:** `_GENERATE_SEMAPHORE = threading.BoundedSemaphore(2)` restricts concurrent font generation to 2 parallel worker threads, queuing or rejecting (`HTTP 503`) excess compilations to preserve host responsiveness.
+  - **On-Device Compilation:** Heavy image parsing and font compilation run inside the user's browser Web Worker, eliminating server CPU exhaustion and cold-start starvation completely.
+  - **GA Workers Rate Limiting Bindings (`wrangler.toml`):** Edge-local, eventually consistent 60-second limiters (`FONT_PUBLISH_LIMITER`: 6 req/60s, `FEEDBACK_LIMITER`: 5 req/60s) return `HTTP 429 Too Many Requests` when exceeded.
+  - **Font Binary Validation (`cloudflare/worker.js`):** `POST /api/fonts` accepts only `.ttf`/`.otf` binaries up to 500 KB matching `0x00010000`, `'true'`, or `'OTTO'` magic bytes.
+  - **Isolated Feedback Objects:** `POST /api/feedback` writes per-record JSON objects (`feedback/{YYYY-MM-DD}/{uuid}.json`) with SHA-256 hashed IP prefixes, avoiding lock contention on a shared file.
+- **Local Python Reference Server (`backend/app/main.py`):** Retains sliding-window per-IP limiters (15 req/min `/ingest`, 6 req/min `/generate`) and `_GENERATE_SEMAPHORE = AsyncBoundedSemaphore(2)` for local or CLI runs.
 
 ### D. Path Traversal & Injection
 - **Attack Vector:** An attacker supplies `../../` or wildcard paths in request parameters to access or delete arbitrary filesystem files.
@@ -75,9 +74,9 @@ INKARI operates without user accounts or persistent identity. Because of this ar
 
 | Data Category | Retention Limit | Storage Location | Purge Method |
 | :--- | :--- | :--- | :--- |
-| **Raw Uploaded Photo** | Single processing run | `uploads/{uuid}.img` | Unlinked immediately upon font compilation (max 24h on error). |
-| **Compiled Font (.otf/.ttf)** | 30 days | `output/{uuid}.otf` | Auto-purged by hourly background sweep task. |
-| **Abuse Tracking Hashes** | 90 days | `output/rejected_hashes.log` | SHA-256 hashes only. No image data retained. |
+| **Raw Uploaded Photo** | Never uploaded (hosted) / single run (local CLI) | Browser memory / local `uploads/{uuid}.img` | Discarded after local compile; local CLI unlinks immediately. |
+| **Shared Font (.ttf/.otf)** | 30 days (only when user clicks Share) | Cloudflare KV `fonts/{uuid}.{ext}` | Native 30-day KV `expirationTtl`. |
+| **Feedback Record** | As needed for triage | Cloudflare KV `feedback/{date}/{uuid}.json` | SHA-256 IP prefix only; no raw photo retained. |
 | **Session Analytics** | Indefinite | Memory / Aggregated | Strictly anonymized count metrics. |
 
 ---

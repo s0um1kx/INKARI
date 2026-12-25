@@ -1,0 +1,28 @@
+name = "inkari"
+main = "cloudflare/worker.js"
+compatibility_date = "2026-12-01"
+
+[assets]
+directory = "./frontend"
+binding = "ASSETS"
+html_handling = "auto-trailing-slash"
+not_found_handling = "404-page"
+
+[[kv_namespaces]]
+binding = "INKARI_KV"
+id = "6e586603f39e41b987389c7fee592487"
+
+# GA Cloudflare Workers Rate Limiting bindings (free tier, edge-local 60s window)
+[[ratelimits]]
+name = "FONT_PUBLISH_LIMITER"
+namespace_id = "2001"
+[ratelimits.simple]
+limit = 6
+period = 60
+
+[[ratelimits]]
+name = "FEEDBACK_LIMITER"
+namespace_id = "2002"
+[ratelimits.simple]
+limit = 5
+period = 60
