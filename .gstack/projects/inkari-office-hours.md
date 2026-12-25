@@ -1,4 +1,4 @@
-# Office Hours: Hatekhori (হাতে খড়ি)
+# Office Hours: INKARI
 
 **Date:** 2026-11-03  
 **Stage:** Pre-code / Validation  

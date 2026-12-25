@@ -174,7 +174,7 @@ async def lifespan(app: FastAPI):
             pass
 
 
-app = FastAPI(title="Hatekhori", version="0.1.0", lifespan=lifespan)
+app = FastAPI(title="INKARI", version="0.1.0", lifespan=lifespan)
 
 app.add_middleware(
     CORSMiddleware,
@@ -222,9 +222,9 @@ def health() -> dict:
 
 @app.get("/privacy")
 def privacy_policy() -> dict:
-    """Structured legal and privacy terms for Hatekhori (PRD §6b, docs/privacy-policy.md)."""
+    """Structured legal and privacy terms for INKARI (PRD §6b, docs/privacy-policy.md)."""
     return {
-        "product": "Hatekhori (হাতে খড়ি)",
+        "product": "INKARI",
         "model_training": "Zero. We never use your handwriting to train AI models — ours or anyone else's.",
         "identity": "No accounts, no cookies, no tracking. Capture and preview sessions are anonymous.",
         "retention": {
@@ -233,7 +233,7 @@ def privacy_policy() -> dict:
             "rejected_upload_hashes": "SHA-256 hash only (never raw photos) kept up to 90 days for abuse detection.",
         },
         "legal_warranty": "Submitting users certify they own or have permission to convert their handwriting. Signature forgery is strictly prohibited.",
-        "abuse_and_takedown_contact": "privacy@hatekhori.org",
+        "abuse_and_takedown_contact": "privacy@inkari.org",
     }
 
 
@@ -242,7 +242,7 @@ def guideline_sheet(script: str = "bn") -> Response:
     content = _get_guideline_sheet_bytes(script)
     s = script.lower()
     name = "english" if s == "en" else ("hindi" if s == "hi" else "bengali")
-    filename = f"hatekhori-{name}-sheet.png"
+    filename = f"inkari-{name}-sheet.png"
     return Response(
         content=content,
         media_type="image/png",
@@ -260,7 +260,7 @@ def guideline_sheet_bengali() -> Response:
         media_type="image/png",
         headers={
             "Cache-Control": "public, max-age=86400",
-            "Content-Disposition": 'attachment; filename="hatekhori-bengali-sheet.png"',
+            "Content-Disposition": 'attachment; filename="inkari-bengali-sheet.png"',
         },
     )
 
@@ -272,7 +272,7 @@ def guideline_sheet_hindi() -> Response:
         media_type="image/png",
         headers={
             "Cache-Control": "public, max-age=86400",
-            "Content-Disposition": 'attachment; filename="hatekhori-hindi-sheet.png"',
+            "Content-Disposition": 'attachment; filename="inkari-hindi-sheet.png"',
         },
     )
 
@@ -284,7 +284,7 @@ def guideline_sheet_english() -> Response:
         media_type="image/png",
         headers={
             "Cache-Control": "public, max-age=86400",
-            "Content-Disposition": 'attachment; filename="hatekhori-english-sheet.png"',
+            "Content-Disposition": 'attachment; filename="inkari-english-sheet.png"',
         },
     )
 
@@ -395,7 +395,7 @@ def download_font(upload_id: UUID, inline: bool = False, format: str = "otf") ->
     # without it the browser is told to save the file instead.
     headers = {}
     if not inline:
-        headers["Content-Disposition"] = f'attachment; filename="hatekhori-{upload_id}.{ext}"'
+        headers["Content-Disposition"] = f'attachment; filename="inkari-{upload_id}.{ext}"'
 
     media_type = f"font/{ext}"
     return FileResponse(font_path, media_type=media_type, headers=headers)

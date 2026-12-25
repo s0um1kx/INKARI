@@ -1,13 +1,13 @@
-# Hatekhori (হাতে খড়ি) — Product Requirements Document (PRD)
+# INKARI — Product Requirements Document (PRD)
 
 > Version: 2.5 (Final Architecture Specification)  
-> Companion Docs: `BRAND.md`, `hatekhori-brand-colors.md`, `hatekhori-layout-grid.md`, `privacy-policy.md`, `SECURITY.md`, `AGENTS.md`.
+> Companion Docs: `BRAND.md`, `inkari-brand-colors.md`, `inkari-layout-grid.md`, `privacy-policy.md`, `SECURITY.md`, `AGENTS.md`.
 
 ---
 
 ## 1. Executive Summary & Product Vision
 
-**Hatekhori** ("holding the chalk") is an open-source, web-based digital typeface atelier and handwriting preservation engine. Named after the traditional Bengali ritual where a child draws their first letter on a slate, Hatekhori turns real handwriting into an installable, ownable OpenType (`.otf`) font file.
+**INKARI** is an open-source, web-based digital typeface atelier and handwriting preservation engine that turns real handwriting into an installable, ownable OpenType (`.otf`) font file.
 
 ### Primary Objectives
 1. **Indic-First Craft:** First-class support for **Bengali (বাংলা)** and **Hindi (हिन्दी)** alongside **English (Latin)**.
@@ -19,7 +19,7 @@
 
 ## 2. Multi-Script Specifications
 
-Hatekhori standardizes character grids across three supported scripts, formatted for standard A4 paper at 100% scale with four precision corner registration fiducials.
+INKARI standardizes character grids across three supported scripts, formatted for standard A4 paper at 100% scale with four precision corner registration fiducials.
 
 | Script | Grid Dimensions | Total Cells | Included Characters |
 | :--- | :--- | :--- | :--- |
@@ -35,7 +35,7 @@ The application is structured into two primary full-width views:
 
 ### View 1: Minimal Landing Page & Typographic Showcase (`#landing-view`)
 - **Navigation (`.nav`):**
-  - Brand identity `"Hatekhori"`.
+  - Brand identity `"INKARI"`.
   - Jump links: `"How it works"`, `"Specimen"`.
   - Guideline sheet download dropdown (English 90 cells, Bengali 60 cells, Hindi 60 cells).
   - Modal action buttons: `"Feedback"`, `"Privacy & Terms"`.
@@ -44,9 +44,9 @@ The application is structured into two primary full-width views:
   - Display title in `Instrument Serif`: `"Turn your handwriting into a real font."`
   - Concise lead copy highlighting multi-script support.
   - Action buttons: `"Launch Font Studio"` primary button + `"Download Sheet"` dropdown.
-  - Looping atmospheric video card (`hatekhori-chalk.mp4`) showing chalk writing on slate.
+  - Looping atmospheric video card (`inkari-chalk.mp4`) showing chalk writing on slate.
 - **Interactive Specimen Section (`#specimen`):**
-  - Script selector tabs (`English`, `Bengali`, `Hindi`) with dynamic Active Typeface Badge (`Hatekhori Bangla`, `Hatekhori Hindi`, or `Hatekhori Latin`).
+  - Script selector tabs (`English`, `Bengali`, `Hindi`) with dynamic Active Typeface Badge (`INKARI Bangla`, `INKARI Hindi`, or `INKARI Latin`).
   - Interactive `<textarea>` populated with culturally rich sample text in the active script.
   - Two-column Matrix & Glyph Inspector: clickable character matrix paired with a magnified glyph preview (`#big`) and Unicode hex codepoint (`#cp`, e.g., `U+0985`).
   - Full Typographic Specimen Deck:
@@ -60,7 +60,7 @@ The application is structured into two primary full-width views:
 - **Fathom-Style Footer (`#main-footer`):**
   - 4-column sitemap: Navigation, Guideline Sheets, Resources, Ethics & Legal.
   - Prominent data takedown contact: `soumik.workmail@gmail.com`.
-  - Architectural giant `"Hatekhori"` wordmark.
+  - Architectural giant `"INKARI"` wordmark.
 
 ---
 
@@ -155,7 +155,7 @@ A distraction-free, two-stage creation workbench:
 
 ## 7. Business Model & Governance
 
-- **100% Free & Open Source:** Released under the MIT license on [GitHub](https://github.com/s0um1kx/Hatekhori).
+- **100% Free & Open Source:** Released under the MIT license on [GitHub](https://github.com/s0um1kx/INKARI).
 - **No Monetization Layer:** No checkout, no paid tiers, no subscription traps.
 - **Takedown & Inquiries:** Managed directly by the author via `soumik.workmail@gmail.com`.
 
@@ -164,6 +164,6 @@ A distraction-free, two-stage creation workbench:
 ## 8. Explicit Non-Goals
 
 1. **No User Accounts:** No registration, no login walls, no user database.
-2. **No Generic AI Font Generation:** Hatekhori exclusively digitizes a person's real, physical handwriting.
+2. **No Generic AI Font Generation:** INKARI exclusively digitizes a person's real, physical handwriting.
 3. **No Native App Store Wrappers:** Desktop-first, fully responsive web application.
 4. **No Feature Parity Battles with Latin-Only Utilities:** We do not build English-only companion apps (greeting card generators, quote makers, etc.). All engineering focus remains on handwriting fidelity and Indic script preservation.

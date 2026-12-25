@@ -1,12 +1,12 @@
-# Hatekhori (হাতে খড়ি) — Layout & Grid Guidelines
+# INKARI — Layout & Grid Guidelines
 
-*Companion to `hatekhori-brand-colors.md`, `PRD.md`, and `BRAND.md`. This file documents the layout architecture, responsive grid system, and component patterns for Hatekhori.*
+*Companion to `inkari-brand-colors.md`, `PRD.md`, and `BRAND.md`. This file documents the layout architecture, responsive grid system, and component patterns for INKARI.*
 
 ---
 
 ## 1. Grid Architecture
 
-Hatekhori is built desktop-first as a designer and developer tool, with a fluid, accessible responsive layout that gracefully scales down to mobile devices.
+INKARI is built desktop-first as a designer and developer tool, with a fluid, accessible responsive layout that gracefully scales down to mobile devices.
 
 ### Breakpoints & Columns
 
@@ -35,17 +35,17 @@ The landing page (`#landing-view`) serves as the introduction and live proof of 
 
 ### A. Minimal Navigation (`.nav`)
 - Fixed/sticky bar with backdrop blur (`backdrop-filter: blur(12px)`).
-- Left: Brand logo `"Hatekhori"` linking to top.
+- Left: Brand logo `"INKARI"` linking to top.
 - Center/Right: Navigation links (`#how`, `#specimen`), guideline sheet download dropdown menu, Feedback modal trigger, Privacy & Terms modal trigger.
 - Primary Action: `"Launch Studio"` button with animated hover arrow.
 
 ### B. Hero Section (`.hero`)
 - Two-column grid layout (60% content / 40% media on desktop; stacked single-column on mobile).
 - Left: Editorial headline in `Instrument Serif` (`"Turn your handwriting into a real font."`), concise lead description, and dual actions: `"Launch Font Studio"` primary button + `"Download Sheet"` dropdown.
-- Right: Atmospheric video card displaying the tactile ritual of chalk writing on slate (`hatekhori-chalk.mp4`).
+- Right: Atmospheric video card displaying the tactile ritual of chalk writing on slate (`inkari-chalk.mp4`).
 
 ### C. Interactive Specimen & Laboratory (`#specimen`)
-- **Specimen Bar:** Script selector tabs (`English (Latin)`, `Bengali (বাংলা)`, `Hindi (हिन्दी)`) with live Active Typeface Badge (`Hatekhori Bangla`, `Hatekhori Hindi`, or `Hatekhori Latin`).
+- **Specimen Bar:** Script selector tabs (`English (Latin)`, `Bengali (বাংলা)`, `Hindi (हिन्दी)`) with live Active Typeface Badge (`INKARI Bangla`, `INKARI Hindi`, or `INKARI Latin`).
 - **Live Canvas Plate:** Large interactive `<textarea>` preloaded with culturally authentic sample text in the active script, rendered in the corresponding handwritten font.
 - **Matrix & Glyph Inspector:** Two-column component pairing an interactive character cell grid with a live Inspector card displaying the magnified glyph (`#big`) and its exact Unicode codepoint (`#cp`, e.g., `U+0985`).
 - **Type Specimen Deck (3 Cards):**
@@ -63,7 +63,7 @@ The landing page (`#landing-view`) serves as the introduction and live proof of 
 
 ### F. Fathom-Style Footer (`#main-footer`)
 - 4-column sitemap grid: Navigation, Guideline Sheets, Resources (GitHub & Spec), Ethics & Legal (Privacy, Data Takedown, Contact).
-- Architectural giant `"Hatekhori"` wordmark anchored at the base with generous breathing room.
+- Architectural giant `"INKARI"` wordmark anchored at the base with generous breathing room.
 
 ---
 

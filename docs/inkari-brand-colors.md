@@ -1,14 +1,12 @@
-# Hatekhori (হাতে খড়ি) — Brand Colour & Visual Guidelines
+# INKARI — Brand Colour & Visual Guidelines
 
-*Companion to `hatekhori-layout-grid.md`, `PRD.md`, and `BRAND.md`. Locked palette and design tokens — implement these exact values across all frontend stylesheets and components.*
+*Companion to `inkari-layout-grid.md`, `PRD.md`, and `BRAND.md`. Locked palette and design tokens — implement these exact values across all frontend stylesheets and components.*
 
 ---
 
 ## 1. The Design Philosophy: Chalk, Slate, and Paper
 
-Hatekhori ("holding the chalk") is rooted in the traditional ritual marking a child's first step into literacy — drawing their very first letter with white chalk on a slate stone.
-
-The brand's visual identity reflects this tactile, cultural origin:
+INKARI's visual identity draws from the tactile contrast of white chalk on slate and ink on paper:
 - **No artificial AI gradients** or trendy purple SaaS palettes.
 - **High-contrast, unadorned editorial typography**: the clarity of ink on paper, the timelessness of chalk on a chalkboard.
 - **Instrument-level precision**: 1px hairline borders, monochrome surfaces, and subtle, intentional accents.
@@ -51,7 +49,7 @@ Automatically activated via `@media (prefers-color-scheme: dark)`:
 
 ## 3. Atmospheric Surfaces & Cinematic Accents
 
-For cinematic moments — the **Hero Chalk Video Card** and the **Atmospheric Call-to-Action (CTA) Banner** — Hatekhori uses a controlled deep-slate atmosphere:
+For cinematic moments — the **Hero Chalk Video Card** and the **Atmospheric Call-to-Action (CTA) Banner** — INKARI uses a controlled deep-slate atmosphere:
 
 ```css
 /* Atmospheric CTA Banner Background */
@@ -60,23 +58,23 @@ background:
   #0D0D0D;
 ```
 
-- **Video Backdrop:** `hatekhori-chalk.mp4` with poster `hatekhori-chalk-poster.jpg`, depicting chalk writing on slate.
+- **Video Backdrop:** `inkari-chalk.mp4` with poster `inkari-chalk-poster.jpg`, depicting chalk writing on slate.
 - **Glassmorphic Touch:** `.btn-glass` provides subtle glass surface depth on primary buttons without sacrificing readability.
 
 ---
 
 ## 4. Typographic Palette
 
-Typography is central to Hatekhori's identity as a type foundry and atelier:
+Typography is central to INKARI's identity as a type foundry and atelier:
 
 | Family | Stack | Role |
 | :--- | :--- | :--- |
 | **Serif (Headings)** | `"Instrument Serif", Georgia, serif` | Editorial headlines, landing hero title, section headers. Gives the brand literary authority and craft warmth. |
 | **Sans (Interface)** | `-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif` | Clean, neutral UI controls, body copy, instructions, navigation, forms. |
 | **Monospace (Data)** | `"DM Mono", monospace` | Technical indicators, cell counts, Unicode codepoints (e.g., `U+0985`), engine progress states, file sizes. |
-| **Handwriting (Latin)** | `"Hatekhori Latin", "Hatekhori", "Kalam", cursive` | Specimen preview for English handwriting fonts. |
-| **Handwriting (Bengali)** | `"Hatekhori Bangla", "Tiro Bangla", serif` | Specimen preview for Bengali handwriting fonts. |
-| **Handwriting (Hindi)** | `"Hatekhori Hindi", "Tiro Devanagari Hindi", serif` | Specimen preview for Hindi handwriting fonts. |
+| **Handwriting (Latin)** | `"INKARI Latin", "INKARI", "Kalam", cursive` | Specimen preview for English handwriting fonts. |
+| **Handwriting (Bengali)** | `"INKARI Bangla", "Tiro Bangla", serif` | Specimen preview for Bengali handwriting fonts. |
+| **Handwriting (Hindi)** | `"INKARI Hindi", "Tiro Devanagari Hindi", serif` | Specimen preview for Hindi handwriting fonts. |
 
 ---
 

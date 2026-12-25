@@ -9,14 +9,14 @@ import cv2
 import numpy as np
 from PIL import Image
 
-BASE_DIR = Path(os.getenv("HATEKHORI_DATA_DIR", Path(__file__).resolve().parent.parent.parent))
+BASE_DIR = Path(os.getenv("INKARI_DATA_DIR", Path(__file__).resolve().parent.parent.parent))
 UPLOAD_DIR = BASE_DIR / "uploads"
 OUTPUT_DIR = BASE_DIR / "output"
 try:
     UPLOAD_DIR.mkdir(parents=True, exist_ok=True)
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 except OSError:
-    BASE_DIR = Path(tempfile.gettempdir()) / "hatekhori"
+    BASE_DIR = Path(tempfile.gettempdir()) / "inkari"
     UPLOAD_DIR = BASE_DIR / "uploads"
     OUTPUT_DIR = BASE_DIR / "output"
     UPLOAD_DIR.mkdir(parents=True, exist_ok=True)

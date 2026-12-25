@@ -1,14 +1,14 @@
-# Hatekhori (হাতে খড়ি) — Brand Strategy
+# INKARI — Brand Strategy
 
-> Finalized Brand Strategy and Positioning. This document defines the mission, competitive moat, visual direction, and voice for Hatekhori.
+> Finalized Brand Strategy and Positioning. This document defines the mission, competitive moat, visual direction, and voice for INKARI.
 
 ---
 
 ## 1. The Core Idea
 
-**Hatekhori turns a person's real handwriting into an ownable, installable font — treating Indic scripts (Bengali and Hindi) and English with first-class craft, reverence, and technical precision.**
+**INKARI turns a person's real handwriting into an ownable, installable font — treating Indic scripts (Bengali and Hindi) and English with first-class craft, reverence, and technical precision.**
 
-Named after the traditional Bengali ritual marking a child's very first step into literacy — holding chalk (*খড়ি*) in hand (*হাতে*) to draw their first letters on a slate — Hatekhori stands for human expression in an era where AI can fake handwriting for everyone, but cannot preserve yours.
+INKARI stands for human expression in an era where AI can fake handwriting for everyone, but cannot preserve yours. *(Add INKARI brand origin story here if desired.)*
 
 ---
 
@@ -23,7 +23,7 @@ Every mainstream handwriting-to-font tool in existence (Calligraphr, YourFonts, 
 ### The Problem in Digital Culture
 In an era saturated with synthetic, algorithmically generated content ("AI slop"), handwritten letterforms are an irreplaceable marker of human identity, affection, and personal heritage. When an artisan writes, their handwriting carries distinct muscle memory, pressure, and cadence. 
 
-Hatekhori preserves this human touch without requiring complex type design software or expensive subscriptions.
+INKARI preserves this human touch without requiring complex type design software or expensive subscriptions.
 
 ---
 
@@ -31,23 +31,23 @@ Hatekhori preserves this human touch without requiring complex type design softw
 
 Four distinct tiers define the handwriting-to-font space:
 
-| Tier | Players | Positioning & Flaws | Hatekhori's Advantage |
+| Tier | Players | Positioning & Flaws | INKARI's Advantage |
 | :--- | :--- | :--- | :--- |
 | **Tier 1: Legacy Paid Utilities** | Calligraphr, YourFonts | Print-and-scan templates behind paywalls and monthly subscriptions. Users resent paying recurring rent for access to their own handwriting. | 100% free and open-source. No subscriptions, no account walls, zero lock-in. |
 | **Tier 2: Pro Creative Integrations** | Fontself, iFontMaker | Adobe Illustrator/Photoshop extensions and iPad drawing apps. Built for professional lettering artists with expensive Adobe subscriptions. | Accessible to anyone with a pen, a piece of paper, and a smartphone camera. |
 | **Tier 3: Free English Utilities** | FontCrafter | A capable, free utility with a companion app ecosystem for Latin scripts, but completely blind to Indic scripts. | First-class support for Bengali (*বাংলা*) and Hindi (*हिन्दी*) alongside English (*Latin*). |
 | **Tier 4: Independent Type Foundries** | Pangram Pangram, Atipo, Dinamo | Inspirational craft brands, editorial rigor, and high typographic standards. | Borrow their restraint, typographic poise, and presentation dignity rather than looking like a generic SaaS form. |
 
-**The Moat:** Bengali and Hindi script correctness is Hatekhori's defensible ground. No other accessible web utility bridges the Indic handwriting-to-OpenType pipeline with this level of craft.
+**The Moat:** Bengali and Hindi script correctness is INKARI's defensible ground. No other accessible web utility bridges the Indic handwriting-to-OpenType pipeline with this level of craft.
 
 ---
 
 ## 4. Brand Positioning
 
 - **For:** Indian developers, designers, writers, and cultural preservationists who take pride in their language and want their real handwriting as an installable digital typeface.
-- **Hatekhori is:** A digital typeface atelier and handwriting preservation engine that turns written sheets into installable OpenType (.otf) fonts.
+- **INKARI is:** A digital typeface atelier and handwriting preservation engine that turns written sheets into installable OpenType (.otf) fonts.
 - **Unlike:** Calligraphr, FontCrafter, or generic AI font generators, which ignore Indic scripts, enforce monthly subscriptions, or gate your font behind accounts.
-- **What Hatekhori Sells:** Authenticity, ownership, and cultural dignity. The pitch is never "generate 100 fonts in seconds" — it is the quiet satisfaction of typing with your own genuine hand.
+- **What INKARI Sells:** Authenticity, ownership, and cultural dignity. The pitch is never "generate 100 fonts in seconds" — it is the quiet satisfaction of typing with your own genuine hand.
 
 ---
 
@@ -57,7 +57,7 @@ Four distinct tiers define the handwriting-to-font space:
    No font ships that looks like a ransom note or distorts the sacred geometry of the script. We provide clear, kind guidance on lighting and pen choice rather than producing illegible glyphs.
 
 2. **Complete Ownership, Zero Rental:**
-   Your handwriting is uniquely yours. Hatekhori is free, open source, and accountless. No subscriptions, no credits, no paywalls.
+   Your handwriting is uniquely yours. INKARI is free, open source, and accountless. No subscriptions, no credits, no paywalls.
 
 3. **Absolute Privacy as Core Ethics:**
    - **Zero AI Training:** Uploaded handwriting is never used to train machine learning models — ours or anyone else's.
@@ -71,9 +71,9 @@ Four distinct tiers define the handwriting-to-font space:
 
 ## 6. Visual Identity & Design Language
 
-Hatekhori’s visual direction draws from two physical touchstones: **the classroom slate stone** and **fine editorial print**.
+INKARI’s visual direction draws from two physical touchstones: **the classroom slate stone** and **fine editorial print**.
 
-- **Chalkboard & Slate Aesthetics:** Deep slate backgrounds (`#0D0D0D`), high-contrast chalk-white letterforms (`#F0F0F0`), and looping atmospheric visuals of chalk writing on slate (`hatekhori-chalk.mp4`).
+- **Chalkboard & Slate Aesthetics:** Deep slate backgrounds (`#0D0D0D`), high-contrast chalk-white letterforms (`#F0F0F0`), and looping atmospheric visuals of chalk writing on slate (`inkari-chalk.mp4`).
 - **Paper & Charcoal Ink:** In light mode, clean white paper (`#FFFFFF`) paired with deep charcoal ink (`#111111`) and 1px hairline structural borders (`#E5E5E5`).
 - **Typographic Authority:**
   - *Headlines:* `Instrument Serif` — literary, timeless, authorial.

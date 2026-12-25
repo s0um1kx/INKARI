@@ -14,7 +14,7 @@ from pipeline.vectorize import trace_glyph
 
 
 def make_font(photo: Path, out: Path, script: str = "bn") -> dict:
-    """Write the font to `out` (.otf or .ttf). Raises validate.BadSheetShape if the photo isn't a filled Hatekhori sheet."""
+    """Write the font to `out` (.otf or .ttf). Raises validate.BadSheetShape if the photo isn't a filled INKARI sheet."""
     with Image.open(photo) as img:
         sheet, warnings = straighten(img)
     sheet = binarize_sheet(sheet)
@@ -43,11 +43,11 @@ def make_font(photo: Path, out: Path, script: str = "bn") -> dict:
 
     s = script.lower()
     if s == "bn":
-        family_name = "Hatekhori Bangla"
+        family_name = "INKARI Bangla"
     elif s == "hi":
-        family_name = "Hatekhori Hindi"
+        family_name = "INKARI Hindi"
     else:
-        family_name = "Hatekhori Latin"
+        family_name = "INKARI Latin"
     is_ttf = out.suffix.lower() == ".ttf"
     tmp_out = out.with_name(f"{out.name}.{time.time_ns()}.tmp")
     try:

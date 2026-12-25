@@ -1,4 +1,4 @@
-# AGENTS.md — Hatekhori (হাতে খড়ি)
+# AGENTS.md — INKARI
 
 Standing instructions for any agent working in this repository. Read this in full before planning or writing any code. If a task request conflicts with anything here, this file wins — flag the conflict instead of silently resolving it.
 
@@ -6,7 +6,7 @@ Standing instructions for any agent working in this repository. Read this in ful
 
 ## 1. What This Product Actually Is
 
-**Hatekhori** is an Indic-first digital typeface atelier and handwriting preservation engine. Named after the traditional Bengali ritual marking a child's first step into literacy — holding chalk (*খড়ি*) in hand (*হাতে*) to draw their first letters on a slate — Hatekhori turns real physical handwriting into ownable, installable OpenType (`.otf`) fonts.
+**INKARI** is an Indic-first digital typeface atelier and handwriting preservation engine that turns real physical handwriting into ownable, installable OpenType (`.otf`) fonts.
 
 - **Indic-First Heart:** Bengali (বাংলা) and Hindi (हिन्दी) are the cultural and technical core of the project.
 - **Tri-Script Production Reality:** Bengali (60 cells), Hindi (60 cells), and English (90 cells) are all fully supported first-class scripts across the guideline sheets, validation engine, font compiler, and interactive specimen.
@@ -71,7 +71,7 @@ background:
 - **Headlines:** `"Instrument Serif", Georgia, serif`
 - **Interface & Body:** `-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif`
 - **Data & Metadata:** `"DM Mono", monospace`
-- **Specimen Fonts:** `"Hatekhori Latin"` / `"Kalam"`, `"Hatekhori Bangla"` / `"Tiro Bangla"`, `"Hatekhori Hindi"` / `"Tiro Devanagari Hindi"`.
+- **Specimen Fonts:** `"INKARI Latin"` / `"Kalam"`, `"INKARI Bangla"` / `"Tiro Bangla"`, `"INKARI Hindi"` / `"Tiro Devanagari Hindi"`.
 
 ---
 
@@ -79,11 +79,11 @@ background:
 
 ### Surface 1: Landing Page & Showcase (`#landing-view`)
 - **Nav:** Brand link, `#how`, `#specimen`, guideline sheet download dropdown (EN 90 cells, BN 60 cells, HI 60 cells), Feedback modal trigger, Privacy modal trigger, `"Launch Studio"` button.
-- **Hero:** Display headline in `Instrument Serif`, lead copy, dual CTAs, and atmospheric looping video card (`hatekhori-chalk.mp4`).
-- **Interactive Specimen:** Script switcher tabs, active typeface badge (`Hatekhori Bangla`), live interactive `<textarea>`, 2-column character matrix & Unicode glyph inspector (with magnified glyph and `U+0985` codepoint), and 3-card specimen deck (full character set roster, optical scale waterfall 48/32/24/18px, editorial prose readability block).
+- **Hero:** Display headline in `Instrument Serif`, lead copy, dual CTAs, and atmospheric looping video card (`inkari-chalk.mp4`).
+- **Interactive Specimen:** Script switcher tabs, active typeface badge (`INKARI Bangla`), live interactive `<textarea>`, 2-column character matrix & Unicode glyph inspector (with magnified glyph and `U+0985` codepoint), and 3-card specimen deck (full character set roster, optical scale waterfall 48/32/24/18px, editorial prose readability block).
 - **Process:** 3-step grid (`01 Print & write`, `02 Snap a photo`, `03 Install & own`).
 - **CTA:** Atmospheric full-bleed banner.
-- **Footer:** 4-column sitemap, takedown contact (`soumik.workmail@gmail.com`), and giant architectural `"Hatekhori"` wordmark.
+- **Footer:** 4-column sitemap, takedown contact (`soumik.workmail@gmail.com`), and giant architectural `"INKARI"` wordmark.
 
 ### Surface 2: Studio Workbench (`#studio-view`)
 - **Top Bar:** `"Back to Overview"` button and segmented stage tabs (`1. Guideline Sheet` ↔ `2. Upload & Studio`).
@@ -132,7 +132,7 @@ background:
 ## 8. Voice, Tone, and Copy Rules
 
 - **Warm, Quiet Confidence:** The voice of an editorial craftsperson or bookbinder. Never hypy or corporate.
-- **Never Say "AI-Powered":** The value of Hatekhori is that a real human being sat down with a pen and wrote.
+- **Never Say "AI-Powered":** The value of INKARI is that a real human being sat down with a pen and wrote.
 - **Considered, Kind Errors:** Provide helpful, actionable feedback when a sheet fails alignment or lighting is poor.
 - **No Emojis in Core UI:** Use clean monoline SVG icons with consistent stroke weights.
 - **Respect Focus:** Every screen has one clear job; cut duplicate or competing controls.

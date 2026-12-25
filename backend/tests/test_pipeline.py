@@ -9,7 +9,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 test_tmp = tempfile.mkdtemp()
-os.environ["HATEKHORI_DATA_DIR"] = test_tmp
+os.environ["INKARI_DATA_DIR"] = test_tmp
 os.chdir(test_tmp)  # uploads/ and output/ are anchored to test_tmp; keep them out of the repo
 
 import numpy as np
@@ -257,7 +257,7 @@ def test_proportional_metrics():
             "bbox": glyph_ink_bbox(g),
         }
     font_path = Path("proportional_test.otf")
-    build_font(entries, units_per_em=1000, family_name="Hatekhori Bangla").save(str(font_path))
+    build_font(entries, units_per_em=1000, family_name="INKARI Bangla").save(str(font_path))
     tf = TTFont(str(font_path))
     hmtx = tf["hmtx"]
     cmap = tf["cmap"].getBestCmap()
@@ -449,7 +449,7 @@ def test_bengali_primary_alphabet_and_matras():
         for c in chars
     }
     font_path = Path("bn_full_test.otf")
-    build_font(entries, family_name="Hatekhori Bangla").save(str(font_path))
+    build_font(entries, family_name="INKARI Bangla").save(str(font_path))
     tf = TTFont(str(font_path))
     cmap = tf["cmap"].getBestCmap()
     for c in chars:
@@ -493,7 +493,7 @@ def test_hindi_primary_alphabet_and_matras():
         for c in chars
     }
     font_path = Path("hi_full_test.otf")
-    build_font(entries, family_name="Hatekhori Hindi").save(str(font_path))
+    build_font(entries, family_name="INKARI Hindi").save(str(font_path))
     tf = TTFont(str(font_path))
     cmap = tf["cmap"].getBestCmap()
     for c in chars:

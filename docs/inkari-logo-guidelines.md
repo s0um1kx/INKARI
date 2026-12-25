@@ -1,6 +1,6 @@
-# Hatekhori (হাতে খড়ি) — Logo & Brand Asset Guidelines
+# INKARI — Logo & Brand Asset Guidelines
 
-> Compact production guide for the Hatekhori visual identifier: geometry, lockups, color tokens, and asset deployment.
+> Compact production guide for the INKARI visual identifier: geometry, lockups, color tokens, and asset deployment. *(Note: current SVG assets still depict the legacy Atelier H monogram and wordmark; update this section once new INKARI artwork is finalized.)*
 
 ---
 
@@ -27,7 +27,7 @@
        +-----------------------------------------+
        |                  [ 1X ]                 |
        |        +-----------------------+        |
-[ 1X ] | [ 1X ] |   [ HATEKHORI LOGO ]  | [ 1X ] | [ 1X ]
+[ 1X ] | [ 1X ] |   [ INKARI LOGO ]  | [ 1X ] | [ 1X ]
        |        +-----------------------+        |
        |                  [ 1X ]                 |
        +-----------------------------------------+
@@ -83,11 +83,11 @@
 
 ### In-App Navigation (`index.html`):
 ```html
-<a href="#" class="brand" aria-label="Hatekhori Home">
+<a href="#" class="brand" aria-label="INKARI Home">
   <svg class="brand-logo" width="22" height="22" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
     <path d="M44 36H96V108H160V36H192L212 56V220H160V148L128 180L96 148V220H44Z"/>
   </svg>
-  <span>Hatekhori</span>
+  <span>INKARI</span>
 </a>
 ```
 

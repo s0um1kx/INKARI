@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Hatekhori — Modern Handwriting-to-Font Engine
+   INKARI — Modern Handwriting-to-Font Engine
    Language-aware guideline sheets & primary alphabet pipeline.
    ========================================================================== */
 
@@ -10,12 +10,12 @@ document.addEventListener("DOMContentLoaded", () => {
   // --- 1. Constants & Configurations ---
   const SCRIPTS = {
     bn: {
-      font: "'Hatekhori Bangla', 'Tiro Bangla', serif",
-      fontLabel: 'Hatekhori Bangla (hatekhori-bengali.otf)',
-      text: 'আমার বাংলা ভাষা ও নিজের হাতের লেখা। হাতে খড়ি দিয়ে নিজের বাংলা ফন্ট বানান।',
+      font: "'INKARI Bangla', 'Tiro Bangla', serif",
+      fontLabel: 'INKARI Bangla (inkari-bengali.otf)',
+      text: 'আমার বাংলা ভাষা ও নিজের হাতের লেখা। INKARI দিয়ে নিজের বাংলা ফন্ট বানান।',
       glyphs: 'অআইঈউঊঋএঐওঔকখগঘঙচছজঝঞটঠডঢণতথদধনপফবভমযরলশষসহড়ঢ়য়ৎংঃঁািীুূৃেৈোৌ',
       sheetUrl: 'guideline-sheet-bengali.png',
-      sheetFile: 'hatekhori-bengali-sheet.png',
+      sheetFile: 'inkari-bengali-sheet.png',
       sheetName: 'Bengali Sheet (বাংলা)',
       sheetTitle: 'Get Bengali Guideline Sheet',
       sheetSubtitle: 'বাংলা বর্ণমালা ও কারচিহ্ন, চারটি কোণার চিহ্নসহ A4 গ্রিড।',
@@ -31,19 +31,19 @@ document.addEventListener("DOMContentLoaded", () => {
       ],
       waterfall: [
         { size: '48px', cls: 'waterfall-48', text: 'আমার বাংলা ভাষা ও নিজের হাতের লেখা' },
-        { size: '32px', cls: 'waterfall-32', text: 'হাতে খড়ি দিয়ে তৈরি আপনার নিজস্ব বাংলা ফন্ট' },
+        { size: '32px', cls: 'waterfall-32', text: 'INKARI দিয়ে তৈরি আপনার নিজস্ব বাংলা ফন্ট' },
         { size: '24px', cls: 'waterfall-24', text: 'আমি বাংলায় গান গাই, আমি বাংলায় কথা বলি' },
         { size: '18px', cls: 'waterfall-18', text: 'কাগজ আর কালির স্বাভাবিক টানে তৈরি আপনার নিজস্ব বাংলা ফন্ট।' }
       ],
-      prose: 'কাগজে কলমে লেখা প্রতিটি হরফের নিজস্ব একটি টান থাকে। সেই স্বাভাবিক রেখাগুলোকে ধরে রেখে আপনার হাতের লেখাকে সরাসরি ডিজিটাল ফন্টে রূপান্তর করে হাতে খড়ি।'
+      prose: 'কাগজে কলমে লেখা প্রতিটি হরফের নিজস্ব একটি টান থাকে। সেই স্বাভাবিক রেখাগুলোকে ধরে রেখে আপনার হাতের লেখাকে সরাসরি ডিজিটাল ফন্টে রূপান্তর করে INKARI।'
     },
     en: {
-      font: "'Hatekhori', 'Kalam', cursive",
-      fontLabel: 'Hatekhori Regular (hatekhori.otf)',
+      font: "'INKARI', 'Kalam', cursive",
+      fontLabel: 'INKARI Regular (inkari.otf)',
       text: 'The quick brown fox jumps over the lazy dog. 12345',
       glyphs: 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,!?\'"()-:;@#$%&*+=/\\_[]{}<>',
       sheetUrl: 'guideline-sheet-english.png',
-      sheetFile: 'hatekhori-english-sheet.png',
+      sheetFile: 'inkari-english-sheet.png',
       sheetName: 'English Sheet (Latin)',
       sheetTitle: 'Get English Guideline Sheet',
       sheetSubtitle: 'A to Z, numbers, and basic punctuation on an A4 grid with corner alignment marks.',
@@ -64,15 +64,15 @@ document.addEventListener("DOMContentLoaded", () => {
         { size: '24px', cls: 'waterfall-24', text: 'Sphinx of black quartz, judge my vow. 0123456789' },
         { size: '18px', cls: 'waterfall-18', text: 'How vexingly quick daft zebras jump! Handwritten rhythm preserved in OpenType.' }
       ],
-      prose: 'Handwriting carries the natural rhythm and varying pressure of a real pen. Hatekhori converts those strokes into clean vector glyphs while preserving your natural character spacing.'
+      prose: 'Handwriting carries the natural rhythm and varying pressure of a real pen. INKARI converts those strokes into clean vector glyphs while preserving your natural character spacing.'
     },
     hi: {
-      font: "'Hatekhori Hindi', 'Tiro Devanagari Hindi', 'Kalam', serif",
-      fontLabel: 'Hatekhori Hindi (hatekhori-hindi.otf)',
+      font: "'INKARI Hindi', 'Tiro Devanagari Hindi', 'Kalam', serif",
+      fontLabel: 'INKARI Hindi (inkari-hindi.otf)',
       text: 'नमस्ते, अपने हाथ की लिखाई को डिजिटल फॉन्ट में बदलें। १२३४५',
       glyphs: 'अआइईउऊऋएऐओऔकखगघङचछजझञटठडढणतथदधनपफबभमयरलवशषसहड़ढ़ंःँ्ािीुूृेैोौ',
       sheetUrl: 'guideline-sheet-hindi.png',
-      sheetFile: 'hatekhori-hindi-sheet.png',
+      sheetFile: 'inkari-hindi-sheet.png',
       sheetName: 'Hindi Sheet (हिन्दी)',
       sheetTitle: 'Get Hindi Guideline Sheet',
       sheetSubtitle: 'देवनागरी वर्णमाला और मात्राएँ, चारों कोनों के निशानों सहित A4 ग्रिड।',
@@ -92,7 +92,7 @@ document.addEventListener("DOMContentLoaded", () => {
         { size: '24px', cls: 'waterfall-24', text: 'देवनागरी लिपि के स्वर, व्यंजन और मात्राओं का संग्रह' },
         { size: '18px', cls: 'waterfall-18', text: 'हाथ से लिखे अक्षरों में कागज़ और स्याही की एक सहज लय होती है।' }
       ],
-      prose: 'कागज़ पर स्याही से लिखे हर अक्षर में हाथ की एक स्वाभाविक गति होती है। हातेखोड़ी उसी लिखावट को सीधे डिजिटल फ़ॉन्ट में ढालता है, ताकि अक्षरों का मूल रूप बना रहे।'
+      prose: 'कागज़ पर स्याही से लिखे हर अक्षर में हाथ की एक स्वाभाविक गति होती है। INKARI उसी लिखावट को सीधे डिजिटल फ़ॉन्ट में ढालता है, ताकि अक्षरों का मूल रूप बना रहे।'
     }
   };
 
@@ -295,13 +295,13 @@ document.addEventListener("DOMContentLoaded", () => {
     if (!glyphGrid) return;
     glyphGrid.innerHTML = '';
     let chars = BENGALI_STUDIO_GLYPHS;
-    let fontFallback = "'Hatekhori Bangla', 'Tiro Bangla', serif";
+    let fontFallback = "'INKARI Bangla', 'Tiro Bangla', serif";
     if (currentScript === 'en') {
       chars = LATIN_STUDIO_GLYPHS;
-      fontFallback = "'Hatekhori', 'Kalam', cursive";
+      fontFallback = "'INKARI', 'Kalam', cursive";
     } else if (currentScript === 'hi') {
       chars = HINDI_STUDIO_GLYPHS;
-      fontFallback = "'Hatekhori Hindi', 'Tiro Devanagari Hindi', 'Kalam', serif";
+      fontFallback = "'INKARI Hindi', 'Tiro Devanagari Hindi', 'Kalam', serif";
     }
 
     for (const ch of chars) {
@@ -646,15 +646,15 @@ document.addEventListener("DOMContentLoaded", () => {
   async function loadStudioFont(id) {
     if (previewNote) previewNote.hidden = true;
     try {
-      const family = `Hatekhori-${id}`;
+      const family = `INKARI-${id}`;
       const apiBase = getApiBase();
       const face = new FontFace(family, `url(${apiBase}/download-font/${id}?inline=true)`);
       await face.load();
       document.fonts.add(face);
       currentLoadedFontFamily = family;
       const fallbackFont = currentScript === 'en' 
-        ? "'Hatekhori', 'Kalam', cursive" 
-        : (currentScript === 'hi' ? "'Hatekhori Hindi', 'Tiro Devanagari Hindi', 'Kalam', serif" : "'Hatekhori Bangla', 'Tiro Bangla', serif");
+        ? "'INKARI', 'Kalam', cursive" 
+        : (currentScript === 'hi' ? "'INKARI Hindi', 'Tiro Devanagari Hindi', 'Kalam', serif" : "'INKARI Bangla', 'Tiro Bangla', serif");
       if (previewText) previewText.style.fontFamily = `"${family}", ${fallbackFont}`;
       applyStudioSize();
     } catch (err) {
@@ -1179,7 +1179,7 @@ document.addEventListener("DOMContentLoaded", () => {
         if (err.name === 'AbortError') {
           errorMsg = 'Request timed out after 45 seconds. The server may be busy or the image took too long to process.';
         } else if (err.message && (err.message.includes('Failed to fetch') || err.message.includes('NetworkError'))) {
-          errorMsg = 'Cannot connect to the Hatekhori backend server at http://127.0.0.1:8000. Please ensure the backend server is running.';
+          errorMsg = 'Cannot connect to the INKARI backend server at http://127.0.0.1:8000. Please ensure the backend server is running.';
         }
 
         lastPipelineError = errorMsg;
@@ -1199,14 +1199,14 @@ document.addEventListener("DOMContentLoaded", () => {
   // CSS snippet copy button (absolute origin URL for external code & coding agents)
   if (btnCopyCss) {
     btnCopyCss.addEventListener('click', () => {
-      const family = currentLoadedFontFamily || (activeUploadId ? `Hatekhori-${activeUploadId}` : 'Hatekhori-Personal');
+      const family = currentLoadedFontFamily || (activeUploadId ? `INKARI-${activeUploadId}` : 'INKARI-Personal');
       const fontUrl = activeUploadId
         ? `${window.location.origin}/download-font/${activeUploadId}`
         : `${window.location.origin}/download-font/demo`;
       const fallback = currentScript === 'en'
         ? 'Kalam, cursive'
         : (currentScript === 'hi' ? "'Tiro Devanagari Hindi', 'Kalam', serif" : "'Tiro Bangla', serif");
-      const snippet = `/* Hatekhori Handwriting Web Font */\n@font-face {\n  font-family: "${family}";\n  src: url("${fontUrl}") format("opentype");\n  font-display: swap;\n}\n\nbody, .handwriting {\n  font-family: "${family}", ${fallback};\n}`;
+      const snippet = `/* INKARI Handwriting Web Font */\n@font-face {\n  font-family: "${family}";\n  src: url("${fontUrl}") format("opentype");\n  font-display: swap;\n}\n\nbody, .handwriting {\n  font-family: "${family}", ${fallback};\n}`;
 
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(snippet).then(() => {
@@ -1260,29 +1260,29 @@ document.addEventListener("DOMContentLoaded", () => {
       skippedBlankGlyphs.clear();
       if (downloadFontLink) {
         if (currentScript === 'en') {
-          downloadFontLink.href = 'hatekhori.otf';
-          downloadFontLink.setAttribute('download', 'hatekhori.otf');
+          downloadFontLink.href = 'inkari.otf';
+          downloadFontLink.setAttribute('download', 'inkari.otf');
         } else if (currentScript === 'hi') {
-          downloadFontLink.href = 'hatekhori-hindi.otf';
-          downloadFontLink.setAttribute('download', 'hatekhori-hindi.otf');
+          downloadFontLink.href = 'inkari-hindi.otf';
+          downloadFontLink.setAttribute('download', 'inkari-hindi.otf');
         } else {
-          downloadFontLink.href = 'hatekhori-bengali.otf';
-          downloadFontLink.setAttribute('download', 'hatekhori-bengali.otf');
+          downloadFontLink.href = 'inkari-bengali.otf';
+          downloadFontLink.setAttribute('download', 'inkari-bengali.otf');
         }
       }
       if (previewText) {
         if (currentScript === 'en') {
-          previewText.style.fontFamily = "'Hatekhori', 'Kalam', cursive";
+          previewText.style.fontFamily = "'INKARI', 'Kalam', cursive";
           previewText.value = 'The quick brown fox jumps over the lazy dog. 12345';
-          currentLoadedFontFamily = 'Hatekhori';
+          currentLoadedFontFamily = 'INKARI';
         } else if (currentScript === 'hi') {
-          previewText.style.fontFamily = "'Hatekhori Hindi', 'Tiro Devanagari Hindi', 'Kalam', serif";
+          previewText.style.fontFamily = "'INKARI Hindi', 'Tiro Devanagari Hindi', 'Kalam', serif";
           previewText.value = 'नमस्ते, अपने हाथ की लिखाई को डिजिटल फॉन्ट में बदलें। १२३४५';
-          currentLoadedFontFamily = 'Hatekhori Hindi';
+          currentLoadedFontFamily = 'INKARI Hindi';
         } else {
-          previewText.style.fontFamily = "'Hatekhori Bangla', 'Tiro Bangla', serif";
-          previewText.value = 'আমার বাংলা ভাষা ও নিজের হাতের লেখা। হাতে খড়ি দিয়ে তৈরি আপনার নিজস্ব বাংলা ফন্ট।';
-          currentLoadedFontFamily = 'Hatekhori Bangla';
+          previewText.style.fontFamily = "'INKARI Bangla', 'Tiro Bangla', serif";
+          previewText.value = 'আমার বাংলা ভাষা ও নিজের হাতের লেখা। INKARI দিয়ে তৈরি আপনার নিজস্ব বাংলা ফন্ট।';
+          currentLoadedFontFamily = 'INKARI Bangla';
         }
       }
       renderStudioGlyphMatrix();

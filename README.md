@@ -1,8 +1,8 @@
-# Hatekhori (হাতে খড়ি)
+# INKARI
 
 > Turn your real handwriting into an installable, ownable font. Bengali, Hindi, and English.
 
-Hatekhori ("holding the chalk") is named after the traditional Bengali ritual marking a child's first step into literacy — drawing their first letter on a slate stone. It is an Indic-first digital typeface atelier and handwriting preservation engine that turns written sheets into installable OpenType (`.otf`) fonts.
+INKARI is an Indic-first digital typeface atelier and handwriting preservation engine that turns written sheets into installable OpenType (`.otf`) fonts. *(Update this line with the INKARI origin story if desired.)*
 
 ---
 
@@ -11,9 +11,9 @@ Hatekhori ("holding the chalk") is named after the traditional Bengali ritual ma
 - [Product Requirements Document (PRD)](docs/PRD.md) — Product vision, multi-script specs, studio workbench architecture, and pipeline requirements.
 - [Agent & Engineering Guidelines](docs/AGENTS.md) — Standing instructions for agents and contributors working in this repository.
 - [Brand Strategy](docs/BRAND.md) — Positioning, cultural moat, competitive landscape, pillars, and voice.
-- [Brand Colour & Visual Guidelines](docs/hatekhori-brand-colors.md) — Locked design tokens, light/dark mode palette, and typography.
-- [Logo & Brand Asset Guidelines](docs/hatekhori-logo-guidelines.md) — Production vectors, clear space, minimum sizing, and favicon specifications.
-- [Layout & Grid Guidelines](docs/hatekhori-layout-grid.md) — Responsive grid system, landing showcase, studio workbench layout, and modals.
+- [Brand Colour & Visual Guidelines](docs/inkari-brand-colors.md) — Locked design tokens, light/dark mode palette, and typography.
+- [Logo & Brand Asset Guidelines](docs/inkari-logo-guidelines.md) — Production vectors, clear space, minimum sizing, and favicon specifications.
+- [Layout & Grid Guidelines](docs/inkari-layout-grid.md) — Responsive grid system, landing showcase, studio workbench layout, and modals.
 - [Privacy Policy](docs/privacy-policy.md) — Zero AI model training commitment, data lifecycle, and early deletion procedures.
 - [Security Policy & Threat Model](docs/SECURITY.md) — Rate limiting, decompression bomb defense, EXIF scrubbing, and vulnerability disclosure.
 

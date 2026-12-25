@@ -53,8 +53,8 @@ def get_indic_font(size: int = 20, script: str = "bn") -> ImageFont.ImageFont:
     font_candidates = [
         os.path.join(os.path.dirname(__file__), "fonts", "nirmala.ttf"),
         os.path.join(os.path.dirname(__file__), "nirmala.ttf"),
-        os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(__file__))), "frontend", "hatekhori-bengali.otf") if script == "bn" else None,
-        os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(__file__))), "frontend", "hatekhori-hindi.otf") if script == "hi" else None,
+        os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(__file__))), "frontend", "inkari-bengali.otf") if script == "bn" else None,
+        os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(__file__))), "frontend", "inkari-hindi.otf") if script == "hi" else None,
     ]
     windir = os.environ.get("WINDIR", "C:\\Windows")
     font_candidates.extend([

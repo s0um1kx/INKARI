@@ -1,6 +1,6 @@
 # Your Handwriting, Your Terms
 
-Hatekhori turns your handwriting into a font. That means we briefly hold something more personal than most web forms ever ask for — so here's exactly what happens to it, in plain language, no legal wall required.
+INKARI turns your handwriting into a font. That means we briefly hold something more personal than most web forms ever ask for — so here's exactly what happens to it, in plain language, no legal wall required.
 
 ## The short version
 
@@ -33,9 +33,9 @@ Hatekhori turns your handwriting into a font. That means we briefly hold somethi
 
 Because there's no account to log into, deletion works a little differently here: **email us** and tell us roughly when you submitted and what name or script you used. We'll match it against our session records and remove it. No login required — just enough detail for us to find the right submission.
 
-## If you're running your own copy of Hatekhori
+## If you're running your own copy of INKARI
 
-Hatekhori is open source on GitHub at [https://github.com/s0um1kx/Hatekhori](https://github.com/s0um1kx/Hatekhori). Everything above describes how *our* hosted version handles your data. If you're using someone else's self-hosted instance, or running your own, this policy doesn't apply there — that operator sets their own terms, and you should check with them directly.
+INKARI is open source on GitHub at [https://github.com/s0um1kx/INKARI](https://github.com/s0um1kx/INKARI). Everything above describes how *our* hosted version handles your data. If you're using someone else's self-hosted instance, or running your own, this policy doesn't apply there — that operator sets their own terms, and you should check with them directly.
 
 ## Questions
 

@@ -1,35 +1,35 @@
 /* ==========================================================================
-   Hatekhori — Minimal, Unadorned Editorial Typography & Studio
+   INKARI — Minimal, Unadorned Editorial Typography & Studio
    ========================================================================== */
 
 /* Official OpenType Typefaces */
 @font-face {
-  font-family: "Hatekhori";
-  src: url("./hatekhori.otf") format("opentype");
+  font-family: "INKARI";
+  src: url("./inkari.otf") format("opentype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Hatekhori Latin";
-  src: url("./hatekhori.otf") format("opentype");
+  font-family: "INKARI Latin";
+  src: url("./inkari.otf") format("opentype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Hatekhori Bangla";
-  src: url("./hatekhori-bengali.otf?v=handwriting") format("opentype");
+  font-family: "INKARI Bangla";
+  src: url("./inkari-bengali.otf?v=handwriting") format("opentype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: "Hatekhori Hindi";
-  src: url("./hatekhori-hindi.otf?v=handwriting") format("opentype");
+  font-family: "INKARI Hindi";
+  src: url("./inkari-hindi.otf?v=handwriting") format("opentype");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
@@ -48,9 +48,9 @@
   --font-serif: "Instrument Serif", Georgia, serif;
   --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
   --font-mono: "DM Mono", monospace;
-  --font-hand: "Hatekhori Latin", "Hatekhori", "Kalam", cursive;
-  --font-hand-bn: "Hatekhori Bangla", "Tiro Bangla", serif;
-  --font-hand-hi: "Hatekhori Hindi", "Tiro Devanagari Hindi", serif;
+  --font-hand: "INKARI Latin", "INKARI", "Kalam", cursive;
+  --font-hand-bn: "INKARI Bangla", "Tiro Bangla", serif;
+  --font-hand-hi: "INKARI Hindi", "Tiro Devanagari Hindi", serif;
 
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --duration-fast: 160ms;
@@ -568,7 +568,7 @@ a:hover {
     display: none;
   }
   .hero-video-card {
-    background-image: url('hatekhori-chalk-poster.jpg');
+    background-image: url('inkari-chalk-poster.jpg');
     background-size: cover;
     background-position: center;
   }

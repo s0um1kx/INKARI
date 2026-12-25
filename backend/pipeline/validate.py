@@ -1,4 +1,4 @@
-"""Is this photo a filled Hatekhori sheet? Four corner markers, then enough written boxes (AGENTS.md §6)."""
+"""Is this photo a filled INKARI sheet? Four corner markers, then enough written boxes (AGENTS.md §6)."""
 
 import numpy as np
 from PIL import Image
@@ -149,7 +149,7 @@ def find_corner_markers(img: Image.Image) -> dict:
 
     if not ok:
         raise BadSheetShape(
-            "No corner squares found, so this doesn't look like a Hatekhori guideline sheet. If it is one, move "
+            "No corner squares found, so this doesn't look like an INKARI guideline sheet. If it is one, move "
             "closer so the sheet fills most of the photo, with all four black corner squares in view."
         )
     if missing:

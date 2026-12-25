@@ -1,12 +1,12 @@
-# Security & Privacy Policy — Hatekhori (হাতে খড়ি)
+# Security & Privacy Policy — INKARI
 
-This document outlines the security architecture, threat model, privacy safeguards, and vulnerability reporting procedures for Hatekhori.
+This document outlines the security architecture, threat model, privacy safeguards, and vulnerability reporting procedures for INKARI.
 
 ---
 
 ## 1. Vulnerability Reporting & Disclosure
 
-We take the security and privacy of Hatekhori and its users seriously. If you identify a security vulnerability, we ask that you practice responsible disclosure.
+We take the security and privacy of INKARI and its users seriously. If you identify a security vulnerability, we ask that you practice responsible disclosure.
 
 - **Security & Privacy Contact:** `soumik.workmail@gmail.com`
 - **Initial Response Time:** Within 48 hours of receipt.
@@ -17,7 +17,7 @@ We take the security and privacy of Hatekhori and its users seriously. If you id
 
 ## 2. Threat Model & Implemented Guardrails
 
-Hatekhori operates without user accounts or persistent identity. Because of this architecture, security protections are enforced at the transport, ingest, pipeline, and storage levels.
+INKARI operates without user accounts or persistent identity. Because of this architecture, security protections are enforced at the transport, ingest, pipeline, and storage levels.
 
 ### A. Denial of Service (DoS) & Memory Exhaustion
 - **Attack Vector:** An attacker sends a continuous multi-gigabyte upload stream to exhaust server RAM and trigger an Out-Of-Memory (OOM) crash.
@@ -85,17 +85,17 @@ Hatekhori operates without user accounts or persistent identity. Because of this
 ## 4. Legal Provenance & Signature Forgery Policy
 
 1. **User Certification:** Users must check the legal consent checkbox prior to font compilation, certifying that the handwriting is their own or that they hold express legal authority to digitize it.
-2. **Prohibited Use:** Using Hatekhori to digitize forged signatures, execute financial fraud, or copy proprietary font software is strictly prohibited.
+2. **Prohibited Use:** Using INKARI to digitize forged signatures, execute financial fraud, or copy proprietary font software is strictly prohibited.
 3. **Expedited Takedown:** Anyone who believes their handwriting or signature has been converted without consent may contact `soumik.workmail@gmail.com` for immediate removal.
 
 ---
 
 ## 5. Production Deployment Hardening Checklist
 
-When deploying Hatekhori in a production environment:
+When deploying INKARI in a production environment:
 
 - [ ] **HTTPS / TLS Termination:** Serve only over HTTPS with HTTP/2 or HTTP/3 enabled via a reverse proxy (e.g., Caddy, Nginx, or Cloudflare).
 - [ ] **Real IP Forwarding:** Ensure the reverse proxy passes `X-Forwarded-For` or `CF-Connecting-IP` so the built-in rate limiter identifies individual clients.
-- [ ] **Data Directory Isolation:** Set `HATEKHORI_DATA_DIR` to a dedicated volume or directory outside the application source tree with restrictive permissions (`chmod 700`).
-- [ ] **Least Privilege:** Run the backend service under an unprivileged user (e.g., `hatekhori:hatekhori`), never as `root` or `Administrator`.
+- [ ] **Data Directory Isolation:** Set `INKARI_DATA_DIR` to a dedicated volume or directory outside the application source tree with restrictive permissions (`chmod 700`).
+- [ ] **Least Privilege:** Run the backend service under an unprivileged user (e.g., `inkari:inkari`), never as `root` or `Administrator`.
 - [ ] **Storage Sweeps:** Keep the automated lifespan sweep enabled or run a daily cron executing `pipeline.cleanup.sweep()`.
