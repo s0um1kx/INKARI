@@ -1,0 +1,47 @@
+{
+  "_about": "INKARI pre-seed financial model. Every operational assumption (growth, churn, CAC, payroll, compute cost) is an explicit founder-reviewable guess. Starting paid customers = 0 (honest pre-revenue baseline per inkari-office-hours.md).",
+  "company": "INKARI",
+  "currency": "USD",
+  "unit": "font export",
+  "units": "font exports",
+  "start_month": "2027-01",
+  "cash_at_start": 0,
+  "raise": 250000,
+  "raise_month": 1,
+  "price": 10,
+  "take_rate_pct": 100,
+  "cost_per_order": [
+    {"label": "payment processing (3.0% + $0.30)", "pct_of_price": 3.0, "fixed": 0.30},
+    {"label": "compute and 30-day hosting per compile", "fixed": 0.15}
+  ],
+  "customers": {
+    "starting": 0,
+    "new_month_1": 120,
+    "new_growth_pct": [15, 8, 4],
+    "churn_monthly_pct": 20,
+    "orders_per_customer_month": 0.5
+  },
+  "cac": 6,
+  "payroll_overhead_pct": 15,
+  "payroll": [
+    {"role": "Founder, Product & Engineering", "monthly": 2000, "start_month": 1},
+    {"role": "Indic Type & Pipeline Engineer", "monthly": 1800, "start_month": 2},
+    {"role": "Creator Community & Growth", "monthly": 1200, "start_month": 4},
+    {"role": "Full-Stack Engineer", "monthly": 2000, "start_month": 13}
+  ],
+  "opex": [
+    {"label": "cloud hosting and temporary storage", "monthly": 400},
+    {"label": "legal, accounting and compliance", "monthly": 350},
+    {"label": "software and typography tools", "monthly": 250}
+  ],
+  "one_off": [
+    {"label": "Indic OpenType shaping audit (Bengali & Hindi)", "month": 2, "cost": 4000},
+    {"label": "Creator & wedding stationer launch campaign", "month": 4, "cost": 5000}
+  ],
+  "use_of_funds": {
+    "Product and Indic engine": 110000,
+    "Creator growth and marketing": 70000,
+    "Operations, legal and hosting": 45000,
+    "Contingency reserve": 25000
+  }
+}
