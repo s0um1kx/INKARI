@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>INKARI - Turn your handwriting into a real font.</title>
-  <meta name="description" content="Write one sheet by hand. Get an installable OpenType font in your own hand. English, Bengali, and Hindi." />
+  <title>INKARI — Turn your handwriting into a real font</title>
+  <meta name="description" content="Write one A4 sheet by hand, take a photo, and download an installable font in your own hand. Bengali, Hindi, and English." />
 
-  <!-- Clean Webfonts: Instrument Serif, Tiro Bangla, Tiro Devanagari Hindi, Kalam, DM Mono -->
+  <!-- Webfonts: Instrument Serif (headings), Geist (body/UI), Geist Mono (specs), Indic specimen fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Tiro+Bangla&family=Tiro+Devanagari+Hindi&family=Kalam:wght@400;700&family=DM+Mono:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&family=Tiro+Bangla&family=Tiro+Devanagari+Hindi&family=Kalam:wght@400;700&display=swap" />
 
   <!-- Favicon & Brand Icons -->
   <link rel="icon" type="image/svg+xml" href="favicon/favicon.svg" />
@@ -18,306 +18,754 @@
   <link rel="shortcut icon" href="favicon/favicon.ico" />
   <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png" />
   <link rel="manifest" href="favicon/site.webmanifest" />
-  <meta name="theme-color" content="#0D0D0D" />
+  <meta name="theme-color" content="#FFFFFF" />
 
-  <link rel="stylesheet" href="style.css?v=4.7" />
+  <link rel="stylesheet" href="style.css?v=6.2" />
 </head>
 <body>
 
-  <!-- Minimal Navigation -->
+  <!-- Top Navigation Band -->
   <nav class="nav">
-    <div class="wrap nav-inner">
+    <div class="swiss-shell nav-inner">
       <a href="#" class="brand" aria-label="INKARI Home">
-        <svg class="brand-logo" width="22" height="22" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+        <svg class="brand-logo" width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
           <path d="M44 36H96V108H160V36H192L212 56V220H160V148L128 180L96 148V220H44Z"/>
         </svg>
-        <span>INKARI</span>
+        <span class="brand-name">INKARI</span>
       </a>
+
       <div class="nav-links">
-        <a href="#how">How it works</a>
+        <a href="#how">Process</a>
         <a href="#specimen">Specimen</a>
         <div class="sheet-dropdown nav-sheet-dropdown" id="nav-sheet-dropdown">
           <button type="button" class="nav-dropdown-trigger" id="nav-sheet-trigger" aria-haspopup="true" aria-expanded="false" aria-label="Download guideline sheets">
-            <span>Download sheet</span>
-            <svg class="dropdown-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            <span>Sheets</span>
+            <svg class="dropdown-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
           </button>
           <div class="sheet-dropdown-menu" role="menu" aria-labelledby="nav-sheet-trigger">
             <a href="guideline-sheet-english.png" download="inkari-english-sheet.png" class="sheet-dropdown-item" role="menuitem">
               <div class="sheet-item-row">
                 <span class="sheet-item-title">English Sheet (Latin)</span>
-                <span class="sheet-item-tag">90 Cells</span>
+                <span class="sheet-item-tag">90 cells</span>
               </div>
-              <span class="sheet-item-desc">A4 grid • A–Z, a–z, 0–9 &amp; punctuation</span>
+              <span class="sheet-item-desc">A4 grid, A to Z, a to z, 0 to 9, punctuation</span>
             </a>
             <a href="guideline-sheet-bengali.png" download="inkari-bengali-sheet.png" class="sheet-dropdown-item" role="menuitem">
               <div class="sheet-item-row">
                 <span class="sheet-item-title">Bengali Sheet (বাংলা)</span>
-                <span class="sheet-item-tag">60 Cells</span>
+                <span class="sheet-item-tag">60 cells</span>
               </div>
-              <span class="sheet-item-desc">A4 grid • ১১ স্বরবর্ণ, ৩৯ ব্যঞ্জনবর্ণ, ১০ কারচিহ্ন</span>
+              <span class="sheet-item-desc">A4 grid, ১১ স্বরবর্ণ, ৩৯ ব্যঞ্জনবর্ণ, ১০ কারচিহ্ন</span>
             </a>
             <a href="guideline-sheet-hindi.png" download="inkari-hindi-sheet.png" class="sheet-dropdown-item" role="menuitem">
               <div class="sheet-item-row">
                 <span class="sheet-item-title">Hindi Sheet (हिन्दी)</span>
-                <span class="sheet-item-tag">60 Cells</span>
+                <span class="sheet-item-tag">60 cells</span>
               </div>
-              <span class="sheet-item-desc">A4 grid • ११ स्वर, ३९ व्यंजन, १० मात्राएँ</span>
+              <span class="sheet-item-desc">A4 grid, ११ स्वर, ३९ व्यंजन, १० मात्राएँ</span>
             </a>
           </div>
         </div>
         <button type="button" class="nav-link-btn" id="nav-feedback-btn">Feedback</button>
-        <button type="button" class="nav-link-btn" id="nav-privacy-btn">Privacy &amp; Terms</button>
+        <button type="button" class="nav-link-btn" id="nav-privacy-btn">Privacy</button>
       </div>
-      <button type="button" class="btn btn-primary btn-glass" id="nav-launch-studio">
+
+      <button type="button" class="btn btn-primary btn-sm" id="nav-launch-studio">
         <span>Launch Studio</span>
-        <svg class="btn-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        <svg class="btn-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
       </button>
+
+      <span class="reg-mark reg-bl" aria-hidden="true"></span>
+      <span class="reg-mark reg-br" aria-hidden="true"></span>
     </div>
   </nav>
 
-  <!-- VIEW 1: MINIMAL LANDING PAGE -->
+  <!-- VIEW 1: LANDING PAGE -->
   <div id="landing-view" class="view-panel active-view">
 
-    <!-- Hero Section -->
-    <header class="hero">
-      <div class="wrap hero-grid">
-        <div class="hero-content">
-        <h1 class="hero-title">Turn your handwriting into a real font.</h1>
-        <p class="hero-lead">
-          Write out the alphabet on paper, snap a photo with your phone, and download an installable font file. Works with Bengali, Hindi, and English.
-        </p>
+    <!-- HERO BAND: 2-Column Swiss Split -->
+    <header class="band hero-band">
+      <div class="swiss-shell hero-grid">
+        <div class="hero-text-cell">
+          <span class="eyebrow">Handwriting to OpenType</span>
+          <h1 class="hero-title">Turn your handwriting into a real font.</h1>
+          <p class="hero-lead">
+            Print one A4 sheet, fill it with a dark pen, and photograph it from above. Your browser builds an installable font file in Bengali, Hindi, or English.
+          </p>
 
-        <div class="hero-actions">
-          <button type="button" class="btn btn-primary btn-glass" id="hero-enter-studio">
-            <span>Launch Font Studio</span>
-            <svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
-          </button>
-          <div class="sheet-dropdown hero-sheet-dropdown" id="hero-sheet-dropdown">
-            <button type="button" class="btn btn-outline btn-dropdown" id="hero-sheet-trigger" aria-haspopup="true" aria-expanded="false" aria-label="Download guideline sheets">
-              <svg class="icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-              <span>Download Sheet</span>
-              <svg class="dropdown-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" id="hero-enter-studio">
+              <span>Launch Font Studio</span>
+              <svg class="btn-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
             </button>
-            <div class="sheet-dropdown-menu" role="menu" aria-labelledby="hero-sheet-trigger">
-              <a href="guideline-sheet-english.png" download="inkari-english-sheet.png" class="sheet-dropdown-item" role="menuitem">
-                <div class="sheet-item-row">
-                  <span class="sheet-item-title">English Sheet (Latin)</span>
-                  <span class="sheet-item-tag">90 Cells</span>
-                </div>
-                <span class="sheet-item-desc">A4 grid • A–Z, a–z, 0–9 &amp; punctuation (100% scale)</span>
-              </a>
-              <a href="guideline-sheet-bengali.png" download="inkari-bengali-sheet.png" class="sheet-dropdown-item" role="menuitem">
-                <div class="sheet-item-row">
-                  <span class="sheet-item-title">Bengali Sheet (বাংলা)</span>
-                  <span class="sheet-item-tag">60 Cells</span>
-                </div>
-                <span class="sheet-item-desc">A4 grid • ১১ স্বরবর্ণ, ৩৯ ব্যঞ্জনবর্ণ, ১০ কারচিহ্ন</span>
-              </a>
-              <a href="guideline-sheet-hindi.png" download="inkari-hindi-sheet.png" class="sheet-dropdown-item" role="menuitem">
-                <div class="sheet-item-row">
-                  <span class="sheet-item-title">Hindi Sheet (हिन्दी)</span>
-                  <span class="sheet-item-tag">60 Cells</span>
-                </div>
-                <span class="sheet-item-desc">A4 grid • ११ स्वर, ३९ व्यंजन, १० मात्राएँ</span>
-              </a>
+
+            <div class="sheet-dropdown hero-sheet-dropdown" id="hero-sheet-dropdown">
+              <button type="button" class="btn btn-outline btn-dropdown" id="hero-sheet-trigger" aria-haspopup="true" aria-expanded="false" aria-label="Download guideline sheets">
+                <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                <span>Download sheet</span>
+                <svg class="dropdown-chevron" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+              <div class="sheet-dropdown-menu" role="menu" aria-labelledby="hero-sheet-trigger">
+                <a href="guideline-sheet-english.png" download="inkari-english-sheet.png" class="sheet-dropdown-item" role="menuitem">
+                  <div class="sheet-item-row">
+                    <span class="sheet-item-title">English Sheet (Latin)</span>
+                    <span class="sheet-item-tag">90 cells</span>
+                  </div>
+                  <span class="sheet-item-desc">A4 grid, A to Z, a to z, 0 to 9, punctuation (100% scale)</span>
+                </a>
+                <a href="guideline-sheet-bengali.png" download="inkari-bengali-sheet.png" class="sheet-dropdown-item" role="menuitem">
+                  <div class="sheet-item-row">
+                    <span class="sheet-item-title">Bengali Sheet (বাংলা)</span>
+                    <span class="sheet-item-tag">60 cells</span>
+                  </div>
+                  <span class="sheet-item-desc">A4 grid, ১১ স্বরবর্ণ, ৩৯ ব্যঞ্জনবর্ণ, ১০ কারচিহ্ন</span>
+                </a>
+                <a href="guideline-sheet-hindi.png" download="inkari-hindi-sheet.png" class="sheet-dropdown-item" role="menuitem">
+                  <div class="sheet-item-row">
+                    <span class="sheet-item-title">Hindi Sheet (हिन्दी)</span>
+                    <span class="sheet-item-tag">60 cells</span>
+                  </div>
+                  <span class="sheet-item-desc">A4 grid, ११ स्वर, ३९ व्यंजन, १० मात्राएँ</span>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-spec-strip" aria-label="Technical specifications">
+            <div class="spec-item">
+              <span class="spec-label">Scripts</span>
+              <span class="spec-value">BN / HI / EN</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label">Processing</span>
+              <span class="spec-value">Local worker</span>
+            </div>
+            <div class="spec-item">
+              <span class="spec-label">License</span>
+              <span class="spec-value">Free, MIT</span>
             </div>
           </div>
         </div>
-      </div>
 
-      <div class="hero-media">
-        <div class="hero-video-card">
-          <video
-            id="hero-video"
-            class="hero-video"
-            src="inkari-chalk.mp4"
-            poster="inkari-chalk-poster.jpg"
-            autoplay
-            loop
-            muted
-            playsinline
-            preload="auto"
-            aria-label="Hand writing with chalk on slate"
-          ></video>
+        <div class="hero-iso-cell">
+          <div class="iso-stage">
+            <!-- Bespoke Neo-Swiss Isometric Blueprint: A4 Sheet -> Optical Scan -> Vector Glyph Plane -->
+            <svg class="iso-svg" viewBox="0 0 440 380" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Isometric technical drawing of an A4 guideline sheet projecting into a vector glyph outline">
+              <!-- Tiny X Registration Marks -->
+              <g stroke="#B8BDC7" stroke-width="1" stroke-linecap="square">
+                <path d="M24 28l6 6m0-6l-6 6"/>
+                <path d="M408 28l6 6m0-6l-6 6"/>
+                <path d="M24 344l6 6m0-6l-6 6"/>
+                <path d="M408 344l6 6m0-6l-6 6"/>
+                <path d="M216 14l6 6m0-6l-6 6"/>
+                <path d="M388 190l6 6m0-6l-6 6"/>
+              </g>
+
+              <!-- Faint Construction Lines -->
+              <g stroke="#D8DCE2" stroke-width="0.8" stroke-dasharray="3 4">
+                <line x1="36" y1="264" x2="404" y2="264"/>
+                <line x1="220" y1="26" x2="220" y2="352"/>
+              </g>
+
+              <!-- Flat Accent Base Plane (Isometric Diamond) -->
+              <polygon points="220,342 384,248 220,154 56,248" fill="#69BF74"/>
+              <polygon points="56,248 220,342 220,349 56,255" fill="#529E5C"/>
+              <polygon points="220,342 384,248 384,255 220,349" fill="#468C50"/>
+
+              <!-- Subtle Blueprint Grid lines on Accent Plane -->
+              <g stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="0.75">
+                <line x1="97" y1="224" x2="261" y2="318"/>
+                <line x1="138" y1="201" x2="302" y2="295"/>
+                <line x1="179" y1="177" x2="343" y2="271"/>
+                <line x1="179" y1="318" x2="343" y2="224"/>
+                <line x1="138" y1="295" x2="302" y2="201"/>
+                <line x1="97" y1="271" x2="261" y2="177"/>
+              </g>
+
+              <!-- Base Paper Stack (Lower Sheet, light grey shading) -->
+              <polygon points="220,298 332,233 220,168 108,233" fill="#EAECEF" stroke="#8C939E" stroke-width="1"/>
+              <polygon points="108,233 220,298 220,305 108,240" fill="#DDE0E5" stroke="#8C939E" stroke-width="1"/>
+              <polygon points="220,298 332,233 332,240 220,305" fill="#CFD4DB" stroke="#8C939E" stroke-width="1"/>
+
+              <!-- Primary A4 Guideline Sheet (White face) -->
+              <polygon points="220,280 332,215 220,150 108,215" fill="#FFFFFF" stroke="#525866" stroke-width="1.2"/>
+              <polygon points="108,215 220,280 220,285 108,220" fill="#F3F4F6" stroke="#525866" stroke-width="1"/>
+              <polygon points="220,280 332,215 332,220 220,285" fill="#E5E7EB" stroke="#525866" stroke-width="1"/>
+
+              <!-- Guideline Grid Lines on A4 Sheet -->
+              <g stroke="#CFD4DB" stroke-width="0.8">
+                <line x1="136" y1="199" x2="248" y2="264"/>
+                <line x1="164" y1="183" x2="276" y2="248"/>
+                <line x1="192" y1="167" x2="304" y2="232"/>
+                <line x1="136" y1="231" x2="248" y2="166"/>
+                <line x1="164" y1="247" x2="276" y2="182"/>
+                <line x1="192" y1="263" x2="304" y2="198"/>
+              </g>
+
+              <!-- 4 Corner Fiducial Squares on Sheet -->
+              <g fill="#111111">
+                <polygon points="220,162 228,167 220,171 212,167"/>
+                <polygon points="126,215 134,220 126,224 118,220"/>
+                <polygon points="314,215 322,220 314,224 306,220"/>
+                <polygon points="220,260 228,265 220,269 212,265"/>
+              </g>
+
+              <!-- Active Highlighted Cell on Sheet -->
+              <polygon points="220,224 248,208 220,192 192,208" fill="#EEF7EF" stroke="#276C31" stroke-width="1"/>
+              <!-- Handwritten ink stroke inside cell -->
+              <path d="M210,209 C214,203 224,200 229,205 C231,208 226,214 218,214 C213,214 213,209 220,207" stroke="#111111" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+
+              <!-- Dotted Vertical Projection Lines (Cell -> Vector Plane) -->
+              <g stroke="#276C31" stroke-width="0.9" stroke-dasharray="3 3">
+                <line x1="192" y1="208" x2="152" y2="108"/>
+                <line x1="248" y1="208" x2="288" y2="108"/>
+                <line x1="220" y1="192" x2="220" y2="69"/>
+                <line x1="220" y1="224" x2="220" y2="147"/>
+              </g>
+
+              <!-- Elevated Vector Glyph Outline Plane -->
+              <polygon points="220,147 288,108 220,69 152,108" fill="#FFFFFF" stroke="#525866" stroke-width="1.2"/>
+              <polygon points="152,108 220,147 220,152 152,113" fill="#F3F4F6" stroke="#525866" stroke-width="1"/>
+              <polygon points="220,147 288,108 288,113 220,152" fill="#E5E7EB" stroke="#525866" stroke-width="1"/>
+
+              <!-- Metric Baseline / Cap-Height Rules on Elevated Plane -->
+              <line x1="172" y1="120" x2="268" y2="120" stroke="#D1D5DB" stroke-width="0.8" stroke-dasharray="2 2"/>
+              <line x1="186" y1="92" x2="254" y2="92" stroke="#D1D5DB" stroke-width="0.8" stroke-dasharray="2 2"/>
+
+              <!-- Vectorized Glyph Outline (Isometric stylized "A" / Indic arch curve) -->
+              <path d="M198,121 L220,86 L242,121 M206,109 L234,109" stroke="#111111" stroke-width="1.75" stroke-linecap="square" stroke-linejoin="miter" fill="none"/>
+
+              <!-- Bezier Anchor Control Points -->
+              <g fill="#FFFFFF" stroke="#276C31" stroke-width="1.2">
+                <rect x="195.5" y="118.5" width="5" height="5"/>
+                <rect x="217.5" y="83.5" width="5" height="5"/>
+                <rect x="239.5" y="118.5" width="5" height="5"/>
+                <rect x="203.5" y="106.5" width="5" height="5"/>
+                <rect x="231.5" y="106.5" width="5" height="5"/>
+              </g>
+
+              <!-- Side Dimension Callout -->
+              <g stroke="#6B7280" stroke-width="0.85">
+                <line x1="346" y1="215" x2="358" y2="215"/>
+                <line x1="346" y1="108" x2="358" y2="108"/>
+                <line x1="354" y1="108" x2="354" y2="215" stroke-dasharray="2 2"/>
+              </g>
+              <text x="364" y="164" fill="#6B7280" font-family="Geist Mono, monospace" font-size="9" letter-spacing="0.06em">TTF</text>
+              <text x="364" y="176" fill="#6B7280" font-family="Geist Mono, monospace" font-size="9" letter-spacing="0.06em">OUT</text>
+            </svg>
+          </div>
+          <div class="iso-caption-bar">
+            <span>FIG. 01 · A4 FIDUCIAL PROJECTION</span>
+            <span>SCALE 1:1</span>
+          </div>
+          <span class="reg-mark reg-bl" aria-hidden="true"></span>
+          <span class="reg-mark reg-br" aria-hidden="true"></span>
         </div>
       </div>
-    </div>
-  </header>
+    </header>
 
-    <!-- Minimal Specimen Section -->
-    <section class="section" id="specimen">
-      <div class="wrap">
-        <div class="specimen-header">
-          <span class="eyebrow">Interactive Specimen</span>
-          <h2>Type with a sample hand.</h2>
-          <p class="sub">Switch scripts or edit the text. Your custom font replaces it once compiled.</p>
+    <!-- PROCESS SECTION HEADER BAND -->
+    <section class="band band-subtle" id="how">
+      <div class="swiss-shell section-head-cell">
+        <span class="eyebrow">The process</span>
+        <h2 class="section-title">Three steps from paper to font file.</h2>
+        <p class="section-sub">No accounts, no font software to learn, and no manual tracing.</p>
+        <span class="reg-mark reg-bl" aria-hidden="true"></span>
+        <span class="reg-mark reg-br" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <!-- PROCESS ROW 1: Text Left (#FFFFFF) / Illustration Right (#FAFAFA) -->
+    <section class="band">
+      <div class="swiss-shell alt-grid">
+        <div class="alt-text-cell">
+          <div class="step-icon-row">
+            <span class="icon-square" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></svg>
+            </span>
+            <span class="eyebrow eyebrow-inline">Step 01</span>
+          </div>
+          <h3 class="alt-title">Print the sheet and write by hand.</h3>
+          <p class="alt-body">
+            Download the A4 guideline grid for English (90 cells), Bengali (60 cells), or Hindi (60 cells). Print at 100% scale and write each letter inside its cell using a black or dark blue pen.
+          </p>
+          <div class="alt-spec-line">A4 PAPER · 100% SCALE · DARK INK</div>
+        </div>
+        <div class="alt-iso-cell">
+          <div class="iso-stage iso-stage-sm">
+            <!-- Step 1 Isometric: A4 Guideline Sheet Stack + Drafting Pen -->
+            <svg class="iso-svg" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Isometric drawing of printed A4 guideline sheets and a drafting pen">
+              <g stroke="#B8BDC7" stroke-width="1" stroke-linecap="square">
+                <path d="M22 24l5 5m0-5l-5 5"/>
+                <path d="M372 24l5 5m0-5l-5 5"/>
+                <path d="M22 270l5 5m0-5l-5 5"/>
+                <path d="M372 270l5 5m0-5l-5 5"/>
+              </g>
+              <line x1="200" y1="22" x2="200" y2="278" stroke="#E1E4E8" stroke-width="0.8" stroke-dasharray="3 4"/>
+
+              <!-- Flat Accent Base Plane -->
+              <polygon points="200,268 342,186 200,104 58,186" fill="#69BF74"/>
+              <polygon points="58,186 200,268 200,274 58,192" fill="#529E5C"/>
+              <polygon points="200,268 342,186 342,192 200,274" fill="#468C50"/>
+
+              <!-- Sheet Stack Layer 2 -->
+              <polygon points="200,234 306,173 200,112 94,173" fill="#EAECEF" stroke="#8C939E" stroke-width="1"/>
+              <polygon points="94,173 200,234 200,242 94,181" fill="#DDE0E5" stroke="#8C939E" stroke-width="1"/>
+              <polygon points="200,234 306,173 306,181 200,242" fill="#CFD4DB" stroke="#8C939E" stroke-width="1"/>
+
+              <!-- Top A4 Sheet -->
+              <polygon points="200,218 306,157 200,96 94,157" fill="#FFFFFF" stroke="#525866" stroke-width="1.2"/>
+              <polygon points="94,157 200,218 200,223 94,162" fill="#F3F4F6" stroke="#525866" stroke-width="1"/>
+              <polygon points="200,218 306,157 306,162 200,223" fill="#E5E7EB" stroke="#525866" stroke-width="1"/>
+
+              <!-- Inner Grid Cells -->
+              <g stroke="#CFD4DB" stroke-width="0.8">
+                <line x1="120" y1="142" x2="226" y2="203"/>
+                <line x1="147" y1="126" x2="253" y2="187"/>
+                <line x1="173" y1="111" x2="279" y2="172"/>
+                <line x1="120" y1="172" x2="226" y2="111"/>
+                <line x1="147" y1="187" x2="253" y2="126"/>
+                <line x1="173" y1="203" x2="279" y2="142"/>
+              </g>
+
+              <!-- 4 Corner Markers -->
+              <g fill="#111111">
+                <polygon points="200,106 207,110 200,114 193,110"/>
+                <polygon points="110,157 117,161 110,165 103,161"/>
+                <polygon points="290,157 297,161 290,165 283,161"/>
+                <polygon points="200,200 207,204 200,208 193,204"/>
+              </g>
+
+              <!-- Written Cell Highlight -->
+              <polygon points="200,172 226,157 200,142 174,157" fill="#EEF7EF" stroke="#276C31" stroke-width="1"/>
+              <path d="M192,158 C195,152 203,150 206,156" stroke="#111111" stroke-width="1.4" stroke-linecap="round" fill="none"/>
+
+              <!-- Dotted Pen Drop Axis -->
+              <line x1="204" y1="156" x2="262" y2="54" stroke="#6B7280" stroke-width="0.9" stroke-dasharray="3 3"/>
+
+              <!-- Technical Isometric Pen -->
+              <g transform="translate(204,156) rotate(-59)">
+                <polygon points="0,0 14,-5 14,5" fill="#FFFFFF" stroke="#111111" stroke-width="1.1" stroke-linejoin="round"/>
+                <polygon points="14,-5 98,-5 98,5 14,5" fill="#FFFFFF" stroke="#525866" stroke-width="1.2"/>
+                <polygon points="14,0 98,0 98,5 14,5" fill="#E5E7EB" stroke="#525866" stroke-width="0.9"/>
+                <rect x="86" y="-5" width="12" height="10" fill="#111111"/>
+                <line x1="0" y1="0" x2="6" y2="0" stroke="#111111" stroke-width="1.4"/>
+              </g>
+            </svg>
+          </div>
+          <span class="reg-mark reg-bl" aria-hidden="true"></span>
+          <span class="reg-mark reg-br" aria-hidden="true"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS ROW 2: Illustration Left (#FAFAFA) / Text Right (#FFFFFF) -->
+    <section class="band">
+      <div class="swiss-shell alt-grid alt-grid-reverse">
+        <div class="alt-iso-cell">
+          <div class="iso-stage iso-stage-sm">
+            <!-- Step 2 Isometric: Camera Frame Straightening 4 Fiducials -->
+            <svg class="iso-svg" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Isometric drawing of a phone camera detecting four corner markers on a sheet">
+              <g stroke="#B8BDC7" stroke-width="1" stroke-linecap="square">
+                <path d="M22 24l5 5m0-5l-5 5"/>
+                <path d="M372 24l5 5m0-5l-5 5"/>
+                <path d="M22 270l5 5m0-5l-5 5"/>
+                <path d="M372 270l5 5m0-5l-5 5"/>
+              </g>
+              <line x1="200" y1="22" x2="200" y2="278" stroke="#E1E4E8" stroke-width="0.8" stroke-dasharray="3 4"/>
+
+              <!-- Flat Accent Base Plane -->
+              <polygon points="200,268 342,186 200,104 58,186" fill="#69BF74"/>
+              <polygon points="58,186 200,268 200,274 58,192" fill="#529E5C"/>
+              <polygon points="200,268 342,186 342,192 200,274" fill="#468C50"/>
+
+              <!-- Tilted Sheet on Base Plane -->
+              <polygon points="200,248 308,182 198,136 92,198" fill="#FFFFFF" stroke="#525866" stroke-width="1.2"/>
+              <polygon points="92,198 200,248 200,253 92,203" fill="#EAECEF" stroke="#525866" stroke-width="0.9"/>
+              <polygon points="200,248 308,182 308,187 200,253" fill="#DDE0E5" stroke="#525866" stroke-width="0.9"/>
+
+              <!-- 4 Fiducial Squares -->
+              <g fill="#111111">
+                <rect x="194" y="143" width="8" height="8" transform="rotate(24 198 147)"/>
+                <rect x="106" y="193" width="8" height="8" transform="rotate(24 110 197)"/>
+                <rect x="284" y="179" width="8" height="8" transform="rotate(24 288 183)"/>
+                <rect x="196" y="232" width="8" height="8" transform="rotate(24 200 236)"/>
+              </g>
+
+              <!-- Dotted Keystone Correction Rays (4 distinct corners) -->
+              <g stroke="#276C31" stroke-width="0.95" stroke-dasharray="3 3">
+                <line x1="198" y1="147" x2="200" y2="42"/>
+                <line x1="110" y1="197" x2="152" y2="66"/>
+                <line x1="288" y1="183" x2="248" y2="66"/>
+                <line x1="200" y1="236" x2="200" y2="90"/>
+              </g>
+
+              <!-- Floating Isometric Phone / Scanner Frame -->
+              <polygon points="200,104 268,66 200,28 132,66" fill="#FFFFFF" stroke="#111111" stroke-width="1.3"/>
+              <polygon points="132,66 200,104 200,111 132,73" fill="#E5E7EB" stroke="#111111" stroke-width="1.1"/>
+              <polygon points="200,104 268,66 268,73 200,111" fill="#D1D5DB" stroke="#111111" stroke-width="1.1"/>
+
+              <!-- Camera Screen Inner Crop Rect -->
+              <polygon points="200,94 252,66 200,38 148,66" fill="#FAFAFA" stroke="#8C939E" stroke-width="0.9"/>
+              <!-- Corner Reticles inside screen -->
+              <g stroke="#276C31" stroke-width="1.3">
+                <path d="M192 46l8-4 8 4"/>
+                <path d="M192 86l8 4 8-4"/>
+                <path d="M160 62l-8 4 8 4"/>
+                <path d="M240 62l8 4-8 4"/>
+              </g>
+              <circle cx="200" cy="66" r="4" fill="#EEF7EF" stroke="#276C31" stroke-width="1.1"/>
+            </svg>
+          </div>
+        </div>
+        <div class="alt-text-cell">
+          <div class="step-icon-row">
+            <span class="icon-square" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><rect x="7" y="7" width="10" height="10"/></svg>
+            </span>
+            <span class="eyebrow eyebrow-inline">Step 02</span>
+          </div>
+          <h3 class="alt-title">Photograph the page from above.</h3>
+          <p class="alt-body">
+            Keep the paper flat in even light with all four black corner squares inside the frame. The browser straightens perspective distortion, cleans shadows, and isolates each glyph cell automatically.
+          </p>
+          <div class="alt-spec-line">JPG / PNG / HEIC · 15 MB LIMIT · 4-CORNER LOCK</div>
+          <span class="reg-mark reg-bl" aria-hidden="true"></span>
+          <span class="reg-mark reg-br" aria-hidden="true"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS ROW 3: Text Left (#FFFFFF) / Illustration Right (#FAFAFA) -->
+    <section class="band">
+      <div class="swiss-shell alt-grid">
+        <div class="alt-text-cell">
+          <div class="step-icon-row">
+            <span class="icon-square" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="9" y1="15" x2="15" y2="15"/><line x1="12" y1="12" x2="12" y2="18"/></svg>
+            </span>
+            <span class="eyebrow eyebrow-inline">Step 03</span>
+          </div>
+          <h3 class="alt-title">Compile and install your own font.</h3>
+          <p class="alt-body">
+            Each written character is traced into clean vector outlines and compiled into an installable font file right in your browser. Test it live, copy the <code>@font-face</code> snippet, or share a 30-day preview link.
+          </p>
+          <div class="alt-spec-line">OPENTYPE / TRUETYPE · ZERO SUBSCRIPTIONS</div>
+        </div>
+        <div class="alt-iso-cell">
+          <div class="iso-stage iso-stage-sm">
+            <!-- Step 3 Isometric: Layered OpenType Table Stack -->
+            <svg class="iso-svg" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Isometric drawing of layered font binary tables compiling into an installable typeface">
+              <g stroke="#B8BDC7" stroke-width="1" stroke-linecap="square">
+                <path d="M22 24l5 5m0-5l-5 5"/>
+                <path d="M372 24l5 5m0-5l-5 5"/>
+                <path d="M22 270l5 5m0-5l-5 5"/>
+                <path d="M372 270l5 5m0-5l-5 5"/>
+              </g>
+              <line x1="200" y1="22" x2="200" y2="278" stroke="#E1E4E8" stroke-width="0.8" stroke-dasharray="3 4"/>
+
+              <!-- Flat Accent Base Plane -->
+              <polygon points="200,268 342,186 200,104 58,186" fill="#69BF74"/>
+              <polygon points="58,186 200,268 200,274 58,192" fill="#529E5C"/>
+              <polygon points="200,268 342,186 342,192 200,274" fill="#468C50"/>
+
+              <!-- Vertical Datum Guide Lines (Exploded Assembly Axes) -->
+              <g stroke="#276C31" stroke-width="0.8" stroke-dasharray="2 3" stroke-opacity="0.75">
+                <line x1="126" y1="101" x2="126" y2="193"/>
+                <line x1="274" y1="101" x2="274" y2="193"/>
+                <line x1="200" y1="144" x2="200" y2="236"/>
+                <line x1="200" y1="42" x2="200" y2="58"/>
+              </g>
+
+              <!-- Layer 1: cmap table -->
+              <polygon points="200,236 274,193 200,150 126,193" fill="#FFFFFF" stroke="#525866" stroke-width="1.1"/>
+              <polygon points="126,193 200,236 200,247 126,204" fill="#F3F4F6" stroke="#525866" stroke-width="1"/>
+              <polygon points="200,236 274,193 274,204 200,247" fill="#DDE0E5" stroke="#525866" stroke-width="1"/>
+              <text x="284" y="200" fill="#6B7280" font-family="Geist Mono, monospace" font-size="9">cmap</text>
+
+              <!-- Layer 2: glyf table -->
+              <polygon points="200,192 274,149 200,106 126,149" fill="#FFFFFF" stroke="#525866" stroke-width="1.1"/>
+              <polygon points="126,149 200,192 200,203 126,160" fill="#F3F4F6" stroke="#525866" stroke-width="1"/>
+              <polygon points="200,192 274,149 274,160 200,203" fill="#DDE0E5" stroke="#525866" stroke-width="1"/>
+              <text x="284" y="156" fill="#6B7280" font-family="Geist Mono, monospace" font-size="9">glyf</text>
+
+              <!-- Layer 3: Top Compiled Font Plate -->
+              <polygon points="200,144 274,101 200,58 126,101" fill="#FFFFFF" stroke="#111111" stroke-width="1.3"/>
+              <polygon points="126,101 200,144 200,154 126,111" fill="#F3F4F6" stroke="#111111" stroke-width="1"/>
+              <polygon points="200,144 274,101 274,111 200,154" fill="#E5E7EB" stroke="#111111" stroke-width="1"/>
+              <text x="284" y="108" fill="#111111" font-family="Geist Mono, monospace" font-size="9">.ttf</text>
+
+              <!-- Glyph symbol on top plate -->
+              <path d="M180,108 L200,82 L220,108 M187,99 L213,99" stroke="#111111" stroke-width="1.8" stroke-linecap="square" fill="none"/>
+              <rect x="197.5" y="79.5" width="5" height="5" fill="#69BF74" stroke="#111111" stroke-width="0.9"/>
+              <rect x="177.5" y="105.5" width="5" height="5" fill="#FFFFFF" stroke="#276C31" stroke-width="1"/>
+              <rect x="217.5" y="105.5" width="5" height="5" fill="#FFFFFF" stroke="#276C31" stroke-width="1"/>
+            </svg>
+          </div>
+          <span class="reg-mark reg-bl" aria-hidden="true"></span>
+          <span class="reg-mark reg-br" aria-hidden="true"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE SPECIMEN BAND -->
+    <section class="band" id="specimen">
+      <div class="swiss-shell">
+        <div class="section-head-cell band-subtle-cell">
+          <span class="eyebrow">Interactive specimen</span>
+          <h2 class="section-title">Type with a sample hand.</h2>
+          <p class="section-sub">Switch scripts or edit the text directly. Your compiled font replaces this sample inside the studio.</p>
         </div>
 
-        <div class="specimen-box">
+        <div class="specimen-shell">
+          <!-- Toolbar -->
           <div class="specimen-bar">
             <div class="script-tabs" role="tablist" aria-label="Script Selection">
               <button type="button" class="tab-btn" role="tab" aria-selected="false" data-k="en">English (Latin)</button>
               <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-k="bn">Bengali (বাংলা)</button>
               <button type="button" class="tab-btn" role="tab" aria-selected="false" data-k="hi">Hindi (हिन्दी)</button>
             </div>
-
             <div class="specimen-font-badge" id="specimen-font-badge">
               Active Typeface: <strong>INKARI Bangla (inkari-bengali.otf)</strong>
             </div>
           </div>
 
+          <!-- Editable Specimen Plate -->
           <div class="specimen-canvas" id="hero-canvas-plate">
-            <textarea 
-              id="hero-live-text" 
-              class="specimen-textarea" 
-              rows="3" 
-              spellcheck="false" 
+            <textarea
+              id="hero-live-text"
+              class="specimen-textarea"
+              rows="3"
+              spellcheck="false"
               aria-label="Interactive Specimen Text"
               style="font-family: 'INKARI Bangla', 'Tiro Bangla', serif;"
             >আমার বাংলা ভাষা ও নিজের হাতের লেখা। INKARI দিয়ে নিজের বাংলা ফন্ট বানান।</textarea>
           </div>
+
+          <!-- Character Matrix & Inspector -->
+          <div class="matrix-layout">
+            <div class="matrix-grid-col">
+              <div class="matrix-grid" id="cells" role="group" aria-label="Character Matrix"></div>
+            </div>
+            <div class="glyph-card">
+              <span class="glyph-card-label">Glyph inspector</span>
+              <div class="glyph-crosshair-box">
+                <b id="big" class="glyph-card-char" style="font-family: 'INKARI Bangla', 'Tiro Bangla', serif;">অ</b>
+              </div>
+              <span id="cp" class="glyph-card-cp">U+0985</span>
+            </div>
+          </div>
+
+          <!-- Specimen Roster + Waterfall + Prose (Unified Swiss Hairline Grid) -->
+          <div class="type-specimen-deck">
+            <div class="specimen-cell specimen-cell-full">
+              <div class="specimen-card-head">
+                <span class="specimen-card-title">Character set &amp; glyph roster</span>
+                <span class="specimen-card-tag" id="specimen-deck-tag">60 Bengali Glyphs</span>
+              </div>
+              <div class="specimen-alphabet-block" id="specimen-deck-roster">
+                <div>
+                  <span class="meta-label">স্বরবর্ণ (Vowels, 11)</span>
+                  <div class="specimen-alphabet-row" style="font-family: 'INKARI Bangla', 'Tiro Bangla', serif;">অ  আ  ই  ঈ  উ  ঊ  ঋ  এ  ঐ  ও  ঔ</div>
+                </div>
+                <div>
+                  <span class="meta-label">ব্যঞ্জনবর্ণ ও বিশেষ চিহ্ন (Consonants and specials, 39)</span>
+                  <div class="specimen-alphabet-row" style="font-family: 'INKARI Bangla', 'Tiro Bangla', serif;">ক  খ  গ  ঘ  ঙ  চ  ছ  জ  ঝ  ঞ  ট  ঠ  ড  ঢ  ণ  ত  থ  দ  ধ  ন  প  ফ  ব  ভ  ম  য  র  ল  শ  ষ  স  হ  ড়  ঢ়  য়  ৎ  ং  ঃ  ঁ</div>
+                </div>
+                <div>
+                  <span class="meta-label">কারচিহ্ন (Vowel signs / matras, 10)</span>
+                  <div class="specimen-alphabet-row" style="font-family: 'INKARI Bangla', 'Tiro Bangla', serif;">া   ি   ী   ু   ূ   ৃ   ে   ৈ   ো   ৌ</div>
+                </div>
+              </div>
+            </div>
+
+            <div class="specimen-deck-split">
+              <div class="specimen-cell specimen-cell-subtle">
+                <div class="specimen-card-head">
+                  <span class="specimen-card-title">Optical scale</span>
+                  <span class="specimen-card-tag">48px to 18px</span>
+                </div>
+                <div class="specimen-waterfall" id="specimen-deck-waterfall">
+                  <div class="waterfall-row">
+                    <span class="waterfall-size">48px</span>
+                    <p class="waterfall-text waterfall-48" style="font-family: 'INKARI Bangla', 'Tiro Bangla', serif;">আমার বাংলা ভাষা ও নিজের হাতের লেখা</p>
+                  </div>
+                  <div class="waterfall-row">
+                    <span class="waterfall-size">32px</span>
+                    <p class="waterfall-text waterfall-32" style="font-family: 'INKARI Bangla', 'Tiro Bangla', serif;">INKARI দিয়ে তৈরি আপনার নিজস্ব বাংলা ফন্ট</p>
+                  </div>
+                  <div class="waterfall-row">
+                    <span class="waterfall-size">24px</span>
+                    <p class="waterfall-text waterfall-24" style="font-family: 'INKARI Bangla', 'Tiro Bangla', serif;">আমি বাংলায় গান গাই, আমি বাংলায় কথা বলি</p>
+                  </div>
+                  <div class="waterfall-row">
+                    <span class="waterfall-size">18px</span>
+                    <p class="waterfall-text waterfall-18" style="font-family: 'INKARI Bangla', 'Tiro Bangla', serif;">কাগজ আর কালির স্বাভাবিক টানে তৈরি আপনার নিজস্ব বাংলা ফন্ট।</p>
+                  </div>
+                </div>
+              </div>
+
+              <div class="specimen-cell">
+                <div class="specimen-card-head">
+                  <span class="specimen-card-title">Continuous prose</span>
+                  <span class="specimen-card-tag">Body rhythm</span>
+                </div>
+                <p class="specimen-prose" id="specimen-deck-prose" style="font-family: 'INKARI Bangla', 'Tiro Bangla', serif;">
+                  কাগজে কলমে লেখা প্রতিটি হরফের নিজস্ব একটি টান থাকে। সেই স্বাভাবিক রেখাগুলোকে ধরে রেখে আপনার হাতের লেখাকে সরাসরি ডিজিটাল ফন্টে রূপান্তর করে INKARI।
+                </p>
+              </div>
+            </div>
+          </div>
         </div>
 
-        <!-- Glyph Matrix & Inspector -->
-        <div class="matrix-layout">
-          <div class="matrix-grid-col">
-            <div class="matrix-grid" id="cells" role="group" aria-label="Character Matrix"></div>
-          </div>
-          <div class="glyph-card">
-            <span class="glyph-card-label">Glyph Inspector</span>
-            <b id="big" class="glyph-card-char" style="font-family: 'INKARI Bangla', 'Tiro Bangla', serif;">অ</b>
-            <span id="cp" class="glyph-card-cp">U+0985</span>
-          </div>
+        <span class="reg-mark reg-bl" aria-hidden="true"></span>
+        <span class="reg-mark reg-br" aria-hidden="true"></span>
+      </div>
+    </section>
+
+    <!-- TRUST & PRIVACY: ANNOTATED DOCUMENT MOTIF -->
+    <section class="band" id="privacy-summary">
+      <div class="swiss-shell alt-grid">
+        <div class="alt-text-cell">
+          <span class="eyebrow">Privacy &amp; ownership</span>
+          <h2 class="alt-title">Your handwriting stays on your device.</h2>
+          <p class="alt-body">
+            Photos never leave your browser. The compiler runs inside a local Web Worker, with no account wall, no tracking cookies, and no AI model training on your pages.
+          </p>
+
+          <ul class="trust-spec-list">
+            <li>
+              <span class="icon-square icon-square-sm" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="1"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/></svg>
+              </span>
+              <div>
+                <div class="trust-spec-title">Local Web Worker</div>
+                <div class="trust-spec-desc">Decoded, aligned, and discarded in browser memory.</div>
+              </div>
+            </li>
+            <li>
+              <span class="icon-square icon-square-sm" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+              </span>
+              <div>
+                <div class="trust-spec-title">No AI training</div>
+                <div class="trust-spec-desc">Zero training datasets. No opt-out switch needed.</div>
+              </div>
+            </li>
+            <li>
+              <span class="icon-square icon-square-sm" aria-hidden="true">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg>
+              </span>
+              <div>
+                <div class="trust-spec-title">Optional 30-day links</div>
+                <div class="trust-spec-desc">Only clicking Share uploads the final font binary.</div>
+              </div>
+            </li>
+          </ul>
         </div>
 
-        <!-- Full Typographic Specimen Deck (INKARI Type Showcase) -->
-        <div class="type-specimen-deck">
-          
-          <!-- Card 1: Complete Character Sets -->
-          <div class="specimen-card">
-            <div class="specimen-card-head">
-              <span class="specimen-card-title">Character Set &amp; Glyph Roster</span>
-              <span class="specimen-card-tag" id="specimen-deck-tag">60 Bengali Glyphs • All Supported Characters</span>
+        <div class="alt-iso-cell doc-cell">
+          <div class="trust-doc" aria-label="Annotated privacy specification sheet">
+            <div class="trust-doc-head">
+              <span class="trust-doc-id"><span class="doc-status-dot" aria-hidden="true"></span>DOC / INK-PRIV-01</span>
+              <span class="trust-doc-rev">REV. 2026</span>
             </div>
-            <div class="specimen-alphabet-block" id="specimen-deck-roster">
-              <div>
-                <span class="meta-label">স্বরবর্ণ (Vowels • 11)</span>
-                <div class="specimen-alphabet-row" style="font-family: 'INKARI Bangla', 'Tiro Bangla', serif;">অ  আ  ই  ঈ  উ  ঊ  ঋ  এ  ঐ  ও  ঔ</div>
+
+            <div class="trust-doc-body">
+              <div class="trust-doc-heading">Data handling declaration</div>
+
+              <div class="trust-doc-row">
+                <span class="trust-doc-key">Raw photo upload</span>
+                <span class="trust-doc-val">Never transmitted</span>
               </div>
-              <div>
-                <span class="meta-label">ব্যঞ্জনবর্ণ ও বিশেষ চিহ্ন (Consonants &amp; Specials • 39)</span>
-                <div class="specimen-alphabet-row" style="font-family: 'INKARI Bangla', 'Tiro Bangla', serif;">ক  খ  গ  ঘ  ঙ  চ  ছ  জ  ঝ  ঞ  ট  ঠ  ড  ঢ  ণ  ত  থ  দ  ধ  ন  প  ফ  ব  ভ  ম  য  র  ল  শ  ষ  স  হ  ড়  ঢ়  য়  ৎ  ং  ঃ  ঁ</div>
+              <div class="trust-doc-row">
+                <span class="trust-doc-key">ML / AI training</span>
+                <span class="trust-doc-val trust-doc-circled">
+                  0% permitted
+                  <svg class="hand-circle-svg" viewBox="0 0 138 38" fill="none" preserveAspectRatio="none" aria-hidden="true">
+                    <path d="M12,21 C10,7 66,3 116,8 C134,10 136,24 120,30 C92,37 28,36 11,28 C3,24 6,13 24,9" stroke="#69BF74" stroke-width="1.8" stroke-linecap="round"/>
+                  </svg>
+                </span>
               </div>
-              <div>
-                <span class="meta-label">কারচিহ্ন (Vowel Signs / Matras • 10)</span>
-                <div class="specimen-alphabet-row" style="font-family: 'INKARI Bangla', 'Tiro Bangla', serif;">া   ি   ী   ু   ূ   ৃ   ে   ৈ   ো   ৌ</div>
+              <div class="trust-doc-row">
+                <span class="trust-doc-key">Accounts &amp; cookies</span>
+                <span class="trust-doc-val">None required</span>
+              </div>
+              <div class="trust-doc-row">
+                <span class="trust-doc-key">Shared font TTL</span>
+                <span class="trust-doc-val">30 days auto-purge</span>
+              </div>
+              <div class="trust-doc-row">
+                <span class="trust-doc-key">Source license</span>
+                <span class="trust-doc-val">MIT open source</span>
+              </div>
+
+              <!-- Stamp & Handwritten Accent Signature -->
+              <div class="trust-doc-signoff">
+                <div class="sig-block">
+                  <svg class="sig-svg" viewBox="0 0 164 46" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M8,32 C16,12 24,6 28,16 C31,24 18,32 24,34 C32,37 41,20 44,24 C47,28 45,33 52,31 C59,28 62,21 67,22 C71,23 68,32 76,30 C83,28 89,14 93,10 C95,8 90,29 94,31 C98,33 108,22 114,22 C119,22 118,30 126,28 C136,26 146,20 156,22" stroke="#276C31" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                  <div class="sig-rule"></div>
+                  <div class="sig-caption">Soumik, Author</div>
+                </div>
+
+                <!-- Circular Blueprint Certification Stamp -->
+                <svg class="cert-stamp" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Verified Local Only MIT Stamp">
+                  <circle cx="50" cy="50" r="44" stroke="#69BF74" stroke-width="1.8" stroke-dasharray="4 2"/>
+                  <circle cx="50" cy="50" r="36" stroke="#276C31" stroke-width="1"/>
+                  <text x="50" y="34" text-anchor="middle" fill="#276C31" font-family="Geist Mono, monospace" font-size="7.5" letter-spacing="0.14em">VERIFIED</text>
+                  <line x1="25" y1="41" x2="75" y2="41" stroke="#69BF74" stroke-width="1"/>
+                  <text x="50" y="53" text-anchor="middle" fill="#111111" font-family="Geist Mono, monospace" font-size="8.5" font-weight="500" letter-spacing="0.06em">LOCAL ONLY</text>
+                  <line x1="25" y1="60" x2="75" y2="60" stroke="#69BF74" stroke-width="1"/>
+                  <text x="50" y="72" text-anchor="middle" fill="#276C31" font-family="Geist Mono, monospace" font-size="7" letter-spacing="0.12em">NO AI · MIT</text>
+                </svg>
               </div>
             </div>
           </div>
-
-          <!-- Card 2: Optical Size Waterfall -->
-          <div class="specimen-card">
-            <div class="specimen-card-head">
-              <span class="specimen-card-title">Optical Scale &amp; Proportions</span>
-              <span class="specimen-card-tag">Size Waterfall</span>
-            </div>
-            <div class="specimen-waterfall" id="specimen-deck-waterfall">
-              <div class="waterfall-row">
-                <span class="waterfall-size">48px</span>
-                <p class="waterfall-text waterfall-48" style="font-family: 'INKARI Bangla', 'Tiro Bangla', serif;">আমার বাংলা ভাষা ও নিজের হাতের লেখা</p>
-              </div>
-              <div class="waterfall-row">
-                <span class="waterfall-size">32px</span>
-                <p class="waterfall-text waterfall-32" style="font-family: 'INKARI Bangla', 'Tiro Bangla', serif;">INKARI দিয়ে তৈরি আপনার নিজস্ব বাংলা ফন্ট</p>
-              </div>
-              <div class="waterfall-row">
-                <span class="waterfall-size">24px</span>
-                <p class="waterfall-text waterfall-24" style="font-family: 'INKARI Bangla', 'Tiro Bangla', serif;">আমি বাংলায় গান গাই, আমি বাংলায় কথা বলি</p>
-              </div>
-              <div class="waterfall-row">
-                <span class="waterfall-size">18px</span>
-                <p class="waterfall-text waterfall-18" style="font-family: 'INKARI Bangla', 'Tiro Bangla', serif;">কাগজ আর কালির স্বাভাবিক টানে তৈরি আপনার নিজস্ব বাংলা ফন্ট।</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Card 3: Continuous Prose Readability -->
-          <div class="specimen-card">
-            <div class="specimen-card-head">
-              <span class="specimen-card-title">Editorial Prose &amp; Continuous Rhythm</span>
-              <span class="specimen-card-tag">Body Readability</span>
-            </div>
-            <p class="specimen-prose" id="specimen-deck-prose" style="font-family: 'INKARI Bangla', 'Tiro Bangla', serif;">
-              কাগজে কলমে লেখা প্রতিটি হরফের নিজস্ব একটি টান থাকে। সেই স্বাভাবিক রেখাগুলোকে ধরে রেখে আপনার হাতের লেখাকে সরাসরি ডিজিটাল ফন্টে রূপান্তর করে INKARI।
-            </p>
-          </div>
-
+          <span class="reg-mark reg-bl" aria-hidden="true"></span>
+          <span class="reg-mark reg-br" aria-hidden="true"></span>
         </div>
       </div>
     </section>
 
-    <!-- Minimal How It Works Section -->
-    <section class="section" id="how">
-      <div class="wrap">
-        <div class="section-heading">
-          <span class="eyebrow">The Process</span>
-          <h2>One sheet in. One font out.</h2>
+    <!-- CTA BAND: Flat Swiss Split -->
+    <section class="band" id="cta">
+      <div class="swiss-shell cta-grid">
+        <div class="cta-text-cell">
+          <span class="eyebrow">Start now</span>
+          <h2 class="cta-title">Make your font today.</h2>
+          <p class="cta-sub">Free, accountless, and open source. Works in your browser right away.</p>
         </div>
-
-        <div class="steps-grid">
-          <div class="step-col">
-            <span class="step-num">01</span>
-            <h3>Print &amp; write</h3>
-            <p>Download the free A4 sheet. Fill each character cell with your preferred pen in dark ink.</p>
-          </div>
-          <div class="step-col">
-            <span class="step-num">02</span>
-            <h3>Snap a photo</h3>
-            <p>Photograph the paper directly from above with your phone. Four corner markers straighten and crop your page automatically.</p>
-          </div>
-          <div class="step-col">
-            <span class="step-num">03</span>
-            <h3>Install &amp; own</h3>
-            <p>Converts your ink strokes into an installable OpenType (.otf) font for your computer and phone.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Atmospheric CTA Banner -->
-    <section class="section cta-section" id="cta">
-      <div class="wrap text-center cta-content">
-        <h2 class="cta-title">Make your font today.</h2>
-        <p class="cta-sub">Free and open source. Runs entirely in your browser and on your machine.</p>
-        <div class="hero-actions justify-center cta-actions">
-          <button type="button" class="btn btn-primary btn-cta-primary btn-glass" id="cta-enter-studio">
+        <div class="cta-action-cell">
+          <button type="button" class="btn btn-primary" id="cta-enter-studio">
             <span>Launch Font Studio</span>
-            <svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            <svg class="btn-arrow" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
           </button>
+          <a href="https://github.com/s0um1kx/INKARI" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+            <span>View source</span>
+          </a>
         </div>
+        <span class="reg-mark reg-bl" aria-hidden="true"></span>
+        <span class="reg-mark reg-br" aria-hidden="true"></span>
       </div>
     </section>
 
-    <!-- Full Sitemap Footer with Giant Wordmark (footer-9 style) -->
-    <footer class="fathom-footer" id="main-footer">
-      <div class="wrap fathom-footer-wrap">
-        
-        <!-- Top Sitemap Grid (4 Columns) -->
+    <!-- FOOTER: 4-Column Hairline Grid + Architectural Wordmark -->
+    <footer class="band band-subtle" id="main-footer">
+      <div class="swiss-shell footer-shell">
         <div class="fathom-sitemap">
-          
-          <!-- Col 1: Navigation -->
           <div class="fathom-col">
             <span class="fathom-col-title">Navigation</span>
             <ul class="fathom-links">
-              <li><a href="#how">How it works</a></li>
+              <li><a href="#how">Process</a></li>
               <li><a href="#specimen">Interactive Specimen</a></li>
-              <li><button type="button" class="fathom-action-link" id="footer-launch-studio">Launch Studio <svg class="inline-arrow" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button></li>
+              <li><button type="button" class="fathom-action-link" id="footer-launch-studio">Launch Studio <svg class="inline-arrow" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></button></li>
             </ul>
           </div>
 
-          <!-- Col 2: Guideline Sheets -->
           <div class="fathom-col">
-            <span class="fathom-col-title">Guideline Sheets</span>
+            <span class="fathom-col-title">Guideline sheets</span>
             <ul class="fathom-links">
               <li><a href="guideline-sheet-bengali.png" download="inkari-bengali-sheet.png">Bengali Sheet (বাংলা)</a></li>
               <li><a href="guideline-sheet-hindi.png" download="inkari-hindi-sheet.png">Hindi Sheet (हिन्दी)</a></li>
@@ -325,7 +773,6 @@
             </ul>
           </div>
 
-          <!-- Col 3: Resources -->
           <div class="fathom-col">
             <span class="fathom-col-title">Resources</span>
             <ul class="fathom-links">
@@ -335,375 +782,354 @@
             </ul>
           </div>
 
-          <!-- Col 4: Legal & Contact -->
           <div class="fathom-col">
-            <span class="fathom-col-title">Ethics &amp; Legal</span>
+            <span class="fathom-col-title">Ethics &amp; legal</span>
             <ul class="fathom-links">
               <li><button type="button" class="fathom-action-link" id="footer-privacy-btn">Privacy &amp; Terms</button></li>
               <li><a href="mailto:soumik.workmail@gmail.com?subject=INKARI%20Data%20Takedown%20/%20Inquiry">Data Takedown</a></li>
               <li><a href="mailto:soumik.workmail@gmail.com">Contact Author</a></li>
             </ul>
           </div>
-
         </div>
 
-        <!-- Wordmark with elegant breathing room -->
         <div class="fathom-wordmark-container">
           <div class="fathom-wordmark" aria-hidden="true">INKARI</div>
+          <div class="footer-meta-row">
+            <span>MIT OPEN SOURCE</span>
+            <span>BENGALI · HINDI · ENGLISH</span>
+          </div>
         </div>
-
       </div>
     </footer>
 
   </div>
 
-  <!-- VIEW 2: THE STUDIO WORKBENCH (Atelier Two-Stage Flow) -->
+  <!-- VIEW 2: STUDIO WORKBENCH (Two-Stage Atelier Flow) -->
   <main id="studio-view" class="view-panel studio-panel" hidden>
-    <div class="wrap">
-      
-      <!-- Studio Header Bar -->
-      <div class="studio-topbar">
-        <div class="studio-topbar-left">
-          <button type="button" class="btn btn-outline btn-sm" id="studio-back-btn">
-            <svg class="btn-back-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
-            <span>Back to Overview</span>
+    <div class="band studio-topbar-band">
+      <div class="swiss-shell studio-topbar">
+        <button type="button" class="btn btn-outline btn-sm" id="studio-back-btn">
+          <svg class="btn-back-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+          <span>Back to overview</span>
+        </button>
+
+        <div class="studio-stage-tabs" role="tablist" aria-label="Studio Stages">
+          <button type="button" class="studio-stage-tab active" id="tab-stage-sheet" data-stage="sheet" role="tab" aria-selected="true" aria-controls="stage-sheet-panel">
+            <span class="stage-tab-step">1</span>
+            <span>Guideline sheet</span>
           </button>
-          
-          <!-- Segmented Stage Switcher -->
-          <div class="studio-stage-tabs" role="tablist" aria-label="Studio Stages">
-            <button type="button" class="studio-stage-tab active" id="tab-stage-sheet" data-stage="sheet" role="tab" aria-selected="true" aria-controls="stage-sheet-panel">
-              <span class="stage-tab-step">1</span>
-              <span>Guideline Sheet</span>
-            </button>
-            <button type="button" class="studio-stage-tab" id="tab-stage-workbench" data-stage="workbench" role="tab" aria-selected="false" aria-controls="stage-workbench-panel">
-              <span class="stage-tab-step">2</span>
-              <span>Upload &amp; Studio</span>
-            </button>
-          </div>
+          <button type="button" class="studio-stage-tab" id="tab-stage-workbench" data-stage="workbench" role="tab" aria-selected="false" aria-controls="stage-workbench-panel">
+            <span class="stage-tab-step">2</span>
+            <span>Upload &amp; studio</span>
+          </button>
         </div>
+        <span class="reg-mark reg-bl" aria-hidden="true"></span>
+        <span class="reg-mark reg-br" aria-hidden="true"></span>
       </div>
+    </div>
 
-      <!-- STAGE 1: GET GUIDELINE SHEET (PREPARATION MODE) -->
-      <section id="stage-sheet-panel" class="studio-stage-panel active" aria-labelledby="studio-sheet-title">
-        <div class="sheet-atelier-layout">
-          
-          <!-- Visual Sheet Preview Plate -->
-          <div class="sheet-atelier-preview-box">
-            <div class="sheet-board-card" id="sheet-preview-showcase" role="button" tabindex="0" aria-label="Click to inspect full guideline sheet">
-              <img id="studio-sheet-img" src="guideline-sheet-english.png" alt="English Guideline Sheet Preview" class="sheet-board-img" />
-              <div class="sheet-board-overlay">
-                <span class="sheet-board-badge" id="studio-sheet-badge">10×9 Grid • 90 Cells</span>
-                <span class="sheet-board-zoom-hint">Preview Full Size ↗</span>
+    <div class="band studio-main-band">
+      <div class="swiss-shell">
+
+        <!-- STAGE 1: GUIDELINE SHEET -->
+        <section id="stage-sheet-panel" class="studio-stage-panel active" aria-labelledby="studio-sheet-title">
+          <div class="sheet-atelier-layout">
+            <div class="sheet-atelier-preview-box">
+              <div class="sheet-board-card" id="sheet-preview-showcase" role="button" tabindex="0" aria-label="Click to inspect full guideline sheet">
+                <img id="studio-sheet-img" src="guideline-sheet-english.png" alt="English Guideline Sheet Preview" class="sheet-board-img" />
+              </div>
+              <div class="sheet-board-bar">
+                <span class="sheet-board-badge" id="studio-sheet-badge">10×9 Grid · 90 Cells</span>
+                <button type="button" class="sheet-board-zoom-btn" id="sheet-zoom-hint-text" tabindex="-1">Inspect full size</button>
+              </div>
+              <div class="sheet-board-caption">
+                <span>Standard A4 paper with four corner alignment squares</span>
               </div>
             </div>
-            <div class="sheet-board-caption">
-              <span>Standard A4 paper with four corner alignment marks</span>
-            </div>
-          </div>
 
-          <!-- Configuration & Action Column -->
-          <div class="sheet-atelier-meta-box">
-            <div class="atelier-meta-header">
-              <span class="atelier-badge">Step 1: Download guideline sheet</span>
-              <h2 id="studio-sheet-title">Get English Guideline Sheet</h2>
+            <div class="sheet-atelier-meta-box">
+              <span class="eyebrow">Step 01</span>
+              <h2 id="studio-sheet-title" class="studio-title">Get English Guideline Sheet</h2>
               <p class="atelier-sub" id="studio-sheet-sub">A to Z, numbers, and basic punctuation on an A4 grid with corner alignment marks.</p>
-            </div>
 
-            <!-- Language Sheet Selector -->
-            <div class="sheet-script-picker" role="tablist" aria-label="Select Guideline Sheet Language">
-              <button type="button" class="sheet-script-pill active" data-script="en" role="tab" aria-selected="true">
-                English (Latin)
-              </button>
-              <button type="button" class="sheet-script-pill" data-script="bn" role="tab" aria-selected="false">
-                বাংলা (Bengali)
-              </button>
-              <button type="button" class="sheet-script-pill" data-script="hi" role="tab" aria-selected="false">
-                हिन्दी (Hindi)
-              </button>
-            </div>
-
-            <!-- Guidelines / Instructions Card -->
-            <div class="sheet-criteria-card">
-              <span class="criteria-card-title">Before you print and write:</span>
-              <ul class="criteria-list">
-                <li>Print on standard A4 paper at 100% scale without shrinking to fit.</li>
-                <li>Write inside each cell using a black or dark blue pen.</li>
-                <li>Keep the paper flat and make sure all four black corner squares are clearly in frame.</li>
-              </ul>
-            </div>
-
-            <div class="atelier-action-row">
-              <a class="btn btn-primary btn-lg" id="studio-download-sheet" href="guideline-sheet-english.png" download="inkari-english-sheet.png">
-                <svg class="icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                <span id="studio-sheet-btn-label">Download English Sheet (Latin)</span>
-              </a>
-              <button type="button" class="btn btn-outline btn-lg" id="btn-proceed-to-upload">
-                Already filled? Go to upload →
-              </button>
-            </div>
-
-          </div>
-
-        </div>
-      </section>
-
-      <!-- STAGE 2: WORKBENCH (UPLOAD & ENGINE CREATION MODE) -->
-      <section id="stage-workbench-panel" class="studio-stage-panel" hidden aria-label="Font Creation Workbench">
-        <div class="studio-workbench">
-          
-          <!-- Left Deck: Upload & Progress Deck -->
-          <aside class="workbench-deck">
-            
-            <!-- Upload Card -->
-            <div class="deck-card upload-workbench-card">
-              <div class="card-head">
-                <span class="badge-num">02</span>
-                <div>
-                  <h3>Upload Filled Sheet</h3>
-                  <span class="card-subtitle">Take a clear overhead photo of your filled page</span>
-                </div>
+              <div class="sheet-script-picker" role="tablist" aria-label="Select Guideline Sheet Language">
+                <button type="button" class="sheet-script-pill active" data-script="en" role="tab" aria-selected="true">English (Latin)</button>
+                <button type="button" class="sheet-script-pill" data-script="bn" role="tab" aria-selected="false">বাংলা (Bengali)</button>
+                <button type="button" class="sheet-script-pill" data-script="hi" role="tab" aria-selected="false">हिन्दी (Hindi)</button>
               </div>
 
-              <!-- Language Mode Switcher -->
-              <div class="workbench-script-row">
-                <span class="workbench-script-label">Sheet Language:</span>
-                <div class="workbench-script-picker" role="tablist" aria-label="Select Sheet Language">
-                  <button type="button" class="workbench-script-pill active" data-script="en" role="tab" aria-selected="true">English (Latin)</button>
-                  <button type="button" class="workbench-script-pill" data-script="bn" role="tab" aria-selected="false">বাংলা (Bengali)</button>
-                  <button type="button" class="workbench-script-pill" data-script="hi" role="tab" aria-selected="false">हिन्दी (Hindi)</button>
-                </div>
+              <div class="sheet-criteria-card">
+                <span class="criteria-card-title">Before you print and write</span>
+                <ul class="criteria-list">
+                  <li>Print on standard A4 paper at 100% scale without shrinking to fit.</li>
+                  <li>Write inside each cell using a black or dark blue pen.</li>
+                  <li>Keep the paper flat and include all four black corner squares in frame.</li>
+                </ul>
               </div>
 
-              <div class="workbench-dropzone" id="dropzone" tabindex="0" role="button" aria-label="Drop sheet photo here or click to browse">
-                <input type="file" id="file-input" class="visually-hidden" accept="image/jpeg,image/png,image/heic" />
-                
-                <div class="dropzone-idle" id="dropzone-idle">
-                  <strong class="dropzone-title">Drop your photo here, or click to browse</strong>
-                  <span class="dropzone-sub">Accepts JPG and PNG</span>
-                </div>
-
-                <!-- Upload Preview -->
-                <div class="dropzone-preview" id="dropzone-preview" hidden>
-                  <img id="preview" alt="Uploaded sheet preview" />
-                  <div class="dropzone-meta">
-                    <span id="file-meta-name" class="dropzone-filename">sheet.jpg</span>
-                    <span id="file-meta-size" class="dropzone-filesize">2.4 MB</span>
-                  </div>
-                  <div class="dropzone-preview-actions">
-                    <button type="button" class="btn btn-outline btn-xs" id="btn-change-photo">Change</button>
-                    <button type="button" class="btn-clear" id="btn-remove-photo" title="Remove photo" aria-label="Remove photo">✕</button>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Legal Consent Checkbox (PRD §6a, AGENTS.md §6) -->
-              <div class="consent-block">
-                <label class="consent-label" for="consent-checkbox">
-                  <input type="checkbox" id="consent-checkbox" name="consent-checkbox" />
-                  <span class="consent-text">
-                    I certify this is my own handwriting and I have the right to submit it.
-                  </span>
-                </label>
-                <button type="button" class="btn-subtle-link" id="link-read-terms">Read data &amp; privacy terms</button>
-              </div>
-
-              <!-- Compile Action Button -->
-              <button class="btn btn-primary btn-full" id="btn-compile" disabled>
-                Generate Font
-              </button>
-              <p id="compile-consent-warning" class="consent-hint" hidden>
-                Please check the ownership box above to continue.
-              </p>
-
-              <!-- Link back to Stage 1 -->
-              <div class="workbench-sub-link-wrap">
-                <button type="button" class="btn-subtle-link" id="btn-back-to-sheet">
-                  Need a blank sheet? Download guideline sheet
+              <div class="atelier-action-row">
+                <a class="btn btn-primary" id="studio-download-sheet" href="guideline-sheet-english.png" download="inkari-english-sheet.png">
+                  <svg class="icon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                  <span id="studio-sheet-btn-label">Download English Sheet (Latin)</span>
+                </a>
+                <button type="button" class="btn btn-outline" id="btn-proceed-to-upload">
+                  <span>Already filled? Go to upload</span>
+                  <svg class="btn-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
                 </button>
               </div>
             </div>
+          </div>
+        </section>
 
-            <!-- Card 3: Modern Fluid Font Synthesis Progress -->
-            <div class="deck-card monitor-card" id="step-progress" hidden aria-live="polite">
-              <div class="monitor-top-row">
-                <div class="monitor-indicator">
-                  <span class="monitor-pulse-dot" aria-hidden="true"></span>
-                  <span class="monitor-step-badge" id="monitor-step-badge">Step 1 of 5</span>
-                </div>
-                <span class="monitor-percent" id="monitor-percent">15%</span>
-              </div>
-              <h4 class="monitor-phase-text" id="progress-text">Reading sheet and keeping photo on your device...</h4>
-              <div class="monitor-progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="15" id="monitor-progressbar">
-                <div class="monitor-progress-fill" id="monitor-progress-fill" style="width: 15%;"></div>
-              </div>
-            </div>
+        <!-- STAGE 2: WORKBENCH -->
+        <section id="stage-workbench-panel" class="studio-stage-panel" hidden aria-label="Font Creation Workbench">
+          <div class="studio-workbench">
 
-          </aside>
-
-          <!-- Right Deck: Typography Laboratory & Live Font Tester -->
-          <section class="workbench-stage">
-            
-            <!-- Standby Empty State -->
-            <div class="stage-standby" id="studio-empty-state">
-              <h3 class="standby-title">Your Font Canvas</h3>
-              <p class="standby-desc">
-                Upload your filled sheet on the left. Once compiled, your font will appear here so you can test typing with it immediately.
-              </p>
-              <button type="button" class="btn btn-outline" id="studio-load-demo-btn">
-                Test with Demo Handwriting
-              </button>
-            </div>
-
-            <!-- Processing Canvas State (Active while compiling) -->
-            <div class="stage-standby stage-processing" id="studio-processing-state" hidden aria-live="polite">
-              <div class="processing-pulse-glow" aria-hidden="true"></div>
-              <h3 class="standby-title">Building your handwriting font</h3>
-              <p class="standby-desc" id="processing-canvas-desc">
-                Converting ink strokes into vector curves. Your live interactive preview will appear here in a moment.
-              </p>
-              <div class="processing-skeleton" aria-hidden="true">
-                <div class="skeleton-line skeleton-line-lg"></div>
-                <div class="skeleton-line skeleton-line-md"></div>
-                <div class="skeleton-line skeleton-line-sm"></div>
-              </div>
-            </div>
-
-            <!-- Active Font Result View (Revealed when font compiles) -->
-            <div class="stage-active-result" id="step-result" hidden>
-              
-              <div class="result-top-bar">
-                <div>
-                  <span class="status-badge">✓ Font ready</span>
-                  <h3 class="result-title">Your font preview</h3>
-                </div>
-                <div class="result-actions">
-                  <button type="button" class="btn btn-outline" id="btn-share-font" title="Copy shareable link to this live font">
-                    <svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
-                    <span>Share Link</span>
-                  </button>
-                  <a class="btn btn-primary" id="download-font" href="#" download>
-                    Download Font (.ttf)
-                  </a>
-                </div>
-              </div>
-
-              <!-- Studio Toolbar Controls -->
-              <div class="studio-specimen-toolbar">
-                <div class="tool-left">
-                  <div class="tool-slider">
-                    <label for="preview-size">Size: <strong id="studio-size-val">52px</strong></label>
-                    <input type="range" id="preview-size" min="18" max="110" value="52" aria-label="Font size" />
+            <!-- Left Deck: Upload & Progress -->
+            <aside class="workbench-deck">
+              <div class="deck-cell">
+                <div class="card-head">
+                  <span class="icon-square icon-square-sm" aria-hidden="true">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+                  </span>
+                  <div>
+                    <h3 class="deck-title">Upload filled sheet</h3>
+                    <span class="card-subtitle">Clear overhead photo of your page</span>
                   </div>
                 </div>
 
-                <div class="tool-right">
-                  <button type="button" class="btn btn-outline btn-sm" id="btn-copy-css">
-                    Copy @font-face
-                  </button>
-                  <button type="button" class="btn btn-outline btn-sm" id="btn-toggle-matrix">
-                    Glyph Matrix
+                <div class="workbench-script-row">
+                  <span class="workbench-script-label">Sheet language</span>
+                  <div class="workbench-script-picker" role="tablist" aria-label="Select Sheet Language">
+                    <button type="button" class="workbench-script-pill active" data-script="en" role="tab" aria-selected="true">English</button>
+                    <button type="button" class="workbench-script-pill" data-script="bn" role="tab" aria-selected="false">বাংলা</button>
+                    <button type="button" class="workbench-script-pill" data-script="hi" role="tab" aria-selected="false">हिन्दी</button>
+                  </div>
+                </div>
+
+                <div class="workbench-dropzone" id="dropzone" tabindex="0" role="button" aria-label="Drop sheet photo here or click to browse">
+                  <input type="file" id="file-input" class="visually-hidden" accept="image/jpeg,image/png,image/heic" />
+
+                  <div class="dropzone-idle" id="dropzone-idle">
+                    <span class="icon-square" aria-hidden="true">
+                      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="1"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+                    </span>
+                    <strong class="dropzone-title">Drop photo here, or click to browse</strong>
+                    <span class="dropzone-sub">JPG, PNG, or HEIC up to 15 MB</span>
+                  </div>
+
+                  <div class="dropzone-preview" id="dropzone-preview" hidden>
+                    <img id="preview" alt="Uploaded sheet preview" />
+                    <div class="dropzone-meta">
+                      <span id="file-meta-name" class="dropzone-filename">sheet.jpg</span>
+                      <span id="file-meta-size" class="dropzone-filesize">2.4 MB</span>
+                    </div>
+                    <div class="dropzone-preview-actions">
+                      <button type="button" class="btn btn-outline btn-xs" id="btn-change-photo">Change</button>
+                      <button type="button" class="btn-clear" id="btn-remove-photo" title="Remove photo" aria-label="Remove photo">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="consent-block">
+                  <label class="consent-label" for="consent-checkbox">
+                    <input type="checkbox" id="consent-checkbox" name="consent-checkbox" />
+                    <span class="consent-text">
+                      I certify this is my own handwriting and I have the right to submit it.
+                    </span>
+                  </label>
+                  <button type="button" class="btn-subtle-link" id="link-read-terms">Read data &amp; privacy terms</button>
+                </div>
+
+                <button class="btn btn-primary btn-full" id="btn-compile" disabled>
+                  Generate font
+                </button>
+                <p id="compile-consent-warning" class="consent-hint" hidden>
+                  Check the ownership box above to continue.
+                </p>
+
+                <div class="workbench-sub-link-wrap">
+                  <button type="button" class="btn-subtle-link" id="btn-back-to-sheet">
+                    Need a blank sheet? Download template
                   </button>
                 </div>
               </div>
 
-              <!-- Live Editable Studio Canvas Plate -->
-              <div class="studio-canvas-plate" id="studio-canvas-box">
-                <textarea 
-                  id="preview-text" 
-                  class="studio-textarea" 
-                  rows="4" 
-                  spellcheck="false" 
-                  aria-label="Live Font Tester Canvas"
-                  style="font-family: 'Tiro Bangla', serif;"
-                >নমস্কার, INKARI দিয়ে নিজের হাতের লেখা ফন্ট বানান।</textarea>
-              </div>
-
-              <p id="preview-note" class="alert-note" hidden></p>
-
-              <!-- Glyphs Matrix Drawer -->
-              <div class="glyph-matrix-drawer" id="glyph-matrix-drawer" hidden>
-                <div class="drawer-head">
-                  <strong class="drawer-title" id="matrix-drawer-title">Extracted Character Set (60 Glyphs)</strong>
-                  <span class="drawer-sub">Click any glyph to insert into tester</span>
+              <!-- Progress Monitor -->
+              <div class="deck-cell monitor-card" id="step-progress" hidden aria-live="polite">
+                <div class="monitor-top-row">
+                  <div class="monitor-indicator">
+                    <span class="monitor-pulse-dot" aria-hidden="true"></span>
+                    <span class="monitor-step-badge" id="monitor-step-badge">Step 1 of 5</span>
+                  </div>
+                  <span class="monitor-percent" id="monitor-percent">15%</span>
                 </div>
-                <div class="glyph-grid" id="glyph-grid"></div>
+                <h4 class="monitor-phase-text" id="progress-text">Reading sheet locally on your device...</h4>
+                <div class="monitor-progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="15" id="monitor-progressbar">
+                  <div class="monitor-progress-fill" id="monitor-progress-fill" style="width: 15%;"></div>
+                </div>
+              </div>
+            </aside>
+
+            <!-- Right Deck: Typography Laboratory -->
+            <section class="workbench-stage">
+              <div class="stage-standby" id="studio-empty-state">
+                <div class="standby-blueprint" aria-hidden="true">
+                  <svg width="88" height="88" viewBox="0 0 88 88" fill="none">
+                    <rect x="6" y="6" width="76" height="76" stroke="#E5E5E5" stroke-width="1"/>
+                    <line x1="6" y1="44" x2="82" y2="44" stroke="#E5E5E5" stroke-dasharray="3 3"/>
+                    <line x1="44" y1="6" x2="44" y2="82" stroke="#E5E5E5" stroke-dasharray="3 3"/>
+                    <path d="M26 60L44 26L62 60M33 49H55" stroke="#6B7280" stroke-width="1.5"/>
+                    <rect x="23.5" y="57.5" width="5" height="5" fill="#FFFFFF" stroke="#276C31"/>
+                    <rect x="41.5" y="23.5" width="5" height="5" fill="#69BF74" stroke="#111111"/>
+                    <rect x="59.5" y="57.5" width="5" height="5" fill="#FFFFFF" stroke="#276C31"/>
+                  </svg>
+                </div>
+                <h3 class="standby-title">Your font canvas</h3>
+                <p class="standby-desc">
+                  Upload your filled sheet on the left. Once compiled, your font loads here so you can type and inspect every character.
+                </p>
+                <button type="button" class="btn btn-outline" id="studio-load-demo-btn">
+                  Test with demo handwriting
+                </button>
               </div>
 
-            </div>
+              <div class="stage-standby stage-processing" id="studio-processing-state" hidden aria-live="polite">
+                <span class="eyebrow">Compiling</span>
+                <h3 class="standby-title">Building your font file</h3>
+                <p class="standby-desc" id="processing-canvas-desc">
+                  Tracing ink strokes into vector curves inside your browser. Your preview will appear here in a moment.
+                </p>
+                <div class="processing-skeleton" aria-hidden="true">
+                  <div class="skeleton-line skeleton-line-lg"></div>
+                  <div class="skeleton-line skeleton-line-md"></div>
+                  <div class="skeleton-line skeleton-line-sm"></div>
+                </div>
+              </div>
 
-          </section>
+              <div class="stage-active-result" id="step-result" hidden>
+                <div class="result-top-bar">
+                  <div>
+                    <span class="status-badge">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                      Font ready
+                    </span>
+                    <h3 class="result-title">Live preview</h3>
+                  </div>
+                  <div class="result-actions">
+                    <button type="button" class="btn btn-outline btn-sm" id="btn-share-font" title="Copy shareable link to this live font">
+                      <svg class="icon" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+                      <span>Share link</span>
+                    </button>
+                    <a class="btn btn-primary btn-sm" id="download-font" href="#" download>
+                      Download font (.ttf)
+                    </a>
+                  </div>
+                </div>
 
-        </div>
-      </section>
+                <div class="studio-specimen-toolbar">
+                  <div class="tool-left">
+                    <div class="tool-slider">
+                      <label for="preview-size">Size <strong id="studio-size-val">52px</strong></label>
+                      <input type="range" id="preview-size" min="18" max="110" value="52" aria-label="Font size" />
+                    </div>
+                  </div>
+                  <div class="tool-right">
+                    <button type="button" class="btn btn-outline btn-sm" id="btn-copy-css">Copy @font-face</button>
+                    <button type="button" class="btn btn-outline btn-sm" id="btn-toggle-matrix">Glyph matrix</button>
+                  </div>
+                </div>
 
+                <div class="studio-canvas-plate" id="studio-canvas-box">
+                  <textarea
+                    id="preview-text"
+                    class="studio-textarea"
+                    rows="5"
+                    spellcheck="false"
+                    aria-label="Live Font Tester Canvas"
+                    style="font-family: 'Tiro Bangla', serif;"
+                  >নমস্কার, INKARI দিয়ে নিজের হাতের লেখা ফন্ট বানান।</textarea>
+                </div>
+
+                <p id="preview-note" class="alert-note" hidden></p>
+
+                <div class="glyph-matrix-drawer" id="glyph-matrix-drawer" hidden>
+                  <div class="drawer-head">
+                    <strong class="drawer-title" id="matrix-drawer-title">Extracted Character Set (60 Glyphs)</strong>
+                    <span class="drawer-sub">Click any glyph to insert</span>
+                  </div>
+                  <div class="glyph-grid" id="glyph-grid"></div>
+                </div>
+              </div>
+            </section>
+
+          </div>
+        </section>
+
+      </div>
     </div>
   </main>
 
-
-  <!-- User Feedback & Bug Report Modal -->
+  <!-- FEEDBACK MODAL -->
   <div id="feedback-modal" class="modal-backdrop" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="feedback-modal-title">
     <div class="modal-card">
       <div class="modal-head">
         <div>
-          <h2 id="feedback-modal-title" class="modal-title">Feedback &amp; Bug Report</h2>
-          <span class="modal-subtitle">Help us improve handwriting detection and font quality</span>
+          <h2 id="feedback-modal-title" class="modal-title">Feedback &amp; bug report</h2>
+          <span class="modal-subtitle">Report alignment issues or share suggestions</span>
         </div>
-        <button type="button" class="btn-clear modal-close-btn" id="close-feedback-btn" aria-label="Close feedback modal">✕</button>
+        <button type="button" class="btn-clear modal-close-btn" id="close-feedback-btn" aria-label="Close feedback modal">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
       </div>
       <form id="feedback-form" class="modal-body feedback-form">
         <div class="form-group">
           <label for="feedback-category" class="form-label">Category</label>
           <select id="feedback-category" class="form-select" required>
-            <option value="bug">Bug / Processing Error (sheet didn't scan or compile)</option>
-            <option value="quality">Glyph Quality (letters distorted, clipped, or jagged)</option>
-            <option value="feature">Feature Request (new script, export format, etc.)</option>
-            <option value="general" selected>General Feedback &amp; Suggestions</option>
+            <option value="bug">Bug / Processing error</option>
+            <option value="quality">Glyph quality issue</option>
+            <option value="feature">Feature request</option>
+            <option value="general" selected>General feedback</option>
           </select>
         </div>
-
         <div class="form-group">
-          <label for="feedback-message" class="form-label">
-            <span>Message / Details <span class="req">*</span></span>
-          </label>
-          <textarea id="feedback-message" class="form-textarea" rows="4" required minlength="3" maxlength="2000" placeholder="Describe the bug or share your feedback..."></textarea>
+          <label for="feedback-message" class="form-label">Details <span class="req">*</span></label>
+          <textarea id="feedback-message" class="form-textarea" rows="4" required minlength="3" maxlength="2000" placeholder="Describe the issue or idea..."></textarea>
           <span class="form-hint" id="feedback-char-count">0 / 2000</span>
         </div>
-
         <div class="form-group">
-          <label for="feedback-contact" class="form-label">
-            <span>Contact Info <span class="opt">(optional)</span></span>
-          </label>
-          <input type="text" id="feedback-contact" class="form-input" maxlength="150" placeholder="Email, Discord, or GitHub username for follow-up" />
+          <label for="feedback-contact" class="form-label">Contact <span class="opt">(optional)</span></label>
+          <input type="text" id="feedback-contact" class="form-input" maxlength="150" placeholder="Email or GitHub username" />
         </div>
-
         <div class="form-group" id="feedback-context-group" hidden>
-          <label class="form-label">
-            <span>Attached Diagnostics <span class="opt">(auto-detected)</span></span>
-          </label>
+          <label class="form-label">Diagnostics <span class="opt">(auto-detected)</span></label>
           <div class="feedback-diag-box">
             <span id="feedback-diag-script">Script: English</span>
             <span id="feedback-diag-upload" hidden>Upload ID: none</span>
             <div id="feedback-diag-error" class="feedback-diag-error" hidden></div>
           </div>
         </div>
-
         <div class="feedback-foot">
-          <button type="button" class="btn btn-outline" id="btn-cancel-feedback">Cancel</button>
-          <button type="submit" class="btn btn-primary" id="btn-submit-feedback">Submit Feedback</button>
+          <button type="button" class="btn btn-outline btn-sm" id="btn-cancel-feedback">Cancel</button>
+          <button type="submit" class="btn btn-primary btn-sm" id="btn-submit-feedback">Submit feedback</button>
         </div>
       </form>
     </div>
   </div>
 
-  <!-- Accessible Privacy Policy & Legal Terms Modal (Complies with PRD §6b & docs/privacy-policy.md) -->
+  <!-- PRIVACY MODAL -->
   <div id="privacy-modal" class="modal-backdrop" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="privacy-modal-title">
     <div class="modal-card">
       <div class="modal-head">
         <div>
-          <h2 id="privacy-modal-title" class="modal-title">Your Handwriting, Your Terms</h2>
-          <span class="modal-subtitle">Data retention and privacy terms</span>
+          <h2 id="privacy-modal-title" class="modal-title">Your handwriting, your terms</h2>
+          <span class="modal-subtitle">Data retention and privacy specification</span>
         </div>
-        <button type="button" class="btn-clear modal-close-btn" id="close-privacy-btn" aria-label="Close privacy policy">✕</button>
+        <button type="button" class="btn-clear modal-close-btn" id="close-privacy-btn" aria-label="Close privacy policy">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
       </div>
       <div class="modal-body">
         <div class="policy-section">
@@ -711,65 +1137,65 @@
           <p>Your handwriting is never used to train machine learning models. We do not store training datasets or share uploads with third parties.</p>
         </div>
         <div class="policy-section">
-          <h4>2. How long we keep your files</h4>
+          <h4>2. How long we keep files</h4>
           <div class="table-scroll">
             <table class="policy-table">
               <thead>
                 <tr>
-                  <th>Data Item</th>
-                  <th>Retention Window</th>
-                  <th>Purge Action</th>
+                  <th>Data item</th>
+                  <th>Retention window</th>
+                  <th>Purge action</th>
                 </tr>
               </thead>
               <tbody>
                 <tr>
-                  <td><strong>Handwriting Photo</strong></td>
+                  <td>Handwriting photo</td>
                   <td>Never uploaded</td>
-                  <td>Processed locally inside your browser Web Worker; stays on your device</td>
+                  <td>Processed locally in your browser Web Worker; stays on your device</td>
                 </tr>
                 <tr>
-                  <td><strong>Shared Font (Optional)</strong></td>
-                  <td>30 days (only if you click Share)</td>
+                  <td>Shared font (optional)</td>
+                  <td>30 days (only if shared)</td>
                   <td>Auto-expired after 30 days via Cloudflare Workers KV TTL</td>
                 </tr>
                 <tr>
-                  <td><strong>Submission Consent</strong></td>
+                  <td>Submission consent</td>
                   <td>Local session only</td>
-                  <td>Checked in-browser before compilation; not stored on a server</td>
+                  <td>Checked in-browser before compilation; not sent to a server</td>
                 </tr>
                 <tr>
-                  <td><strong>Feedback Submissions</strong></td>
+                  <td>Feedback notes</td>
                   <td>As needed for triage</td>
-                  <td>Isolated JSON note in Workers KV with hashed IP prefix (no photos)</td>
+                  <td>Stored in Workers KV with hashed IP prefix (no photos)</td>
                 </tr>
               </tbody>
             </table>
           </div>
         </div>
         <div class="policy-section">
-          <h4>3. No Accounts, No Trackers</h4>
-          <p>You never create an account, enter a password, or submit payment credentials. We don't set tracking cookies or sell your activity.</p>
+          <h4>3. No accounts, no trackers</h4>
+          <p>You never create an account, enter a password, or submit payment details. No tracking cookies are set.</p>
         </div>
         <div class="policy-section">
           <h4>4. Acceptable use and copyright</h4>
-          <p>By submitting a guideline sheet, you warrant that you are the author of the handwriting or have explicit legal authority to digitize it. Using INKARI to forge signatures or infringe copyrighted typefaces is strictly forbidden.</p>
+          <p>By submitting a guideline sheet, you confirm that you wrote the sample or have permission to digitize it. Do not use INKARI to forge signatures or copy protected typefaces.</p>
         </div>
         <div class="policy-section">
-          <h4>5. Requesting early deletion</h4>
-          <p>If you want your generated font removed before 30 days, or need to report unauthorized handwriting, email <a href="mailto:soumik.workmail@gmail.com">soumik.workmail@gmail.com</a> with your approximate submission time or script. A human administrator will locate and purge it immediately.</p>
+          <h4>5. Early deletion requests</h4>
+          <p>To remove a shared font before 30 days, email <a href="mailto:soumik.workmail@gmail.com">soumik.workmail@gmail.com</a> with your approximate submission time or script.</p>
         </div>
         <div class="policy-section">
-          <h4>6. Self-Hosted Instances</h4>
-          <p>INKARI is open source on <a href="https://github.com/s0um1kx/INKARI" target="_blank" rel="noopener noreferrer">GitHub</a>. This policy describes the hosted instance at inkari.org. Self-hosted instances operate under their respective operators' terms.</p>
+          <h4>6. Self-hosted instances</h4>
+          <p>INKARI is open source on <a href="https://github.com/s0um1kx/INKARI" target="_blank" rel="noopener noreferrer">GitHub</a>. This policy covers the hosted instance; self-hosted copies follow their operator's terms.</p>
         </div>
       </div>
       <div class="modal-foot">
-        <button type="button" class="btn btn-primary" id="btn-modal-understand">I Understand</button>
+        <button type="button" class="btn btn-primary btn-sm" id="btn-modal-understand">I understand</button>
       </div>
     </div>
   </div>
 
-  <!-- Guideline Sheet Zoom Lightbox Modal -->
+  <!-- SHEET LIGHTBOX MODAL -->
   <dialog id="sheet-lightbox-modal" class="sheet-modal" aria-labelledby="modal-sheet-title">
     <div class="sheet-modal-backdrop" id="sheet-modal-backdrop"></div>
     <div class="sheet-modal-box">
@@ -778,25 +1204,23 @@
           <h3 id="modal-sheet-title" class="sheet-modal-title">English Guideline Sheet (Latin)</h3>
           <p id="modal-sheet-desc" class="sheet-modal-desc">A4 grid with 90 cells and four corner alignment marks.</p>
         </div>
-        <button type="button" class="btn btn-outline btn-sm" id="btn-close-sheet-modal" aria-label="Close sheet preview">✕</button>
+        <button type="button" class="btn-clear modal-close-btn" id="btn-close-sheet-modal" aria-label="Close sheet preview">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
       </div>
       <div class="sheet-modal-body">
         <img id="modal-sheet-img" src="guideline-sheet-english.png" alt="Guideline sheet full preview" class="sheet-modal-img" />
       </div>
       <div class="sheet-modal-foot">
-        <div class="sheet-modal-tips">
-          <span>Print at <strong>100% scale</strong> on standard A4 paper. Do not select "fit to page".</span>
-        </div>
-        <a class="btn btn-primary" id="modal-download-sheet" href="guideline-sheet-english.png" download="inkari-english-sheet.png">
-          Download Sheet (PNG)
-        </a>
+        <span class="sheet-modal-tips">Print at 100% scale on A4 paper. Do not select fit to page.</span>
+        <a class="btn btn-primary btn-sm" id="modal-download-sheet" href="guideline-sheet-english.png" download="inkari-english-sheet.png">Download sheet (PNG)</a>
       </div>
     </div>
   </dialog>
 
-  <!-- Toast Notification Pill -->
+  <!-- Toast Notification -->
   <div id="toast" class="toast-pill" role="status" aria-live="polite" hidden></div>
 
-  <script type="module" src="script.js?v=5.0"></script>
+  <script type="module" src="script.js?v=6.1"></script>
 </body>
 </html>

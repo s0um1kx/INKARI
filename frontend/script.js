@@ -549,9 +549,11 @@ function initInkariApp() {
         notice.className = 'heic-preview-notice';
         notice.innerHTML = `
           <div class="heic-badge">
-            <span class="heic-icon">📷</span>
-            <strong>Apple HEIC Photo Loaded</strong>
-            <span>Browser preview unavailable, but engine will convert and compile directly.</span>
+            <span class="icon-square icon-square-sm" aria-hidden="true">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="1"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            </span>
+            <strong>Apple HEIC photo loaded</strong>
+            <span>Browser preview unavailable, but the engine will convert and compile directly.</span>
           </div>
         `;
         previewImg.parentNode.insertBefore(notice, previewImg);

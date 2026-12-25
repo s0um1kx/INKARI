@@ -3,43 +3,28 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <title>404: Page not found | INKARI</title>
-  
-  <link rel="icon" type="image/png" sizes="96x96" href="favicon/favicon-96x96.png" />
+  <title>404 — Page not found | INKARI</title>
+
   <link rel="icon" type="image/svg+xml" href="favicon/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png" />
   <link rel="shortcut icon" href="favicon/favicon.ico" />
-  
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Mono:wght@400;500&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@400;500&family=Geist+Mono:wght@400;500&display=swap" />
 
   <style>
     :root {
-      --bg: #F4EFE6;
-      --card-bg: #FFFFFF;
+      --bg: #FFFFFF;
+      --cell: #FAFAFA;
       --fg: #111111;
-      --ink: #0034D3;
-      --muted: #666666;
-      --border: #DCD4C5;
-      --subtle: #F0EAE0;
-      --nav-bg: rgba(244, 239, 230, 0.9);
+      --muted: #6B7280;
+      --border: #E5E5E5;
+      --accent: #69BF74;
+      --accent-ink: #276C31;
       --font-serif: "Instrument Serif", Georgia, serif;
-      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
-      --font-mono: "DM Mono", monospace;
-      --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
-    }
-
-    @media (prefers-color-scheme: dark) {
-      :root {
-        --bg: #0A0A0A;
-        --card-bg: #121214;
-        --fg: #F0F0F0;
-        --ink: #6B95FF;
-        --muted: #8E8E93;
-        --border: rgba(255, 255, 255, 0.08);
-        --subtle: rgba(255, 255, 255, 0.04);
-        --nav-bg: rgba(10, 10, 10, 0.85);
-      }
+      --font-sans: "Geist", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-mono: "Geist Mono", ui-monospace, monospace;
     }
 
     *, *::before, *::after {
@@ -48,40 +33,68 @@
       padding: 0;
     }
 
-    html, body {
-      min-height: 100vh;
-    }
-
     body {
+      min-height: 100vh;
       background: var(--bg);
       color: var(--fg);
       font-family: var(--font-sans);
       display: flex;
       flex-direction: column;
-      line-height: 1.6;
+      line-height: 1.55;
       -webkit-font-smoothing: antialiased;
     }
 
-    /* Minimal Top Navigation */
-    .top-nav {
-      position: sticky;
-      top: 0;
-      z-index: 50;
-      background: var(--nav-bg);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
+    .band {
       border-bottom: 1px solid var(--border);
     }
 
-    .nav-wrap {
-      max-width: 1100px;
+    .shell {
+      max-width: 1120px;
+      width: 100%;
       margin: 0 auto;
-      padding: 0 24px;
-      height: 60px;
+      border-left: 1px solid var(--border);
+      border-right: 1px solid var(--border);
+      position: relative;
+    }
+
+    .top-nav .shell {
+      height: 64px;
+      padding: 0 32px;
       display: flex;
       align-items: center;
       justify-content: space-between;
     }
+
+    .reg-mark {
+      position: absolute;
+      width: 9px;
+      height: 9px;
+      pointer-events: none;
+    }
+
+    .reg-mark::before,
+    .reg-mark::after {
+      content: "";
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      background: #B8BDC7;
+    }
+
+    .reg-mark::before {
+      width: 9px;
+      height: 1px;
+      transform: translate(-50%, -50%) rotate(45deg);
+    }
+
+    .reg-mark::after {
+      width: 1px;
+      height: 9px;
+      transform: translate(-50%, -50%) rotate(45deg);
+    }
+
+    .reg-bl { left: -5px; bottom: -5px; }
+    .reg-br { right: -5px; bottom: -5px; }
 
     .brand {
       display: inline-flex;
@@ -89,268 +102,135 @@
       gap: 10px;
       font-family: var(--font-serif);
       font-size: 22px;
-      font-style: italic;
       color: var(--fg);
       text-decoration: none;
-      transition: opacity 160ms var(--ease-out);
-    }
-
-    .brand:hover {
-      opacity: 0.8;
-    }
-
-    .brand-symbol {
-      flex-shrink: 0;
-      color: var(--fg);
     }
 
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 20px;
-      font-size: 14px;
+      gap: 24px;
+      font-size: 13.5px;
     }
 
     .nav-links a {
       color: var(--muted);
       text-decoration: none;
-      transition: color 160ms var(--ease-out);
     }
 
     .nav-links a:hover {
       color: var(--fg);
     }
 
-    /* Centered Stage */
-    .error-stage {
+    .main-band {
       flex: 1;
       display: flex;
       flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      padding: 48px 24px;
     }
 
-    /* Error Card */
-    .error-card {
-      max-width: 500px;
-      width: 100%;
-      text-align: center;
+    .main-band .shell {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+
+    .text-cell {
+      padding: 72px 48px;
       display: flex;
       flex-direction: column;
-      align-items: center;
-      background: var(--card-bg);
-      border: 1px solid var(--border);
-      border-radius: 20px;
-      padding: 44px 36px 36px;
-      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.35), 0 1px 0 rgba(255, 255, 255, 0.06) inset;
-      position: relative;
-    }
-
-    @media (prefers-reduced-motion: no-preference) {
-      .error-card {
-        animation: cardEnter 240ms var(--ease-out);
-      }
-      @keyframes cardEnter {
-        from {
-          opacity: 0;
-          transform: scale(0.98) translateY(6px);
-        }
-        to {
-          opacity: 1;
-          transform: scale(1) translateY(0);
-        }
-      }
-    }
-
-    /* Hero Emblem Badge */
-    .emblem-wrapper {
-      position: relative;
-      margin-bottom: 18px;
-    }
-
-    .emblem-glow {
-      position: absolute;
-      top: 50%;
-      left: 50%;
-      transform: translate(-50%, -50%);
-      width: 120px;
-      height: 120px;
-      background: radial-gradient(circle, rgba(77, 124, 255, 0.22) 0%, transparent 70%);
-      pointer-events: none;
-      border-radius: 50%;
-    }
-
-    @media (prefers-color-scheme: light) {
-      .emblem-glow {
-        display: none;
-      }
-    }
-
-    .emblem-tile {
-      position: relative;
-      width: 68px;
-      height: 68px;
-      border-radius: 18px;
-      display: flex;
-      align-items: center;
       justify-content: center;
-      background: var(--subtle);
-      border: 1px solid var(--border);
-      color: var(--fg);
-      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.15);
-      transition: transform 160ms var(--ease-out);
+      background: var(--bg);
+      border-right: 1px solid var(--border);
     }
 
-    .emblem-tile:hover {
-      transform: scale(1.04);
-    }
-
-    .emblem-svg {
-      width: 38px;
-      height: 38px;
-      display: block;
-    }
-
-    /* Brand Subtitle */
-    .brand-caption {
-      font-family: var(--font-serif);
-      font-size: 20px;
-      font-style: italic;
-      color: var(--muted);
-      margin-bottom: 14px;
-      letter-spacing: 0.01em;
-    }
-
-    /* Badge */
-    .badge-code {
-      display: inline-flex;
-      align-items: center;
+    .eyebrow {
       font-family: var(--font-mono);
       font-size: 11px;
-      font-variant-numeric: tabular-nums;
-      letter-spacing: 0.08em;
+      letter-spacing: 0.1em;
       text-transform: uppercase;
-      color: var(--ink);
-      background: rgba(77, 124, 255, 0.08);
-      border: 1px solid rgba(77, 124, 255, 0.22);
-      padding: 4px 14px;
-      border-radius: 99px;
-      margin-bottom: 20px;
+      color: var(--accent-ink);
+      margin-bottom: 16px;
     }
 
-    @media (prefers-color-scheme: light) {
-      .badge-code {
-        background: var(--subtle);
-        border-color: var(--border);
-        color: var(--ink);
-      }
-    }
-
-    /* Heading */
     h1 {
       font-family: var(--font-serif);
-      font-size: 38px;
+      font-size: clamp(40px, 5vw, 60px);
       font-weight: 400;
-      line-height: 1.15;
-      letter-spacing: -0.02em;
-      margin-bottom: 12px;
-      color: var(--fg);
+      line-height: 1.06;
+      letter-spacing: -0.025em;
+      margin-bottom: 16px;
     }
 
-    /* Description */
     p {
       color: var(--muted);
       font-size: 15px;
-      line-height: 1.6;
       max-width: 42ch;
-      margin-bottom: 30px;
+      margin-bottom: 28px;
     }
 
-    /* Luminous Action Button */
     .btn-return {
       display: inline-flex;
       align-items: center;
-      justify-content: center;
       gap: 8px;
-      text-decoration: none;
-      padding: 12px 28px;
-      font-size: 14px;
+      height: 44px;
+      padding: 0 20px;
+      width: fit-content;
+      background: var(--fg);
+      color: #FFFFFF;
+      border: 1px solid var(--fg);
+      border-radius: 2px;
+      font-size: 13.5px;
       font-weight: 500;
-      border-radius: 8px;
-      transition: transform 160ms var(--ease-out), box-shadow 160ms var(--ease-out), border-color 160ms var(--ease-out);
+      text-decoration: none;
+      transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
     }
 
-    @media (prefers-color-scheme: dark) {
-      .btn-return {
-        background: linear-gradient(180deg, rgba(255, 255, 255, 0.18) 0%, rgba(255, 255, 255, 0.07) 100%);
-        border: 1px solid rgba(255, 255, 255, 0.28);
-        color: #FFFFFF;
-        box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.4), 0 8px 24px rgba(0, 0, 0, 0.45);
-      }
-      .btn-return:hover {
-        background: linear-gradient(180deg, rgba(255, 255, 255, 0.26) 0%, rgba(255, 255, 255, 0.11) 100%);
-        border-color: rgba(255, 255, 255, 0.45);
-        transform: translateY(-2px);
-        box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.6), 0 12px 32px rgba(0, 0, 0, 0.55);
-      }
+    .btn-return:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--fg);
     }
 
-    @media (prefers-color-scheme: light) {
-      .btn-return {
-        background: #111111;
-        border: 1px solid #111111;
-        color: #FFFFFF;
-        box-shadow: 0 6px 18px rgba(0, 0, 0, 0.14);
-      }
-      .btn-return:hover {
-        background: #242424;
-        transform: translateY(-2px);
-        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2);
-      }
+    .iso-cell {
+      background: var(--cell);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 48px;
     }
 
-    .btn-return:active {
-      transform: translateY(0) scale(0.97);
-    }
-
-    .btn-arrow {
-      flex-shrink: 0;
-      transition: transform 160ms var(--ease-out);
-    }
-
-    .btn-return:hover .btn-arrow {
-      transform: translateX(3px);
-    }
-
-    /* Footer Note */
-    .footer-note {
-      margin-top: 32px;
-      font-size: 12px;
-      color: var(--muted);
+    .code-label {
+      margin-top: 20px;
       font-family: var(--font-mono);
-      letter-spacing: 0.02em;
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      color: var(--muted);
     }
 
-    @media (max-width: 600px) {
+    @media (max-width: 768px) {
+      .main-band .shell {
+        grid-template-columns: 1fr;
+      }
+      .text-cell {
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+        padding: 48px 24px;
+      }
+      .top-nav .shell {
+        padding: 0 20px;
+      }
       .nav-links {
-        display: none;
-      }
-      .error-card {
-        padding: 36px 24px 28px;
-      }
-      h1 {
-        font-size: 30px;
+        gap: 16px;
       }
     }
   </style>
 </head>
 <body>
-
-  <header class="top-nav">
-    <div class="nav-wrap">
+  <header class="band top-nav">
+    <div class="shell">
       <a href="/" class="brand" aria-label="INKARI home">
-        <svg class="brand-symbol" width="22" height="22" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 256 256" fill="currentColor" aria-hidden="true">
           <path d="M44 36H96V108H160V36H192L212 56V220H160V148L128 180L96 148V220H44Z"/>
         </svg>
         <span>INKARI</span>
@@ -358,43 +238,44 @@
       <nav class="nav-links">
         <a href="/">Studio</a>
         <a href="/#specimen">Specimen</a>
-        <a href="/#how">How it works</a>
+        <a href="/#how">Process</a>
       </nav>
+      <span class="reg-mark reg-bl" aria-hidden="true"></span>
+      <span class="reg-mark reg-br" aria-hidden="true"></span>
     </div>
   </header>
 
-  <main class="error-stage" role="main">
-    <div class="error-card">
-      <div class="emblem-wrapper">
-        <div class="emblem-glow" aria-hidden="true"></div>
-        <div class="emblem-tile" aria-hidden="true">
-          <svg class="emblem-svg" viewBox="0 0 256 256" fill="currentColor">
-            <path d="M44 36H96V108H160V36H192L212 56V220H160V148L128 180L96 148V220H44Z"/>
-          </svg>
-        </div>
+  <main class="band main-band">
+    <div class="shell">
+      <div class="text-cell">
+        <span class="eyebrow">Error 404</span>
+        <h1>Page or font not found.</h1>
+        <p>This link does not exist, or the shared font passed its 30-day retention window and expired automatically.</p>
+        <a href="/" class="btn-return">
+          <span>Return to studio</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
       </div>
 
-      <div class="brand-caption">INKARI</div>
-
-      <div class="badge-code">Error 404: পাতাটি মেলেনি</div>
-
-      <h1>Page or font not found</h1>
-
-      <p>
-        This link does not exist, or the shared font passed its 30-day retention window and expired automatically.
-      </p>
-
-      <a href="/" class="btn-return">
-        <span>Return to the studio</span>
-        <svg class="btn-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <line x1="5" y1="12" x2="19" y2="12"></line>
-          <polyline points="12 5 19 12 12 19"></polyline>
+      <div class="iso-cell">
+        <svg width="320" height="240" viewBox="0 0 320 240" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Isometric missing sheet technical drawing">
+          <g stroke="#B8BDC7" stroke-width="1">
+            <path d="M24 24l5 5m0-5l-5 5"/>
+            <path d="M291 24l5 5m0-5l-5 5"/>
+            <path d="M24 211l5 5m0-5l-5 5"/>
+            <path d="M291 211l5 5m0-5l-5 5"/>
+          </g>
+          <polygon points="160,210 278,142 160,74 42,142" fill="#69BF74"/>
+          <polygon points="42,142 160,210 160,215 42,147" fill="#529E5C"/>
+          <polygon points="160,210 278,142 278,147 160,215" fill="#468C50"/>
+          <polygon points="160,174 244,125 160,76 76,125" fill="#FFFFFF" stroke="#525866" stroke-width="1.2" stroke-dasharray="4 3"/>
+          <line x1="160" y1="76" x2="160" y2="174" stroke="#E5E7EB" stroke-width="0.8"/>
+          <line x1="76" y1="125" x2="244" y2="125" stroke="#E5E7EB" stroke-width="0.8"/>
+          <text x="160" y="132" text-anchor="middle" fill="#111111" font-family="Geist Mono, monospace" font-size="18" font-weight="500">404</text>
         </svg>
-      </a>
-
-      <div class="footer-note">INKARI: digital handwriting atelier</div>
+        <span class="code-label">SHEET NOT FOUND · পাতাটি মেলেনি</span>
+      </div>
     </div>
   </main>
-
 </body>
 </html>
