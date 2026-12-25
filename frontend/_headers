@@ -26,6 +26,3 @@
 
 /*.otf
   Cache-Control: public, max-age=86400
-
-/inkari-chalk.mp4
-  Cache-Control: public, max-age=604800
