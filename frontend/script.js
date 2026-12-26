@@ -12,6 +12,7 @@ function initInkariApp() {
   // --- 1. Constants & Configurations ---
   const SCRIPTS = {
     bn: {
+      name: 'Bengali',
       font: "'INKARI Bangla', 'Tiro Bangla', serif",
       fontLabel: 'INKARI Bangla (inkari-bengali.otf)',
       text: 'আমার বাংলা ভাষা ও নিজের হাতের লেখা। INKARI দিয়ে নিজের বাংলা ফন্ট বানান।',
@@ -40,6 +41,7 @@ function initInkariApp() {
       prose: 'কাগজে কলমে লেখা প্রতিটি হরফের নিজস্ব একটি টান থাকে। সেই স্বাভাবিক রেখাগুলোকে ধরে রেখে আপনার হাতের লেখাকে সরাসরি ডিজিটাল ফন্টে রূপান্তর করে INKARI।'
     },
     en: {
+      name: 'English',
       font: "'INKARI', 'Kalam', cursive",
       fontLabel: 'INKARI Regular (inkari.otf)',
       text: 'The quick brown fox jumps over the lazy dog. 12345',
@@ -69,6 +71,7 @@ function initInkariApp() {
       prose: 'Handwriting carries the natural rhythm and varying pressure of a real pen. INKARI converts those strokes into clean vector glyphs while preserving your natural character spacing.'
     },
     hi: {
+      name: 'Hindi',
       font: "'INKARI Hindi', 'Tiro Devanagari Hindi', 'Kalam', serif",
       fontLabel: 'INKARI Hindi (inkari-hindi.otf)',
       text: 'नमस्ते, अपने हाथ की लिखाई को डिजिटल फॉन्ट में बदलें। १२३४५',
@@ -95,6 +98,46 @@ function initInkariApp() {
         { size: '18px', cls: 'waterfall-18', text: 'हाथ से लिखे अक्षरों में कागज़ और स्याही की एक सहज लय होती है।' }
       ],
       prose: 'कागज़ पर स्याही से लिखे हर अक्षर में हाथ की एक स्वाभाविक गति होती है। INKARI उसी लिखावट को सीधे डिजिटल फ़ॉन्ट में ढालता है, ताकि अक्षरों का मूल रूप बना रहे।'
+    },
+    ta: {
+      name: 'Tamil',
+      font: "'Kavivanar', cursive",
+      fontLabel: 'Kavivanar (Tamil preview)',
+      text: 'வணக்கம், உங்கள் கையெழுத்தை எழுத்துருவாக மாற்றுங்கள்.',
+      glyphs: 'அஆஇஈஉஊஎஏஐஒஓஔஃகஙசஞடணதநபமயரலவழளறனஜஶஷஸஹாிீுூெேைொோௌ்௦௧௨௩௪௫௬௭௮௯',
+      sheetUrl: 'sheets/inkari-sheet-ta-v2.png',
+      sheetFile: 'inkari-tamil-sheet.png',
+      sheetName: 'Tamil Sheet (தமிழ்)',
+      sheetTitle: 'Get Tamil Guideline Sheet',
+      sheetSubtitle: 'உயிர், மெய், உயிர்மெய் குறிகள் மற்றும் எண்கள் கொண்ட A4 தாள்கள்.',
+      sheetBadge: '58 Cells · v2 Sheet',
+      matrixTitle: 'Extracted Character Set (58 Glyphs)',
+      modalTitle: 'Tamil Guideline Sheet (தமிழ்)',
+      modalDesc: '58 தமிழ் எழுத்துக்கள் மற்றும் நான்கு மூலை குறிப்பான்கள் கொண்ட A4 தாள்.',
+      rosterTag: '58 Tamil Glyphs',
+      rosterGroups: [],
+      waterfall: [],
+      prose: ''
+    },
+    te: {
+      name: 'Telugu',
+      font: "'Ramabhadra', sans-serif",
+      fontLabel: 'Ramabhadra (Telugu preview)',
+      text: 'నమస్కారం, మీ చేతిరాతను ఫాంట్‌గా మార్చుకోండి.',
+      glyphs: 'అఆఇఈఉఊఋౠఎఏఐఒఓఔంఃఁకఖగఘఙచఛజఝఞటఠడఢణతథదధనపఫబభమయరలవశషసహళఱాిీుూృౄెేైొోౌ్',
+      sheetUrl: 'sheets/inkari-sheet-te-v2.png',
+      sheetFile: 'inkari-telugu-sheet.png',
+      sheetName: 'Telugu Sheet (తెలుగు)',
+      sheetTitle: 'Get Telugu Guideline Sheet',
+      sheetSubtitle: 'అచ్చులు, హల్లులు మరియు గుణింతపు చిహ్నాలతో A4 షీట్.',
+      sheetBadge: '66 Cells · v2 Sheet',
+      matrixTitle: 'Extracted Character Set (66 Glyphs)',
+      modalTitle: 'Telugu Guideline Sheet (తెలుగు)',
+      modalDesc: '66 తెలుగు అక్షరాలు మరియు నాలుగు మూలల గుర్తులతో కూడిన A4 షీట్.',
+      rosterTag: '66 Telugu Glyphs',
+      rosterGroups: [],
+      waterfall: [],
+      prose: ''
     }
   };
 
@@ -124,6 +167,8 @@ function initInkariApp() {
   ];
 
   const LATIN_STUDIO_GLYPHS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,!?\'"()-:;@#$%&*+=/'.split('');
+  const TAMIL_STUDIO_GLYPHS = Array.from('அஆஇஈஉஊஎஏஐஒஓஔஃகஙசஞடணதநபமயரலவழளறனஜஶஷஸஹாிீுூெேைொோௌ்௦௧௨௩௪௫௬௭௮௯');
+  const TELUGU_STUDIO_GLYPHS = Array.from('అఆఇఈఉఊఋౠఎఏఐఒఓఔంఃఁకఖగఘఙచఛజఝఞటఠడఢణతథదధనపఫబభమయరలవశషసహళఱాిీుూృౄెేైొోౌ్');
 
   // --- 2. State ---
   let currentScript = 'en';
@@ -228,6 +273,7 @@ function initInkariApp() {
   const sheetScriptPills = $$('.sheet-script-picker .sheet-script-pill');
   const workbenchScriptPills = $$('.workbench-script-picker .workbench-script-pill');
   const sheetPreviewShowcase = $('#sheet-preview-showcase');
+  const sheetZoomHintBtn = $('#sheet-zoom-hint-text');
   const studioSheetImg = $('#studio-sheet-img');
   const studioSheetBadge = $('#studio-sheet-badge');
   const sheetLightboxModal = $('#sheet-lightbox-modal');
@@ -242,11 +288,13 @@ function initInkariApp() {
   function showToast(message) {
     if (!toastEl) return;
     toastEl.textContent = message;
+    toastEl.hidden = false;
     toastEl.classList.add('visible');
-    
+
     if (toastTimer) clearTimeout(toastTimer);
     toastTimer = setTimeout(() => {
       toastEl.classList.remove('visible');
+      toastEl.hidden = true;
     }, 2800);
   }
   window.showToast = showToast;
@@ -306,6 +354,12 @@ function initInkariApp() {
     } else if (currentScript === 'hi') {
       chars = HINDI_STUDIO_GLYPHS;
       fontFallback = "'INKARI Hindi', 'Tiro Devanagari Hindi', 'Kalam', serif";
+    } else if (currentScript === 'ta') {
+      chars = TAMIL_STUDIO_GLYPHS;
+      fontFallback = "'Kavivanar', cursive";
+    } else if (currentScript === 'te') {
+      chars = TELUGU_STUDIO_GLYPHS;
+      fontFallback = "'Ramabhadra', sans-serif";
     }
 
     for (const ch of chars) {
@@ -628,9 +682,7 @@ function initInkariApp() {
       await face.load();
       document.fonts.add(face);
       currentLoadedFontFamily = family;
-      const fallbackFont = currentScript === 'en'
-        ? "'INKARI', 'Kalam', cursive"
-        : (currentScript === 'hi' ? "'INKARI Hindi', 'Tiro Devanagari Hindi', 'Kalam', serif" : "'INKARI Bangla', 'Tiro Bangla', serif");
+      const fallbackFont = SCRIPTS[currentScript]?.font || "'INKARI Bangla', 'Tiro Bangla', serif";
       if (previewText) previewText.style.fontFamily = `"${family}", ${fallbackFont}`;
       applyStudioSize();
     } catch (err) {
@@ -697,6 +749,8 @@ function initInkariApp() {
       }
     });
   }
+
+  if (sheetZoomHintBtn) sheetZoomHintBtn.addEventListener('click', openSheetModal);
 
   if (btnCloseSheetModal) btnCloseSheetModal.addEventListener('click', closeSheetModal);
   if (sheetModalBackdrop) sheetModalBackdrop.addEventListener('click', closeSheetModal);
@@ -835,20 +889,34 @@ function initInkariApp() {
       } finally {
         if (btnSubmitFeedback) {
           btnSubmitFeedback.disabled = false;
-          btnSubmitFeedback.textContent = 'Submit Feedback';
+          btnSubmitFeedback.textContent = 'Submit feedback';
         }
       }
     });
   }
 
   // View navigation
-  const brandLink = $('.brand');
+  const brandLink = $('#studio-brand-home');
   if (brandLink) {
     brandLink.addEventListener('click', (e) => {
       e.preventDefault();
       switchView('landing');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     });
   }
+  const footerBrand = $('.footer-brand');
+  if (footerBrand) {
+    footerBrand.addEventListener('click', (e) => {
+      e.preventDefault();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+  $$('[data-launch-script]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      setScript(btn.dataset.launchScript);
+      switchView('studio');
+    });
+  });
   if (navLaunchStudio) navLaunchStudio.addEventListener('click', () => switchView('studio'));
   if (heroEnterStudio) heroEnterStudio.addEventListener('click', () => switchView('studio'));
   if (ctaEnterStudio) ctaEnterStudio.addEventListener('click', () => switchView('studio'));
@@ -960,13 +1028,7 @@ function initInkariApp() {
       downloadFontLink.textContent = 'Download Font (.ttf)';
     }
     if (previewText) {
-      if (currentScript === 'en') {
-        previewText.value = 'The quick brown fox jumps over the lazy dog. 12345';
-      } else if (currentScript === 'hi') {
-        previewText.value = 'नमस्ते, अपने हाथ की लिखाई को डिजिटल फॉन्ट में बदलें। १२३४५';
-      } else {
-        previewText.value = 'নমস্কার, হাতে খড়ি দিয়ে নিজের হাতের লেখা ফন্ট বানান।';
-      }
+      previewText.value = SCRIPTS[currentScript]?.text || SCRIPTS.bn.text;
     }
     await loadStudioFont(id);
     renderStudioGlyphMatrix();
@@ -993,6 +1055,20 @@ function initInkariApp() {
 
   document.addEventListener('keydown', (e) => {
     if (!e || !e.target) return;
+    if (e.key === 'Escape') {
+      if (privacyModal && !privacyModal.hidden) {
+        closePrivacyModal();
+        return;
+      }
+      if (feedbackModal && !feedbackModal.hidden) {
+        closeFeedbackModal();
+        return;
+      }
+      if (sheetLightboxModal && sheetLightboxModal.hasAttribute('open')) {
+        closeSheetModal();
+        return;
+      }
+    }
     if (['INPUT', 'TEXTAREA'].includes(e.target.tagName) || e.target.isContentEditable) return;
     if (e.key === 's' || e.key === 'S') {
       switchView('studio');
@@ -1111,13 +1187,7 @@ function initInkariApp() {
         }
 
         if (previewText) {
-          if (currentScript === 'en') {
-            previewText.value = 'The quick brown fox jumps over the lazy dog. 12345';
-          } else if (currentScript === 'hi') {
-            previewText.value = 'नमस्ते, अपने हाथ की लिखाई को डिजिटल फॉन्ट में बदलें। १२३४५';
-          } else {
-            previewText.value = 'নমস্কার, হাতে খড়ি দিয়ে নিজের হাতের লেখা ফন্ট বানান।';
-          }
+          previewText.value = SCRIPTS[currentScript]?.text || SCRIPTS.bn.text;
         }
 
         if (genData.warnings && genData.warnings.length > 0) {
@@ -1172,9 +1242,7 @@ function initInkariApp() {
       const fontUrl = id
         ? `${window.location.origin}/download-font/${id}`
         : `${window.location.origin}/download-font/demo`;
-      const fallback = currentScript === 'en'
-        ? 'Kalam, cursive'
-        : (currentScript === 'hi' ? "'Tiro Devanagari Hindi', 'Kalam', serif" : "'Tiro Bangla', serif");
+      const fallback = (SCRIPTS[currentScript]?.font || "'Tiro Bangla', serif").replace(/^'INKARI[^']*',\s*/, '');
       const snippet = `/* INKARI Handwriting Web Font */\n@font-face {\n  font-family: "${family}";\n  src: url("${fontUrl}") format("${fmtHint}");\n  font-display: swap;\n}\n\nbody, .handwriting {\n  font-family: "${family}", ${fallback};\n}`;
 
       if (navigator.clipboard && navigator.clipboard.writeText) {
@@ -1231,11 +1299,16 @@ function initInkariApp() {
   // Demo font loader
   if (studioLoadDemoBtn) {
     studioLoadDemoBtn.addEventListener('click', () => {
+      if (currentScript === 'ta' || currentScript === 'te') {
+        showToast(`Demo handwriting font is available for English, Bengali, and Hindi. Upload a filled ${SCRIPTS[currentScript].name} sheet to test it.`);
+        return;
+      }
       if (studioEmptyState) studioEmptyState.hidden = true;
       if (studioProcessingState) studioProcessingState.hidden = true;
       if (stepResult) stepResult.hidden = false;
       skippedBlankGlyphs.clear();
       if (downloadFontLink) {
+        downloadFontLink.textContent = 'Download font (.otf)';
         if (currentScript === 'en') {
           downloadFontLink.href = 'inkari.otf';
           downloadFontLink.setAttribute('download', 'inkari.otf');

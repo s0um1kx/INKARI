@@ -1,11 +1,11 @@
 {
   "name": "INKARI",
   "short_name": "INKARI",
-  "description": "Turn your real handwriting into an installable OpenType font.",
+  "description": "Your handwriting, as a font you can install.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#FFFFFF",
-  "theme_color": "#FFFFFF",
+  "background_color": "#FAFAFA",
+  "theme_color": "#FAFAFA",
   "icons": [
     {
       "src": "./favicon-32x32.png",

@@ -1,4 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="inkari-symbol-title">
-  <title id="inkari-symbol-title">INKARI - The Atelier H Symbol</title>
-  <path fill="#0D0D0D" d="M44 36H96V108H160V36H192L212 56V220H160V148L128 180L96 148V220H44Z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="inkari">
+  <polygon fill="#3A2BEF" points="32,2 50,24 57,41 47,57 32,63 17,57 7,41 14,24"/>
+  <polygon fill="#9C94FF" points="32,2 14,24 18,28 32,12"/>
+  <polygon fill="#7469FA" points="14,24 7,41 15,44 18,28"/>
+  <polygon fill="#5546F5" points="7,41 17,57 24,56 15,44"/>
+  <polygon fill="#2A1DC4" points="17,57 32,63 47,57 40,56 24,56"/>
+  <polygon fill="#2418A8" points="47,57 57,41 49,44 40,56"/>
+  <polygon fill="#2F21CE" points="57,41 50,24 46,28 49,44"/>
+  <polygon fill="#5A4CF6" points="50,24 32,2 32,12 46,28"/>
+  <path fill="#FFFFFF" d="M21 27h22v7h-7v11h7v7H21v-7h7V34h-7Z"/>
 </svg>
