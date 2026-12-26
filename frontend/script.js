@@ -21,7 +21,6 @@ function initInkariApp() {
       sheetFile: 'inkari-bengali-sheet.png',
       sheetName: 'Bengali Sheet (বাংলা)',
       sheetTitle: 'Get Bengali Guideline Sheet',
-      sheetSubtitle: 'বাংলা বর্ণমালা ও কারচিহ্ন, চারটি কোণার চিহ্নসহ A4 গ্রিড।',
       sheetBadge: '10×6 Grid • 60 Cells',
       matrixTitle: 'Extracted Character Set (60 Glyphs)',
       modalTitle: 'Bengali Guideline Sheet (বাংলা)',
@@ -50,7 +49,6 @@ function initInkariApp() {
       sheetFile: 'inkari-english-sheet.png',
       sheetName: 'English Sheet (Latin)',
       sheetTitle: 'Get English Guideline Sheet',
-      sheetSubtitle: 'A to Z, numbers, and basic punctuation on an A4 grid with corner alignment marks.',
       sheetBadge: '10×9 Grid • 90 Cells',
       matrixTitle: 'Extracted Character Set (90 Glyphs)',
       modalTitle: 'English Guideline Sheet (Latin)',
@@ -80,7 +78,6 @@ function initInkariApp() {
       sheetFile: 'inkari-hindi-sheet.png',
       sheetName: 'Hindi Sheet (हिन्दी)',
       sheetTitle: 'Get Hindi Guideline Sheet',
-      sheetSubtitle: 'देवनागरी वर्णमाला और मात्राएँ, चारों कोनों के निशानों सहित A4 ग्रिड।',
       sheetBadge: '10×6 Grid • 60 Cells',
       matrixTitle: 'Extracted Character Set (60 Glyphs)',
       modalTitle: 'Hindi Guideline Sheet (हिन्दी)',
@@ -109,7 +106,6 @@ function initInkariApp() {
       sheetFile: 'inkari-tamil-sheet.png',
       sheetName: 'Tamil Sheet (தமிழ்)',
       sheetTitle: 'Get Tamil Guideline Sheet',
-      sheetSubtitle: 'உயிர், மெய், உயிர்மெய் குறிகள் மற்றும் எண்கள் கொண்ட A4 தாள்கள்.',
       sheetBadge: '58 Cells · v2 Sheet',
       matrixTitle: 'Extracted Character Set (58 Glyphs)',
       modalTitle: 'Tamil Guideline Sheet (தமிழ்)',
@@ -129,7 +125,6 @@ function initInkariApp() {
       sheetFile: 'inkari-telugu-sheet.png',
       sheetName: 'Telugu Sheet (తెలుగు)',
       sheetTitle: 'Get Telugu Guideline Sheet',
-      sheetSubtitle: 'అచ్చులు, హల్లులు మరియు గుణింతపు చిహ్నాలతో A4 షీట్.',
       sheetBadge: '66 Cells · v2 Sheet',
       matrixTitle: 'Extracted Character Set (66 Glyphs)',
       modalTitle: 'Telugu Guideline Sheet (తెలుగు)',
@@ -484,8 +479,6 @@ function initInkariApp() {
 
     const studioSheetTitle = $('#studio-sheet-title');
     if (studioSheetTitle && s.sheetTitle) studioSheetTitle.textContent = s.sheetTitle;
-    const studioSheetSub = $('#studio-sheet-sub');
-    if (studioSheetSub && s.sheetSubtitle) studioSheetSub.textContent = s.sheetSubtitle;
     const studioSheetBtnLabel = $('#studio-sheet-btn-label');
     if (studioSheetBtnLabel && s.sheetName) {
       studioSheetBtnLabel.textContent = `Download ${s.sheetName}`;
@@ -1431,7 +1424,7 @@ function initInkariApp() {
 
   // --- 6. Initial Page Boot ---
   initLandingArtifacts();
-  setScript('bn');
+  setScript('en');
   setStudioStage('sheet');
   updateCompileButtonState();
   handleRoute();

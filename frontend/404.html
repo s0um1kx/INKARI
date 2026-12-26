@@ -4,31 +4,56 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Page not found — INKARI</title>
+  <meta name="robots" content="noindex" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400..600&family=Newsreader:ital,opsz,wght@0,6..72,400..500;1,6..72,400&display=swap" />
 
   <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png" />
   <link rel="shortcut icon" href="/favicon/favicon.ico" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png" />
   <meta name="color-scheme" content="light dark" />
   <meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#0D0D0D" media="(prefers-color-scheme: dark)" />
 
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400..600&family=Newsreader:ital,opsz,wght@0,6..72,400..500&display=swap" />
-
   <link rel="stylesheet" href="/style.css?v=8.9" />
 </head>
 <body>
-  <main class="error-page">
-    <div class="card c error-card">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="/logo/logo-symbol-white.svg" />
-        <img class="brand-gem" src="/logo/logo-symbol.svg" width="44" height="44" alt="Inkari" />
-      </picture>
-      <h1>Page or font not found</h1>
-      <p>This link does not exist, or the shared font passed its 30-day retention window and expired automatically.</p>
-      <a href="/" class="pill">Back to home</a>
-    </div>
+  <main class="view-panel active-view landing-view error-view">
+    <section class="editorial-screen" aria-label="Page not found">
+      <div class="editorial-column">
+        <a href="/" class="error-mark-link" aria-label="INKARI home">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="/logo/wordmark-white.svg" />
+            <img class="brand-gem editorial-mark" src="/logo/wordmark.svg" height="52" alt="Inkari" />
+          </picture>
+        </a>
+
+        <h1 class="editorial-lead">This page isn't on the sheet.</h1>
+
+        <p class="editorial-copy">The link may be mistyped, or a shared font may have passed its 30-day window and cleared itself automatically.</p>
+
+        <p class="editorial-copy">
+          You can
+          <a href="/#studio" class="artifact-trigger">open the studio</a>,
+          grab the
+          <a href="/guideline-sheet-english.png" download="inkari-english-sheet.png" class="artifact-trigger">English</a>,
+          <a href="/guideline-sheet-bengali.png" download="inkari-bengali-sheet.png" class="artifact-trigger">Bengali</a>,
+          or
+          <a href="/guideline-sheet-hindi.png" download="inkari-hindi-sheet.png" class="artifact-trigger">Hindi sheet</a>,
+          or
+          <a href="mailto:soumik.workmail@gmail.com?subject=Broken%20link%20on%20INKARI" class="artifact-trigger">report a broken link</a>.
+        </p>
+
+        <div class="error-actions">
+          <a href="/#studio" class="pill editorial-cta">Make my font</a>
+          <a href="/" class="error-home-link">Back to home</a>
+        </div>
+      </div>
+    </section>
   </main>
 </body>
 </html>
