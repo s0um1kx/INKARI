@@ -432,8 +432,8 @@
     <div class="modal-card">
       <div class="modal-head">
         <div>
-          <h2 id="privacy-modal-title" class="modal-title">Your handwriting, your terms</h2>
-          <span class="modal-subtitle">Data retention and privacy specification</span>
+          <h2 id="privacy-modal-title" class="modal-title">Privacy</h2>
+          <span class="modal-subtitle">What stays on your device and what gets saved</span>
         </div>
         <button type="button" class="btn-clear modal-close-btn" id="close-privacy-btn" aria-label="Close privacy policy">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18" /><line x1="6" y1="6" x2="18" y2="18" /></svg>
@@ -441,64 +441,28 @@
       </div>
       <div class="modal-body">
         <div class="policy-section">
-          <h4>1. Zero AI training</h4>
-          <p>Your handwriting is never used to train machine learning models. We do not store training datasets or share uploads with third parties.</p>
+          <h4>Photos stay on your device</h4>
+          <p>Your photo is processed inside your browser and is never uploaded to our servers. The font you build downloads straight from your browser, and the permission checkbox stays in your browser tab.</p>
         </div>
         <div class="policy-section">
-          <h4>2. How long we keep files</h4>
-          <div class="table-scroll">
-            <table class="policy-table">
-              <thead>
-                <tr>
-                  <th>Data item</th>
-                  <th>Retention window</th>
-                  <th>Purge action</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <td>Handwriting photo</td>
-                  <td>Never uploaded</td>
-                  <td>Processed locally in your browser Web Worker; stays on your device</td>
-                </tr>
-                <tr>
-                  <td>Shared font (optional)</td>
-                  <td>30 days (only if shared)</td>
-                  <td>Auto-expired after 30 days via Cloudflare Workers KV TTL</td>
-                </tr>
-                <tr>
-                  <td>Submission consent</td>
-                  <td>Local session only</td>
-                  <td>Checked in-browser before compilation; not sent to a server</td>
-                </tr>
-                <tr>
-                  <td>Feedback notes</td>
-                  <td>As needed for triage</td>
-                  <td>Stored in Workers KV with hashed IP prefix (no photos)</td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
+          <h4>Shared fonts last 30 days</h4>
+          <p>Only when you click Share link or Copy @font-face is the finished font file saved on Cloudflare (up to 500 KB). Anyone with the link can download it, and it deletes automatically after 30 days.</p>
         </div>
         <div class="policy-section">
-          <h4>3. No accounts, no trackers</h4>
-          <p>You never create an account, enter a password, or submit payment details. No tracking cookies are set.</p>
+          <h4>Feedback messages</h4>
+          <p>If you submit feedback, we save your message, category, script, any error details attached, your optional contact, a short hash of your IP address, and the font ID if you shared one. Feedback stays saved until we clear it.</p>
         </div>
         <div class="policy-section">
-          <h4>4. Acceptable use and copyright</h4>
-          <p>By submitting a guideline sheet, you confirm that you wrote the sample or have permission to digitize it. Do not use INKARI to forge signatures or copy protected typefaces.</p>
+          <h4>No accounts, tracking, or AI training</h4>
+          <p>You never sign in or pay. We set no tracking cookies, run no analytics scripts, and never train AI models on your handwriting. This page does load display fonts from Google Fonts.</p>
         </div>
         <div class="policy-section">
-          <h4>5. Early deletion requests</h4>
-          <p>To remove a shared font before 30 days, email <a href="mailto:soumik.workmail@gmail.com">soumik.workmail@gmail.com</a> with your approximate submission time or script.</p>
-        </div>
-        <div class="policy-section">
-          <h4>6. Self-hosted instances</h4>
-          <p>INKARI is open source on <a href="https://github.com/s0um1kx/INKARI" target="_blank" rel="noopener noreferrer">GitHub</a>. This policy covers the hosted instance; self-hosted copies follow their operator's terms.</p>
+          <h4>Delete something early</h4>
+          <p>Only use handwriting you wrote or have permission to use. To delete a shared font before 30 days, email <a href="mailto:soumik.workmail@gmail.com">soumik.workmail@gmail.com</a> with the share link or font ID. For feedback, include roughly when you sent it or the contact you gave. Self-hosted copies on <a href="https://github.com/s0um1kx/INKARI" target="_blank" rel="noopener noreferrer">GitHub</a> set their own rules.</p>
         </div>
       </div>
       <div class="modal-foot">
-        <button type="button" class="btn btn-primary btn-sm" id="btn-modal-understand">I understand</button>
+        <button type="button" class="btn btn-primary btn-sm" id="btn-modal-understand">Got it</button>
       </div>
     </div>
   </div>

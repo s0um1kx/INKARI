@@ -52,7 +52,7 @@ INKARI operates without user accounts or persistent identity. Because of this ar
 - **Implemented Mitigation:**
   - **Content Sniffing:** Pillow inspects magic bytes; files must decode as real JPEG, PNG, or MPO.
   - **Structural Guideline Validation (`validate.py`):** The pipeline requires 4 black square fiducial markers at the page corners and minimum ink density across cell regions. Arbitrary images and junk photos fail registration and are rejected before vectorization.
-  - **Abuse Hash Logging:** Rejected uploads are hashed (SHA-256) and recorded into `rejected_hashes.log` to track repeated abuse patterns without storing malicious or illegal images.
+  - **Abuse Hash Logging (local Python server only):** In `backend/app/main.py`, rejected uploads are hashed (SHA-256) and recorded into `rejected_hashes.log` to track repeated abuse patterns without storing malicious or illegal images. The hosted Cloudflare Worker never receives raw photos.
 
 ### F. Privacy Leakage & EXIF GPS Scrubbing
 - **Attack Vector:** Phone camera captures containing embedded GPS coordinates, timestamps, and device serial numbers.
@@ -75,9 +75,10 @@ INKARI operates without user accounts or persistent identity. Because of this ar
 | Data Category | Retention Limit | Storage Location | Purge Method |
 | :--- | :--- | :--- | :--- |
 | **Raw Uploaded Photo** | Never uploaded (hosted) / single run (local CLI) | Browser memory / local `uploads/{uuid}.img` | Discarded after local compile; local CLI unlinks immediately. |
-| **Shared Font (.ttf/.otf)** | 30 days (only when user clicks Share) | Cloudflare KV `fonts/{uuid}.{ext}` | Native 30-day KV `expirationTtl`. |
-| **Feedback Record** | As needed for triage | Cloudflare KV `feedback/{date}/{uuid}.json` | SHA-256 IP prefix only; no raw photo retained. |
-| **Session Analytics** | Indefinite | Memory / Aggregated | Strictly anonymized count metrics. |
+| **Shared Font (.ttf/.otf)** | 30 days (only when user clicks Share link or Copy `@font-face`) | Cloudflare KV `fonts/{uuid}.{ext}` + edge cache | Auto-expired after 30 days via KV `expirationTtl` and `max-age`; early deletion from KV also requires purging the edge cache. |
+| **Feedback Record** | Until cleared | Cloudflare KV `feedback/{date}/{uuid}.json` | Short SHA-256 IP prefix, optional contact, script, error details, and shared font ID if present; no photos. |
+
+No tracking cookies, analytics scripts, or AI model training are used. Display fonts load from Google Fonts.
 
 ---
 

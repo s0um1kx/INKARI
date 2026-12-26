@@ -232,13 +232,13 @@ export default {
     if (pathname === "/privacy" && request.method === "GET") {
       return jsonResponse({
         product: "INKARI",
-        processing: "On-device in your browser. Raw photos never leave your machine.",
-        model_training: "Zero. We never use your handwriting to train AI models — ours or anyone else's.",
-        identity: "No accounts, no cookies, no tracking.",
+        processing: "On-device in your browser. Raw photos never leave your device.",
+        model_training: "Never. Your handwriting is not used to train AI models.",
+        identity: "No accounts, tracking cookies, or analytics.",
         retention: {
-          raw_photo: "Never uploaded to any server.",
-          shared_font: "Stored in Cloudflare Workers KV for 30 days only if you click Share Link, then auto-expired.",
-          feedback: "Isolated JSON record without raw images or raw IP addresses.",
+          raw_photo: "Never uploaded to our servers.",
+          shared_font: "Saved in Cloudflare Workers KV for 30 days only when you click Share link or Copy @font-face, then deleted automatically.",
+          feedback: "Saved without photos or raw IP addresses (short IP hash only) until cleared.",
         },
         abuse_and_takedown_contact: "soumik.workmail@gmail.com",
       });

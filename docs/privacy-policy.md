@@ -1,42 +1,35 @@
-# Your Handwriting, Your Terms
+# Privacy policy
 
-INKARI turns your handwriting into a font. That means we briefly hold something more personal than most web forms ever ask for — so here's exactly what happens to it, in plain language, no legal wall required.
+INKARI turns a photo of your handwriting into a font inside your browser. This page explains what stays on your device, what gets saved, and how to ask for something to be deleted.
 
-## The short version
+## What stays on your device
 
-- We never use your handwriting to train any model — ours or anyone else's. Not by default, not with an opt-out. There's no opt-in path either, because it isn't on offer.
-- We don't ask you to make an account. Which means we can't recognize you next time — and we designed the rest of this policy around that on purpose.
-- Your handwriting photo is processed locally inside your browser Web Worker. It is never uploaded to our servers.
-- Only if you explicitly click Share Link or copy an external `@font-face` URL is your finished font stored in Cloudflare Workers KV for 30 days, then automatically expired.
-- If you want something deleted sooner, you can just ask. See below.
+Your handwriting photo is processed inside your browser using a Web Worker. It is never uploaded to our servers.
 
-## What we collect, and for how long
+The font file you build downloads straight from your browser. The checkbox confirming the handwriting is yours also stays in your browser tab.
 
-**The photo of your handwriting.** Processed strictly on your device inside a browser Web Worker. Raw photos never cross the network and are never stored on any server.
+## What gets saved if you send it
 
-**Your generated font.** Compiled locally as a `.ttf` download immediately available in your browser. If you choose to click Share Link or copy an external `@font-face` URL, we upload only the compiled font binary to Cloudflare Workers KV where a 30-day TTL deletes it automatically.
+Shared fonts are saved only when you click Share link or Copy `@font-face`. The compiled font file (up to 500 KB) is stored on Cloudflare so the link works. Anyone with that link can download it. Cloudflare deletes it automatically after 30 days.
 
-**The consent you give us.** When you submit your handwriting, we ask you to confirm it's actually yours to submit. That confirmation is tied to that one submission and is deleted along with it — it's not a standing record we keep about you.
+If you send the feedback form, we save your message, category, selected script, any error details attached to the form, the contact you enter (optional), a short hash of your IP address, and the font ID if you already shared one. Feedback entries stay saved until we clear them.
 
-**A record of anything we reject.** If an upload gets flagged or rejected by our safety checks, we keep a hash of it (not the image itself) for up to 90 days, purely to spot abuse patterns. If it's part of an active investigation, we may hold it longer.
+## What we do not do
 
-**Anonymous usage numbers.** Things like how many fonts were generated, or which script people chose. No photos, no names, nothing that identifies you — just numbers that help us know if the pipeline is working. We keep these indefinitely because there's nothing personal in them to begin with.
+We do not ask for an account, password, or payment details. We do not use tracking cookies, run analytics scripts, sell your data, or train AI models on your handwriting.
 
-## What we will never do
+## Google Fonts
 
-- Train an AI model — ours, a partner's, anyone's — on your handwriting.
-- Sell, share, or license your handwriting data to a third party.
-- Show your raw uploaded photo publicly. Ever. What might eventually be shown is your *finished font* — a separate design decision you'd be asked about directly, never assumed.
-- Quietly extend what we said we'd do with your submission. If we ever want to use samples to improve the pipeline itself, we'll ask — a separate, explicit checkbox, not folded into the consent you already gave.
+The page loads display fonts from Google Fonts. When it opens, your browser makes normal requests to Google's servers for those font files.
 
-## Deleting your data before we would anyway
+## Permission to use handwriting
 
-Because there's no account to log into, deletion works a little differently here: **email us** and tell us roughly when you submitted and what name or script you used. We'll match it against our session records and remove it. No login required — just enough detail for us to find the right submission.
+Only turn handwriting into a font if you wrote it or have permission from the person who did. Do not use INKARI to forge signatures or copy protected fonts.
 
-## If you're running your own copy of INKARI
+## Deleting something early
 
-INKARI is open source on GitHub at [https://github.com/s0um1kx/INKARI](https://github.com/s0um1kx/INKARI). Everything above describes how *our* hosted version handles your data. If you're using someone else's self-hosted instance, or running your own, this policy doesn't apply there — that operator sets their own terms, and you should check with them directly.
+Because there are no accounts, send us the share link or font ID to delete a shared font early. To delete a feedback message, tell us roughly when you sent it or the contact you included. Email `soumik.workmail@gmail.com`.
 
-## Questions
+## Self-hosted copies
 
-If anything here is unclear, or you want your data removed, reach out at **soumik.workmail@gmail.com** — a real inbox, checked by a real person, not a form that disappears into nowhere.
+INKARI is open source at [https://github.com/s0um1kx/INKARI](https://github.com/s0um1kx/INKARI). This policy covers our hosted site only. If you run your own copy (including the local Python backend) or use someone else's, that operator sets their own rules.

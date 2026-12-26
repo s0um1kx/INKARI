@@ -109,7 +109,7 @@ background:
    - `/generate`: max 6 requests per 60 seconds.
 6. **Concurrency Throttling:** `_GENERATE_SEMAPHORE = AsyncBoundedSemaphore(2)` limits parallel font compilations to 2 threads.
 7. **Path Traversal Protection:** Request parameters such as `{upload_id}` are strictly typed as standard library `uuid.UUID`. Font download formats are strictly restricted to `"otf"` or `"ttf"`.
-8. **Abuse Hash Logging:** Rejected uploads are hashed (SHA-256) and logged in `rejected_hashes.log`. Raw rejected images are never stored.
+8. **Abuse Hash Logging (local Python server only):** In `backend/app/main.py`, rejected uploads are hashed (SHA-256) and logged in `rejected_hashes.log`. Raw rejected images are never stored. The hosted Cloudflare Worker never receives raw photos.
 
 ---
 
@@ -120,12 +120,11 @@ background:
 | Data Category | Retention Limit | Storage Location | Purge Mechanism |
 | :--- | :--- | :--- | :--- |
 | **Raw Uploaded Photo** | Never uploaded (hosted) / single run (local CLI) | Browser memory / local `uploads/{uuid}.img` | Discarded after local compile; local CLI unlinks immediately. |
-| **Shared Font (.ttf/.otf)** | 30 days (only when user clicks Share) | Cloudflare KV `fonts/{uuid}.{ext}` | Native 30-day KV `expirationTtl`. |
+| **Shared Font (.ttf/.otf)** | 30 days (only when user clicks Share link or Copy `@font-face`) | Cloudflare KV `fonts/{uuid}.{ext}` + edge cache | Auto-expired after 30 days via KV `expirationTtl` and `max-age`; early deletion from KV also requires purging the edge cache. |
 | **Consent Record** | Single session | Local browser session | Never transmitted to a server. |
-| **Feedback Record** | As needed for triage | Cloudflare KV `feedback/{date}/{uuid}.json` | SHA-256 IP prefix only; no image data retained. |
-| **Telemetry** | Indefinite | Memory / Aggregated | Strictly anonymized count metrics. |
+| **Feedback Record** | Until cleared | Cloudflare KV `feedback/{date}/{uuid}.json` | Short SHA-256 IP prefix, optional contact, script, error details, and shared font ID if present; no photos. |
 
-**Zero AI Model Training:** Uploaded handwriting is never used to train machine learning models — ours, a partner's, or anyone else's.
+No tracking cookies, analytics scripts, or AI model training are used on user handwriting. Display fonts load from Google Fonts.
 
 ---
 
