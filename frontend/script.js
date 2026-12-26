@@ -198,6 +198,8 @@ function initInkariApp() {
   let isDemoFont = false;
   let skippedBlankGlyphs = new Set();
   let toastTimer = null;
+  let resultRevealTimer = null;
+  let compileGeneration = 0;
 
   // --- 3. DOM Elements ---
   // Views & Global Navigation
@@ -277,6 +279,7 @@ function initInkariApp() {
   const downloadFontLink = $('#download-font');
   const btnShareFont = $('#btn-share-font');
   const resultStatusLabel = $('#result-status-label');
+  const resultStatusBadge = $('#result-status-badge');
   const previewText = $('#preview-text');
   const previewSize = $('#preview-size');
   const studioSizeVal = $('#studio-size-val');
@@ -439,6 +442,8 @@ function initInkariApp() {
 
   function setScript(key) {
     if (!SCRIPTS[key]) return;
+    const prevScript = currentScript;
+    const hadCompiledFont = !isDemoFont && Boolean(activeFontBytes);
     currentScript = key;
     const s = SCRIPTS[key];
 
@@ -517,14 +522,15 @@ function initInkariApp() {
       if (DEMO_FONTS[key]) {
         applyDemoFont(key, false);
       } else {
-        isDemoFont = false;
-        currentLoadedFontFamily = null;
-        if (stepResult) stepResult.hidden = true;
-        if (studioEmptyState) studioEmptyState.hidden = false;
-        if (btnShareFont) btnShareFont.hidden = false;
-        if (resultStatusLabel) resultStatusLabel.textContent = 'Ready to install';
+        resetCompiledFont(false);
         showToast(`Sample preview is available for English, Bengali, and Hindi. Upload a filled ${s.name} sheet to preview.`);
       }
+    } else if (hadCompiledFont && key !== prevScript) {
+      resetCompiledFont(false);
+      showToast(`Switched to ${s.name}. Upload a ${s.name} sheet to generate a font.`);
+    } else if (remoteShareId && !activeFontBytes && previewText) {
+      previewText.value = s.text;
+      previewText.style.fontFamily = currentLoadedFontFamily ? `"${currentLoadedFontFamily}", ${s.font}` : s.font;
     }
 
     populateCharacterMatrix(key);
@@ -532,24 +538,63 @@ function initInkariApp() {
     updateSpecimenDeck(key);
   }
 
-  function applyDemoFont(scriptKey, announce = true) {
-    const demo = DEMO_FONTS[scriptKey];
-    if (!demo) return;
-    isDemoFont = true;
-    activeUploadId = null;
-    remoteShareId = null;
-    activeFontBytes = null;
-    activeFontFormat = 'otf';
+  function setResultStatus(label, isWarning = false) {
+    if (resultStatusLabel) resultStatusLabel.textContent = label;
+    if (resultStatusBadge) resultStatusBadge.classList.toggle('is-warning', isWarning);
+  }
+
+  function resetCompiledFont(renderMatrix = true, clearHash = true) {
+    compileGeneration += 1;
+    if (resultRevealTimer) {
+      clearTimeout(resultRevealTimer);
+      resultRevealTimer = null;
+    }
+    if (stepProgress) stepProgress.hidden = true;
     if (activeFontBlobUrl) {
       URL.revokeObjectURL(activeFontBlobUrl);
       activeFontBlobUrl = null;
     }
+    activeFontBytes = null;
+    activeFontFormat = 'ttf';
+    activeUploadId = null;
+    remoteShareId = null;
+    currentLoadedFontFamily = null;
+    isDemoFont = false;
     skippedBlankGlyphs.clear();
-    if (previewNote) previewNote.hidden = true;
+    if (clearHash && window.location.hash.startsWith('#font=') && window.history && window.history.replaceState) {
+      history.replaceState({ view: 'studio' }, '', '#studio');
+    }
+    if (previewNote) {
+      previewNote.textContent = '';
+      previewNote.hidden = true;
+    }
+    setResultStatus('Ready to install', false);
+    if (btnShareFont) btnShareFont.hidden = false;
+    if (downloadFontLink) {
+      downloadFontLink.href = '#';
+      downloadFontLink.removeAttribute('download');
+      downloadFontLink.textContent = 'Download font (.ttf)';
+    }
+    if (stepResult) stepResult.hidden = true;
+    if (studioProcessingState) studioProcessingState.hidden = true;
+    if (studioEmptyState) studioEmptyState.hidden = false;
+    if (glyphMatrixDrawer) glyphMatrixDrawer.hidden = true;
+    if (previewText) {
+      previewText.style.fontFamily = SCRIPTS[currentScript]?.font || "'INKARI', 'Kalam', cursive";
+      previewText.value = SCRIPTS[currentScript]?.text || '';
+    }
+    if (renderMatrix) renderStudioGlyphMatrix();
+  }
+
+  function applyDemoFont(scriptKey, announce = true) {
+    const demo = DEMO_FONTS[scriptKey];
+    if (!demo) return;
+    resetCompiledFont(false);
+    isDemoFont = true;
     if (studioEmptyState) studioEmptyState.hidden = true;
     if (studioProcessingState) studioProcessingState.hidden = true;
     if (stepResult) stepResult.hidden = false;
-    if (resultStatusLabel) resultStatusLabel.textContent = 'Sample font';
+    setResultStatus('Sample font', false);
     if (btnShareFont) btnShareFont.hidden = true;
     if (downloadFontLink) {
       downloadFontLink.textContent = 'Download sample (.otf)';
@@ -653,7 +698,10 @@ function initInkariApp() {
       return;
     }
 
+    resetCompiledFont();
     activeSelectedFile = file;
+    // Allow re-picking the same filename (e.g. after retaking/overwriting a photo) to fire change.
+    if (fileInput) fileInput.value = '';
     if (previewImg.src && previewImg.src.startsWith('blob:')) {
       URL.revokeObjectURL(previewImg.src);
     }
@@ -705,6 +753,7 @@ function initInkariApp() {
     previewImg.style.display = 'block';
     if (dropzonePreview) dropzonePreview.hidden = true;
     if (dropzoneIdle) dropzoneIdle.hidden = false;
+    resetCompiledFont();
     updateCompileButtonState();
   }
 
@@ -745,7 +794,6 @@ function initInkariApp() {
   }
 
   async function loadStudioFontFromSource(family, source) {
-    if (previewNote) previewNote.hidden = true;
     try {
       const face = new FontFace(family, source);
       await face.load();
@@ -756,7 +804,10 @@ function initInkariApp() {
       applyStudioSize();
     } catch (err) {
       if (previewNote) {
-        previewNote.textContent = 'Webfont preview could not load inline, but your font file is ready to download below.';
+        const msg = 'Webfont preview could not load inline, but your font file is ready to download below.';
+        previewNote.textContent = !previewNote.hidden && previewNote.textContent.trim()
+          ? `${previewNote.textContent.trim()} ${msg}`
+          : msg;
         previewNote.hidden = false;
       }
     }
@@ -1082,6 +1133,8 @@ function initInkariApp() {
 
   async function loadSharedFont(id) {
     if (!id) return;
+    resetCompiledFont(false, false);
+    const myGen = compileGeneration;
     activeUploadId = id;
     remoteShareId = id;
     activeFontBytes = null;
@@ -1092,18 +1145,19 @@ function initInkariApp() {
     if (studioEmptyState) studioEmptyState.hidden = true;
     if (studioProcessingState) studioProcessingState.hidden = true;
     if (stepResult) stepResult.hidden = false;
-    if (resultStatusLabel) resultStatusLabel.textContent = 'Ready to install';
+    setResultStatus('Ready to install', false);
     if (btnShareFont) btnShareFont.hidden = false;
     const apiBase = getApiBase();
     if (downloadFontLink) {
       downloadFontLink.href = `${apiBase}/download-font/${id}`;
       downloadFontLink.setAttribute('download', `inkari-${id}.ttf`);
-      downloadFontLink.textContent = 'Download Font (.ttf)';
+      downloadFontLink.textContent = 'Download font (.ttf)';
     }
     if (previewText) {
       previewText.value = SCRIPTS[currentScript]?.text || SCRIPTS.bn.text;
     }
     await loadStudioFont(id);
+    if (myGen !== compileGeneration) return;
     renderStudioGlyphMatrix();
     showToast('Loaded shared handwriting font in live tester.');
   }
@@ -1218,6 +1272,7 @@ function initInkariApp() {
         return;
       }
 
+      const myGen = ++compileGeneration;
       btnCompile.disabled = true;
       if (stepProgress) stepProgress.hidden = false;
       if (studioEmptyState) studioEmptyState.hidden = true;
@@ -1228,8 +1283,12 @@ function initInkariApp() {
         const genData = await compileFontInBrowser(fileToUpload, {
           script: currentScript,
           consent: true,
-          onProgress: (p) => updateProgressState(p.percent, p.step, p.total, p.message),
+          onProgress: (p) => {
+            if (myGen !== compileGeneration) return;
+            updateProgressState(p.percent, p.step, p.total, p.message);
+          },
         });
+        if (myGen !== compileGeneration) return;
 
         updateProgressState(100, 5, 5, "Font ready!");
         if (genData.script && genData.script !== currentScript) {
@@ -1244,13 +1303,18 @@ function initInkariApp() {
         remoteShareId = null;
         activeUploadId = null;
         isDemoFont = false;
-        if (resultStatusLabel) resultStatusLabel.textContent = 'Ready to install';
         if (btnShareFont) btnShareFont.hidden = false;
         const blob = new Blob([activeFontBytes], { type: genData.mimeType || 'font/ttf' });
         activeFontBlobUrl = URL.createObjectURL(blob);
-        skippedBlankGlyphs = new Set(genData.skippedBlank || []);
+        const skipped = Array.isArray(genData.skippedBlank) ? genData.skippedBlank : [];
+        skippedBlankGlyphs = new Set(skipped);
+        const foundCells = Number.isFinite(genData.glyphCount) ? genData.glyphCount : 0;
+        const totalCells = Number.isFinite(genData.totalCells) ? genData.totalCells : foundCells + skipped.length;
+        const hasGaps = skipped.length > 0 || (totalCells > 0 && foundCells < totalCells);
 
-        setTimeout(() => {
+        resultRevealTimer = setTimeout(() => {
+          resultRevealTimer = null;
+          if (myGen !== compileGeneration) return;
           if (stepProgress) stepProgress.hidden = true;
           if (studioProcessingState) studioProcessingState.hidden = true;
           if (stepResult) stepResult.hidden = false;
@@ -1259,30 +1323,43 @@ function initInkariApp() {
         if (downloadFontLink) {
           downloadFontLink.href = activeFontBlobUrl;
           downloadFontLink.setAttribute('download', `inkari-${genData.script}.${activeFontFormat}`);
-          downloadFontLink.textContent = `Download Font (.${activeFontFormat})`;
+          downloadFontLink.textContent = `Download font (.${activeFontFormat})`;
         }
 
         if (previewText) {
           previewText.value = SCRIPTS[currentScript]?.text || SCRIPTS.bn.text;
         }
 
-        if (genData.warnings && genData.warnings.length > 0) {
-          if (previewNote) {
-            previewNote.textContent = genData.warnings.join(' ');
-            previewNote.hidden = false;
+        const notes = [];
+        if (hasGaps) {
+          const gapMsg = `I found ${foundCells} of ${totalCells} cells. The font will have gaps. Retake the photo flat, in good light.`;
+          setResultStatus(`Found ${foundCells} of ${totalCells} cells`, true);
+          notes.push(gapMsg);
+        } else {
+          setResultStatus('Ready to install', false);
+          if (genData.warnings && genData.warnings.length > 0) {
+            showToast(`Note: ${genData.warnings[0]}`);
           }
-          showToast(`Note: ${genData.warnings[0]}`);
-        } else if (genData.skippedBlank && genData.skippedBlank.length > 0) {
-          if (previewNote) {
-            previewNote.textContent = `${genData.skippedBlank.length} empty cells were omitted from the font.`;
+        }
+        if (genData.warnings && genData.warnings.length > 0) {
+          notes.push(...genData.warnings);
+        }
+        if (previewNote) {
+          if (notes.length > 0) {
+            previewNote.textContent = notes.join(' ');
             previewNote.hidden = false;
+          } else {
+            previewNote.textContent = '';
+            previewNote.hidden = true;
           }
         }
 
         const localFamily = `INKARI-local-${Date.now()}`;
         await loadStudioFontFromSource(localFamily, activeFontBytes);
+        if (myGen !== compileGeneration) return;
         renderStudioGlyphMatrix();
       } catch (err) {
+        if (myGen !== compileGeneration) return;
         if (stepProgress) stepProgress.hidden = true;
         if (studioProcessingState) studioProcessingState.hidden = true;
         if (studioEmptyState) studioEmptyState.hidden = false;

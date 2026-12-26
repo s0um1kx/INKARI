@@ -46,6 +46,7 @@ export async function compileFontInBrowser(file, { script = "bn", consent = true
           format: msg.format,
           mimeType: msg.mimeType,
           glyphCount: msg.glyphCount,
+          totalCells: msg.totalCells,
           skippedBlank: msg.skippedBlank,
           warnings: msg.warnings,
           script: msg.script,
