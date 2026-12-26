@@ -9,7 +9,7 @@
   <!-- Webfonts: Inter Tight (UI/display) and handwriting script stack -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=Galada&family=Inter+Tight:wght@400..600&family=Kalam:wght@400&family=Kavivanar&family=Ramabhadra&family=Tiro+Bangla&family=Tiro+Devanagari+Hindi&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600&family=Galada&family=Inter+Tight:wght@400..600&family=Kalam:wght@400;700&family=Kavivanar&family=La+Belle+Aurore&family=Lakki+Reddy&family=Newsreader:ital,opsz,wght@0,6..72,400..500;1,6..72,400&family=Ramabhadra&family=Tiro+Bangla&family=Tiro+Devanagari+Hindi&display=swap" />
 
   <!-- Favicon & Brand Icons -->
   <link rel="icon" type="image/svg+xml" href="favicon/favicon.svg" />
@@ -18,30 +18,94 @@
   <link rel="shortcut icon" href="favicon/favicon.ico" />
   <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png" />
   <link rel="manifest" href="favicon/site.webmanifest" />
-  <meta name="theme-color" content="#FAFAFA" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0D0D0D" media="(prefers-color-scheme: dark)" />
 
-  <link rel="stylesheet" href="style.css?v=7.0" />
+  <link rel="stylesheet" href="style.css?v=8.4" />
 </head>
 <body>
 
   <!-- VIEW 1: LANDING PAGE -->
   <main id="landing-view" class="view-panel active-view landing-view">
-    <section class="landing-section hero-section c">
-      <div class="hero-stage c">
-        <svg class="brand-gem hero-gem" width="44" height="44" viewBox="0 0 64 64" role="img" aria-label="inkari">
-          <polygon fill="#3A2BEF" points="32,2 50,24 57,41 47,57 32,63 17,57 7,41 14,24" />
-          <polygon fill="#9C94FF" points="32,2 14,24 18,28 32,12" />
-          <polygon fill="#7469FA" points="14,24 7,41 15,44 18,28" />
-          <polygon fill="#5546F5" points="7,41 17,57 24,56 15,44" />
-          <polygon fill="#2A1DC4" points="17,57 32,63 47,57 40,56 24,56" />
-          <polygon fill="#2418A8" points="47,57 57,41 49,44 40,56" />
-          <polygon fill="#2F21CE" points="57,41 50,24 46,28 49,44" />
-          <polygon fill="#5A4CF6" points="50,24 32,2 32,12 46,28" />
-          <path fill="#fff" d="M21 27h22v7h-7v11h7v7H21v-7h7V34h-7Z" />
-        </svg>
-        <h1 class="hero-title">Your handwriting, as a font you can install</h1>
-        <p>INKARI turns what you write with a pen into a .ttf font for English, Bengali, Hindi, Tamil and Telugu.</p>
-        <button type="button" class="pill" id="hero-enter-studio">Make my font</button>
+    <section class="editorial-screen" aria-label="About INKARI">
+      <div class="editorial-column">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="logo/wordmark-white.svg" />
+          <img class="brand-gem editorial-mark" src="logo/wordmark.svg" height="52" alt="Inkari" />
+        </picture>
+
+        <h1 class="editorial-lead">INKARI turns your handwriting into a font you can install and keep.</h1>
+
+        <p class="editorial-copy">Write on paper, snap a photo, and get a font built inside your browser. It is free and needs no account, and your letters never train AI.</p>
+
+        <p class="editorial-copy">
+          You can
+          <button type="button" class="artifact-trigger" data-artifact="note">send a note in your own hand</button>,
+          <button type="button" class="artifact-trigger" data-artifact="recipe">save a family recipe</button>,
+          <button type="button" class="artifact-trigger" data-artifact="scripts">write in five scripts</button>,
+          <button type="button" class="artifact-trigger" data-artifact="ink">watch ink turn into type</button>,
+          or
+          <button type="button" class="artifact-trigger" data-artifact="website">sign a website like paper</button>.
+        </p>
+
+        <button type="button" class="pill editorial-cta" id="hero-enter-studio">Make my font</button>
+      </div>
+
+      <!-- Floating hover/tap artifact stage -->
+      <div class="artifact-stage" id="artifact-stage" role="tooltip" aria-hidden="true" hidden>
+        <div class="artifact-card artifact-note" data-artifact-card="note" hidden>
+          <div class="note-stamp" aria-hidden="true">POST</div>
+          <p class="note-body">See you Sunday.<br />Bring chai.</p>
+          <span class="note-sign">Love, Ananya</span>
+        </div>
+
+        <div class="artifact-card artifact-recipe" data-artifact-card="recipe" hidden>
+          <span class="recipe-title">Dadi's dal</span>
+          <p class="recipe-line recipe-bn">১ কাপ মসুর ডাল, সামান্য হলুদ</p>
+          <p class="recipe-line recipe-hi">थोड़ा घी और जीरा तड़का</p>
+        </div>
+
+        <div class="artifact-card artifact-scripts" data-artifact-card="scripts" hidden>
+          <div class="script-tile tile-en"><span>A</span><small>EN</small></div>
+          <div class="script-tile tile-bn"><span>অ</span><small>বাংলা</small></div>
+          <div class="script-tile tile-hi"><span>अ</span><small>हिन्दी</small></div>
+          <div class="script-tile tile-ta"><span>அ</span><small>தமிழ்</small></div>
+          <div class="script-tile tile-te"><span>అ</span><small>తెలుగు</small></div>
+        </div>
+
+        <div class="artifact-card artifact-ink" data-artifact-card="ink" hidden>
+          <svg class="ink-vector-svg" viewBox="0 0 180 120" width="180" height="120" aria-hidden="true">
+            <line x1="36" y1="26" x2="72" y2="26" class="vec-handle" />
+            <line x1="92" y1="26" x2="128" y2="26" class="vec-handle" />
+            <line x1="34" y1="74" x2="54" y2="96" class="vec-handle" />
+            <line x1="112" y1="48" x2="130" y2="66" class="vec-handle" />
+            <text x="82" y="92" text-anchor="middle" class="vec-glyph-text">ক</text>
+            <rect x="33" y="23" width="6" height="6" class="vec-node" />
+            <rect x="125" y="23" width="6" height="6" class="vec-node" />
+            <rect x="31" y="71" width="6" height="6" class="vec-node" />
+            <rect x="127" y="63" width="6" height="6" class="vec-node" />
+            <circle cx="82" cy="26" r="3" class="vec-anchor" />
+            <circle cx="54" cy="96" r="3" class="vec-anchor" />
+            <circle cx="112" cy="48" r="3" class="vec-anchor" />
+          </svg>
+          <span class="ink-caret" aria-hidden="true"></span>
+        </div>
+
+        <div class="artifact-card artifact-website" data-artifact-card="website" hidden>
+          <div class="mini-browser-bar" aria-hidden="true">
+            <span class="mini-dot"></span>
+            <span class="mini-dot"></span>
+            <span class="mini-dot"></span>
+            <span class="mini-url">soumik.me</span>
+          </div>
+          <div class="mini-browser-body">
+            <div class="mini-line w-80"></div>
+            <div class="mini-line w-95"></div>
+            <div class="mini-line w-60"></div>
+            <p class="mini-sign">Soumik</p>
+          </div>
+        </div>
       </div>
     </section>
   </main>
@@ -56,18 +120,14 @@
             <span>Back</span>
           </button>
           <a href="#" class="studio-brand-link" id="studio-brand-home" aria-label="INKARI home">
-            <svg class="brand-gem" width="22" height="22" viewBox="0 0 64 64" aria-hidden="true">
-              <polygon fill="#3A2BEF" points="32,2 50,24 57,41 47,57 32,63 17,57 7,41 14,24" />
-              <polygon fill="#9C94FF" points="32,2 14,24 18,28 32,12" />
-              <polygon fill="#7469FA" points="14,24 7,41 15,44 18,28" />
-              <polygon fill="#5546F5" points="7,41 17,57 24,56 15,44" />
-              <polygon fill="#2A1DC4" points="17,57 32,63 47,57 40,56 24,56" />
-              <polygon fill="#2418A8" points="47,57 57,41 49,44 40,56" />
-              <polygon fill="#2F21CE" points="57,41 50,24 46,28 49,44" />
-              <polygon fill="#5A4CF6" points="50,24 32,2 32,12 46,28" />
-              <path fill="#fff" d="M21 27h22v7h-7v11h7v7H21v-7h7V34h-7Z" />
-            </svg>
-            <span>inkari</span>
+            <picture>
+              <source media="(prefers-color-scheme: dark)" srcset="logo/logo-symbol-white.svg" />
+              <img class="brand-gem" src="logo/logo-symbol.svg" width="22" height="22" alt="" aria-hidden="true" />
+            </picture>
+            <picture>
+              <source media="(prefers-color-scheme: dark)" srcset="logo/wordmark-white.svg" />
+              <img src="logo/wordmark.svg" height="20" alt="" aria-hidden="true" style="display:block;width:auto;" />
+            </picture>
           </a>
         </div>
 
@@ -474,6 +534,6 @@
   <!-- Toast Notification -->
   <div id="toast" class="toast-pill" role="status" aria-live="polite" hidden></div>
 
-  <script type="module" src="script.js?v=7.0"></script>
+  <script type="module" src="script.js?v=8.0"></script>
 </body>
 </html>

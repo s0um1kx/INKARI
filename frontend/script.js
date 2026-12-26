@@ -1340,7 +1340,97 @@ function initInkariApp() {
     });
   }
 
+  // --- 5b. Editorial Landing Hover / Tap Artifacts ---
+  function initLandingArtifacts() {
+    const stage = $('#artifact-stage');
+    const triggers = $$('.artifact-trigger');
+    if (!stage || triggers.length === 0) return;
+
+    const cards = new Map();
+    stage.querySelectorAll('[data-artifact-card]').forEach((card) => {
+      cards.set(card.dataset.artifactCard, card);
+    });
+
+    let activeTrigger = null;
+
+    function positionStage(trigger) {
+      const rect = trigger.getBoundingClientRect();
+      const stageW = stage.offsetWidth || 256;
+      const stageH = stage.offsetHeight || 160;
+      const pad = 16;
+
+      let left = rect.left + rect.width / 2 - stageW / 2;
+      left = Math.max(pad, Math.min(left, window.innerWidth - stageW - pad));
+
+      // Place above trigger when room allows; otherwise place cleanly below.
+      let top = rect.top - stageH - 16;
+      if (top < pad) {
+        top = Math.min(rect.bottom + 14, window.innerHeight - stageH - pad);
+      }
+      stage.style.left = `${Math.round(left)}px`;
+      stage.style.top = `${Math.round(Math.max(pad, top))}px`;
+    }
+
+    function showArtifact(trigger) {
+      const key = trigger.dataset.artifact;
+      const card = cards.get(key);
+      if (!card) return;
+
+      cards.forEach((c) => { c.hidden = (c !== card); });
+      triggers.forEach((t) => t.classList.toggle('is-active', t === trigger));
+      activeTrigger = trigger;
+
+      stage.hidden = false;
+      stage.setAttribute('aria-hidden', 'false');
+      positionStage(trigger);
+      requestAnimationFrame(() => stage.classList.add('is-visible'));
+    }
+
+    function hideArtifact() {
+      activeTrigger = null;
+      triggers.forEach((t) => t.classList.remove('is-active'));
+      stage.classList.remove('is-visible');
+      stage.setAttribute('aria-hidden', 'true');
+      stage.hidden = true;
+    }
+
+    triggers.forEach((trigger) => {
+      trigger.addEventListener('pointerenter', (e) => {
+        if (e.pointerType === 'mouse') showArtifact(trigger);
+      });
+      trigger.addEventListener('pointerleave', (e) => {
+        if (e.pointerType === 'mouse') hideArtifact();
+      });
+      trigger.addEventListener('focus', () => showArtifact(trigger));
+      trigger.addEventListener('blur', hideArtifact);
+      trigger.addEventListener('click', (e) => {
+        e.stopPropagation();
+        if (activeTrigger === trigger) {
+          hideArtifact();
+        } else {
+          showArtifact(trigger);
+        }
+      });
+    });
+
+    document.addEventListener('click', (e) => {
+      if (activeTrigger && !e.target.closest('.artifact-trigger')) {
+        hideArtifact();
+      }
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && activeTrigger) hideArtifact();
+    });
+    window.addEventListener('resize', () => {
+      if (activeTrigger) positionStage(activeTrigger);
+    });
+    window.addEventListener('scroll', () => {
+      if (activeTrigger) positionStage(activeTrigger);
+    }, { passive: true });
+  }
+
   // --- 6. Initial Page Boot ---
+  initLandingArtifacts();
   setScript('bn');
   setStudioStage('sheet');
   updateCompileButtonState();

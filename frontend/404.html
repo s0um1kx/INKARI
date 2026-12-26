@@ -8,28 +8,23 @@
   <link rel="icon" type="image/svg+xml" href="/favicon/favicon.svg" />
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png" />
   <link rel="shortcut icon" href="/favicon/favicon.ico" />
-  <meta name="theme-color" content="#FAFAFA" />
+  <meta name="color-scheme" content="light dark" />
+  <meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#0D0D0D" media="(prefers-color-scheme: dark)" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400..600&display=swap" />
 
-  <link rel="stylesheet" href="/style.css?v=7.0" />
+  <link rel="stylesheet" href="/style.css?v=8.4" />
 </head>
 <body>
   <main class="error-page">
     <div class="card c error-card">
-      <svg class="brand-gem" width="44" height="44" viewBox="0 0 64 64" role="img" aria-label="inkari">
-        <polygon fill="#3A2BEF" points="32,2 50,24 57,41 47,57 32,63 17,57 7,41 14,24" />
-        <polygon fill="#9C94FF" points="32,2 14,24 18,28 32,12" />
-        <polygon fill="#7469FA" points="14,24 7,41 15,44 18,28" />
-        <polygon fill="#5546F5" points="7,41 17,57 24,56 15,44" />
-        <polygon fill="#2A1DC4" points="17,57 32,63 47,57 40,56 24,56" />
-        <polygon fill="#2418A8" points="47,57 57,41 49,44 40,56" />
-        <polygon fill="#2F21CE" points="57,41 50,24 46,28 49,44" />
-        <polygon fill="#5A4CF6" points="50,24 32,2 32,12 46,28" />
-        <path fill="#fff" d="M21 27h22v7h-7v11h7v7H21v-7h7V34h-7Z" />
-      </svg>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="/logo/logo-symbol-white.svg" />
+        <img class="brand-gem" src="/logo/logo-symbol.svg" width="44" height="44" alt="Inkari" />
+      </picture>
       <h1>Page or font not found</h1>
       <p>This link does not exist, or the shared font passed its 30-day retention window and expired automatically.</p>
       <a href="/" class="pill">Back to home</a>
