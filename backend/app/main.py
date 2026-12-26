@@ -130,12 +130,16 @@ def get_client_ip(request: Request) -> str:
 
 def _get_guideline_sheet_bytes(script: str = "bn") -> bytes:
     raw = script.lower()
-    s = "en" if raw == "en" else ("hi" if raw == "hi" else "bn")
+    s = raw if raw in ("en", "hi", "bn", "ta", "te") else "bn"
     if s not in _CACHED_SHEETS:
-        img = generate_guideline_sheet(script=s)
-        buf = io.BytesIO()
-        img.save(buf, format="PNG")
-        _CACHED_SHEETS[s] = buf.getvalue()
+        v2_path = Path(__file__).resolve().parent.parent.parent / "frontend" / "sheets" / f"inkari-sheet-{s}-v2.png"
+        if v2_path.exists():
+            _CACHED_SHEETS[s] = v2_path.read_bytes()
+        else:
+            img = generate_guideline_sheet(script=s)
+            buf = io.BytesIO()
+            img.save(buf, format="PNG")
+            _CACHED_SHEETS[s] = buf.getvalue()
     return _CACHED_SHEETS[s]
 
 
@@ -241,7 +245,8 @@ def privacy_policy() -> dict:
 def guideline_sheet(script: str = "bn") -> Response:
     content = _get_guideline_sheet_bytes(script)
     s = script.lower()
-    name = "english" if s == "en" else ("hindi" if s == "hi" else "bengali")
+    names = {"en": "english", "hi": "hindi", "ta": "tamil", "te": "telugu", "bn": "bengali"}
+    name = names.get(s, "bengali")
     filename = f"inkari-{name}-sheet.png"
     return Response(
         content=content,
