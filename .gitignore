@@ -12,3 +12,4 @@ venv/
 .wrangler/
 .gstack/
 seed/
+/data/
