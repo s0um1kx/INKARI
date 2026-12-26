@@ -26,8 +26,6 @@
 
   <!-- VIEW 1: LANDING PAGE -->
   <main id="landing-view" class="view-panel active-view landing-view">
-
-    <!-- Hero -->
     <section class="landing-section hero-section c">
       <div class="hero-stage c">
         <svg class="brand-gem hero-gem" width="44" height="44" viewBox="0 0 64 64" role="img" aria-label="inkari">
@@ -44,129 +42,8 @@
         <h1 class="hero-title">Your handwriting, as a font you can install</h1>
         <p>INKARI turns what you write with a pen into a .ttf font for English, Bengali, Hindi, Tamil and Telugu.</p>
         <button type="button" class="pill" id="hero-enter-studio">Make my font</button>
-
-        <div aria-hidden="true" class="ic hw side ic-a">A</div>
-        <div aria-hidden="true" class="ic hw side ic-bn">অ</div>
-        <div aria-hidden="true" class="ic hw side ic-hi">अ</div>
-        <div aria-hidden="true" class="ic hw side ic-ta">அ</div>
-        <div aria-hidden="true" class="ic hw side ic-te">అ</div>
       </div>
     </section>
-
-    <!-- Cloud Script Arch Panel -->
-    <section class="cloud-section" aria-label="Supported scripts">
-      <div class="panel cloud-panel">
-        <svg aria-hidden="true" class="cloud-filter-svg" width="100%" height="100%">
-          <filter id="cl">
-            <feTurbulence type="fractalNoise" baseFrequency=".004 .009" numOctaves="5" seed="8" />
-            <feColorMatrix values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 3 0 0 0 -1.25" />
-          </filter>
-          <rect width="100%" height="100%" filter="url(#cl)" />
-        </svg>
-        <button type="button" class="lg lg-en" data-launch-script="en">English</button>
-        <button type="button" class="lg lg-bn" lang="bn" data-launch-script="bn">বাংলা</button>
-        <button type="button" class="lg lg-hi" lang="hi" data-launch-script="hi">हिन्दी</button>
-        <button type="button" class="lg lg-ta" lang="ta" data-launch-script="ta">தமிழ்</button>
-        <button type="button" class="lg lg-te" lang="te" data-launch-script="te">తెలుగు</button>
-      </div>
-    </section>
-
-    <!-- Floating Result Card -->
-    <section class="landing-section floating-card-section c">
-      <div class="card c result-preview-card">
-        <div class="hw result-preview-glyphs" aria-hidden="true">অ अ Aa</div>
-        <div class="result-preview-label">Your handwriting</div>
-        <div class="result-preview-file">MyHand.ttf</div>
-        <div class="ready-pill">Ready to install</div>
-      </div>
-      <h2 class="floating-card-title">Free, with no sign-up</h2>
-      <p>No account and no subscription to download. Your uploaded handwriting is not used to train AI models.</p>
-    </section>
-
-    <!-- Print Guideline Sheet Panel -->
-    <section class="landing-section paper-section">
-      <div class="panel card split paper-panel">
-        <div aria-hidden="true" class="sheet-stack">
-          <div class="card sheet-stack-layer sheet-stack-back"></div>
-          <div class="card sheet-stack-layer sheet-stack-mid"></div>
-          <div class="card sheet-stack-layer sheet-stack-front">
-            <i class="reg-square reg-tl"></i>
-            <i class="reg-square reg-tr"></i>
-            <i class="reg-square reg-bl"></i>
-            <i class="reg-square reg-br"></i>
-            <div class="hw sheet-stack-grid">
-              <span class="b">অ</span><span class="b">আ</span><span class="b">ক</span>
-              <span class="b">अ</span><span class="b">आ</span><span class="b">क</span>
-              <span class="b">A</span><span class="b">B</span><span class="b">C</span>
-              <span class="b">a</span><span class="b">b</span><span class="b">c</span>
-              <span class="b">அ</span><span class="b">ஆ</span><span class="b">க</span>
-              <span class="b">అ</span><span class="b">ఆ</span><span class="b">క</span>
-            </div>
-          </div>
-        </div>
-        <div class="paper-copy">
-          <h2>Write it once, on paper</h2>
-          <p>Print the guideline sheet and write each character with a pen. Take a photo, upload it, and INKARI turns your strokes into an installable .ttf font.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- After Upload Split Section -->
-    <section class="landing-section after-upload-section split">
-      <div class="after-upload-copy">
-        <span class="dashed-tag">After upload</span>
-        <h2>A font that goes where you do</h2>
-        <p>Download it, preview it in the browser, share a live link, or embed it on your website with @font-face.</p>
-      </div>
-      <div class="after-upload-grid">
-        <div aria-hidden="true" class="side dotted-connector"></div>
-        <div class="b hw after-upload-sample">My own hand<br />আমার লেখা<br />मेरी लिखावट<br />என் கையெழுத்து<br />నా చేతిరాత</div>
-        <div class="b">Download .ttf</div>
-        <div class="b">Share a live link</div>
-        <div class="b after-upload-code">@font-face {
-  font-family: "MyHand";
-  src: url("MyHand.ttf");
-}</div>
-      </div>
-    </section>
-
-    <!-- Dark CTA Panel & Footer -->
-    <section class="landing-section cta-section">
-      <div class="panel c dark-cta-panel">
-        <svg aria-hidden="true" class="dark-cta-cloud" width="100%" height="100%">
-          <rect width="100%" height="100%" filter="url(#cl)" />
-        </svg>
-        <div class="c dark-cta-inner">
-          <h2>Type in your own hand</h2>
-          <button type="button" class="pill pill-inverted" id="cta-enter-studio">Make my font</button>
-        </div>
-      </div>
-
-      <footer class="landing-footer">
-        <a href="#top" class="footer-brand" aria-label="INKARI">
-          <svg class="brand-gem" width="18" height="18" viewBox="0 0 64 64" aria-hidden="true">
-            <polygon fill="#3A2BEF" points="32,2 50,24 57,41 47,57 32,63 17,57 7,41 14,24" />
-            <polygon fill="#9C94FF" points="32,2 14,24 18,28 32,12" />
-            <polygon fill="#7469FA" points="14,24 7,41 15,44 18,28" />
-            <polygon fill="#5546F5" points="7,41 17,57 24,56 15,44" />
-            <polygon fill="#2A1DC4" points="17,57 32,63 47,57 40,56 24,56" />
-            <polygon fill="#2418A8" points="47,57 57,41 49,44 40,56" />
-            <polygon fill="#2F21CE" points="57,41 50,24 46,28 49,44" />
-            <polygon fill="#5A4CF6" points="50,24 32,2 32,12 46,28" />
-            <path fill="#fff" d="M21 27h22v7h-7v11h7v7H21v-7h7V34h-7Z" />
-          </svg>
-          <span>INKARI</span>
-        </a>
-        <div class="footer-links">
-          <button type="button" class="footer-link-btn" id="footer-launch-studio">Studio</button>
-          <button type="button" class="footer-link-btn" id="footer-feedback-btn">Feedback</button>
-          <button type="button" class="footer-link-btn" id="footer-privacy-btn">Privacy</button>
-          <a href="https://github.com/s0um1kx/INKARI" target="_blank" rel="noopener noreferrer">GitHub</a>
-        </div>
-        <span>Open source under the MIT licence</span>
-      </footer>
-    </section>
-
   </main>
 
   <!-- VIEW 2: STUDIO WORKBENCH (Two-Stage Flow) -->
