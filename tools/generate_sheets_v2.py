@@ -1,11 +1,11 @@
 """Generate INKARI minimalist A4 vector guideline sheets (SVG + spec JSON + JS spec).
 
-Calm, paper-and-ink stationery aesthetic:
-- Open hairline corner ticks instead of heavy boxed-in cells
-- Only 2 quiet horizontal Y guides per writing zone (x-height/matra/top + vermilion baseline)
-- Small muted reference glyph sitting cleanly above each writing area (zero border collision)
-- Single-line editorial header and Row-1-only guide labels
-- Clean fiducial corner squares, top orientation bar, and 5-bit Script ID barcode (30 mm quiet zone)
+Clean paper-and-ink stationery layout:
+- Light hairline box for each writing slot (separates cleanly below pen ink)
+- Clean X (center vertical) and Y (x-height/matra/top + vermilion baseline) guides inside every box
+- Small muted reference glyph floating cleanly above each box (zero border collision)
+- New Inkari logo lockup embedded directly from frontend/logo/logo.svg
+- Clean fiducial corner squares, top orientation bar, and 6-bit Script ID barcode (30 mm quiet zone)
 
 Supported scripts: en (90), bn (60), hi (60), ta (58), te (66).
 """
@@ -55,6 +55,7 @@ C_GUIDE_MID = "#D0D0D0"
 C_GUIDE_MATRA = "#C2C2C2"
 C_GUIDE_BASE = "#E4A9A4"  # soft vermilion hairline (luminance ~183, drops cleanly below ink)
 C_GUIDE_BASE_TXT = "#B65C55"
+C_GUIDE_X = "#DFDFDF"
 C_GHOST = "#DCDCDC"
 
 FONT_SERIF = "Georgia, 'Times New Roman', serif"
@@ -63,7 +64,21 @@ FONT_MONO = "'Consolas', 'Courier New', monospace"
 FONT_GLYPH_LATIN = "'Segoe UI', Arial, sans-serif"
 FONT_GLYPH_INDIC = "'Nirmala UI', 'Noto Sans Bengali', 'Noto Sans Devanagari', 'Noto Sans Tamil', 'Noto Sans Telugu', sans-serif"
 
-LOGO_PATH = "M44 36H96V108H160V36H192L212 56V220H160V148L128 180L96 148V220H44Z"
+LOGO_SVG_PATH = ROOT / "frontend" / "logo" / "logo.svg"
+
+
+def load_inkari_wordmark_path() -> tuple[str, float, float, float, float]:
+    """Extract only the big full Inkari wordmark path from frontend/logo/logo.svg and its tight bounds."""
+    import re
+    raw = LOGO_SVG_PATH.read_text(encoding="utf-8")
+    groups = re.findall(r"<g[^>]*>.*?</g>", raw, re.S)
+    wordmark_group = groups[-1]
+    path_tag = re.search(r"<path[^>]+/>", wordmark_group).group(0).replace("#0D0D0D", C_INK)
+    d = re.search(r'd="([^"]+)"', path_tag).group(1)
+    nums = [float(x) for x in re.findall(r"[-+]?\d*\.?\d+", d)]
+    xs = nums[0::2]
+    ys = nums[1::2]
+    return path_tag, min(xs), min(ys), max(xs) - min(xs), max(ys) - min(ys)
 
 
 def matra_placement(char: str) -> str | None:
@@ -118,7 +133,7 @@ SCRIPTS: dict[str, dict] = {
         "code": "BN-01",
         "name": "Bengali",
         "native": "বাংলা",
-        "native_x": 66.0,
+        "native_x": 62.5,
         "glyph_font": FONT_GLYPH_INDIC,
         "font_size_label": 3.15,
         "cell_w": 22.4,
@@ -155,7 +170,7 @@ SCRIPTS: dict[str, dict] = {
         "code": "HI-01",
         "name": "Hindi",
         "native": "हिन्दी",
-        "native_x": 61.5,
+        "native_x": 58.0,
         "glyph_font": FONT_GLYPH_INDIC,
         "font_size_label": 3.15,
         "cell_w": 22.4,
@@ -192,7 +207,7 @@ SCRIPTS: dict[str, dict] = {
         "code": "TA-01",
         "name": "Tamil",
         "native": "தமிழ்",
-        "native_x": 62.0,
+        "native_x": 58.5,
         "glyph_font": FONT_GLYPH_INDIC,
         "font_size_label": 3.0,
         "cell_w": 22.4,
@@ -227,7 +242,7 @@ SCRIPTS: dict[str, dict] = {
         "code": "TE-01",
         "name": "Telugu",
         "native": "తెలుగు",
-        "native_x": 64.0,
+        "native_x": 60.5,
         "glyph_font": FONT_GLYPH_INDIC,
         "font_size_label": 3.05,
         "cell_w": 22.4,
@@ -313,26 +328,31 @@ def render_fiducials(script: str) -> list[str]:
 def render_header(cfg: dict) -> list[str]:
     left_x = 15.0
     right_x = 195.0
-    logo_scale = 5.4 / 256.0
+    # Use only the big full Inkari wordmark from frontend/logo/logo.svg (no separate icon)
+    path_tag, min_x, min_y, raw_w, raw_h = load_inkari_wordmark_path()
+    logo_h = 6.2
+    logo_scale = logo_h / raw_h
+    logo_w = raw_w * logo_scale
+    logo_y = 18.8
+    div_x = left_x + logo_w + 3.4
+    name_x = div_x + 3.4
     out = [
         '  <g id="header">',
-        f'    <g transform="translate({left_x:.2f}, 19.6) scale({logo_scale:.6f})">'
-        f'<path d="{LOGO_PATH}" fill="{C_INK}"/></g>',
-        f'    <text x="{left_x + 7.2:.2f}" y="23.8" font-family="{FONT_SERIF}" font-size="4.4" '
-        f'letter-spacing="0.28" fill="{C_INK}">INKARI</text>',
-        f'    <line x1="{left_x + 27.5:.2f}" y1="20.0" x2="{left_x + 27.5:.2f}" y2="24.6" '
+        f'    <g transform="translate({left_x:.2f}, {logo_y:.2f}) scale({logo_scale:.6f}) translate({-min_x:.2f}, {-min_y:.2f})">'
+        f'{path_tag}</g>',
+        f'    <line x1="{div_x:.2f}" y1="19.6" x2="{div_x:.2f}" y2="24.6" '
         f'stroke="{C_TICK}" stroke-width="0.22"/>',
-        f'    <text x="{left_x + 30.8:.2f}" y="23.8" font-family="{FONT_SERIF}" font-size="4.2" fill="{C_INK}">'
+        f'    <text x="{name_x:.2f}" y="23.6" font-family="{FONT_SERIF}" font-size="4.05" fill="{C_INK}">'
         f'{esc(cfg["name"])}</text>',
     ]
     if cfg["native"]:
         out.append(
-            f'    <text x="{cfg["native_x"]:.2f}" y="23.7" font-family="{esc(cfg["glyph_font"])}" '
-            f'font-size="3.45" fill="{C_MUTED}">{esc(cfg["native"])}</text>'
+            f'    <text x="{cfg["native_x"]:.2f}" y="23.5" font-family="{esc(cfg["glyph_font"])}" '
+            f'font-size="3.35" fill="{C_MUTED}">{esc(cfg["native"])}</text>'
         )
     out.append(
-        f'    <text x="{right_x:.2f}" y="23.6" text-anchor="end" font-family="{FONT_SANS}" font-size="2.05" '
-        f'fill="{C_MUTED}">Black pen · write on the faint line · keep 4 black corners in frame</text>'
+        f'    <text x="{right_x:.2f}" y="23.5" text-anchor="end" font-family="{FONT_SANS}" font-size="2.0" '
+        f'fill="{C_MUTED}">Black pen · write inside each box · keep 4 black corners in frame</text>'
     )
     out.append(
         f'    <line x1="{left_x:.2f}" y1="27.8" x2="{right_x:.2f}" y2="27.8" stroke="{C_RULE}" stroke-width="0.24"/>'
@@ -341,17 +361,12 @@ def render_header(cfg: dict) -> list[str]:
     return out
 
 
-def render_corner_ticks(x: float, y: float, w: float, h: float, arm: float = 1.45) -> str:
-    """Open minimalist L-ticks marking writing box bounds without heavy visual cages."""
-    x1 = x + w
-    y1 = y + h
-    d = (
-        f"M {x:.2f} {y + arm:.2f} V {y:.2f} H {x + arm:.2f} "
-        f"M {x1 - arm:.2f} {y:.2f} H {x1:.2f} V {y + arm:.2f} "
-        f"M {x1:.2f} {y1 - arm:.2f} V {y1:.2f} H {x1 - arm:.2f} "
-        f"M {x + arm:.2f} {y1:.2f} H {x:.2f} V {y1 - arm:.2f}"
+def render_writing_box(x: float, y: float, w: float, h: float) -> str:
+    """Clean light hairline rectangle separating letters while staying well below pen ink."""
+    return (
+        f'    <rect x="{x:.2f}" y="{y:.2f}" width="{w:.2f}" height="{h:.2f}" '
+        f'rx="0.55" fill="#FFFFFF" stroke="{C_TICK}" stroke-width="0.22"/>'
     )
-    return f'    <path d="{d}" fill="none" stroke="{C_TICK}" stroke-width="0.22" stroke-linecap="round"/>'
 
 
 def render_ghost_circle(role: str, x: float, y: float, w: float, h: float, g: dict) -> str:
@@ -462,11 +477,17 @@ def render_sheet(script: str) -> tuple[str, dict]:
                     f'font-weight="500" fill="{C_LABEL}">{esc(label_text)}</text>'
                 )
 
-                # Open corner L-ticks
-                lines.append(render_corner_ticks(cx, by, cell_w, box_h))
+                # Clean hairline writing box for each letter
+                lines.append(render_writing_box(cx, by, cell_w, box_h))
 
-                # Exactly two calm horizontal Y guides (no vertical cross-hatching)
+                # Real X (vertical center) and Y (mid/matra + vermilion baseline) guide lines
                 pad_x = 0.65
+                pad_y = 0.55
+                mid_x = cx + cell_w / 2
+                lines.append(
+                    f'    <line x1="{mid_x:.2f}" y1="{by + pad_y:.2f}" x2="{mid_x:.2f}" y2="{by + box_h - pad_y:.2f}" '
+                    f'stroke="{C_GUIDE_X}" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>'
+                )
                 if cfg["mid_is_strong"]:
                     lines.append(
                         f'    <line x1="{cx + pad_x:.2f}" y1="{y_mid:.2f}" x2="{cx + cell_w - pad_x:.2f}" y2="{y_mid:.2f}" '
@@ -481,6 +502,11 @@ def render_sheet(script: str) -> tuple[str, dict]:
                     f'    <line x1="{cx + pad_x:.2f}" y1="{y_base:.2f}" x2="{cx + cell_w - pad_x:.2f}" y2="{y_base:.2f}" '
                     f'stroke="{C_GUIDE_BASE}" stroke-width="0.25"/>'
                 )
+                if ri == 0 and gi == 0 and ci == 0:
+                    lines.append(
+                        f'    <text x="{mid_x:.2f}" y="{by + box_h + 1.55:.2f}" text-anchor="middle" '
+                        f'font-family="{FONT_MONO}" font-size="1.15" fill="{C_FAINT}">x</text>'
+                    )
 
                 if role is not None:
                     lines.append(render_ghost_circle(role, cx, by, cell_w, box_h, g))

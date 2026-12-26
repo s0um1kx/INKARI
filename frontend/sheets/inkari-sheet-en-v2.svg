@@ -12,11 +12,10 @@
     <rect data-script-bit="5" x="161.50" y="9.80" width="3.80" height="2.40" fill="#000000"/>
   </g>
   <g id="header">
-    <g transform="translate(15.00, 19.6) scale(0.021094)"><path d="M44 36H96V108H160V36H192L212 56V220H160V148L128 180L96 148V220H44Z" fill="#141414"/></g>
-    <text x="22.20" y="23.8" font-family="Georgia, 'Times New Roman', serif" font-size="4.4" letter-spacing="0.28" fill="#141414">INKARI</text>
-    <line x1="42.50" y1="20.0" x2="42.50" y2="24.6" stroke="#C8C8C8" stroke-width="0.22"/>
-    <text x="45.80" y="23.8" font-family="Georgia, 'Times New Roman', serif" font-size="4.2" fill="#141414">English</text>
-    <text x="195.00" y="23.6" text-anchor="end" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="2.05" fill="#787878">Black pen · write on the faint line · keep 4 black corners in frame</text>
+    <g transform="translate(15.00, 18.80) scale(0.034085) translate(-84.40, -36.60)"><path fill="#141414" fill-rule="evenodd" d="M529.8 217.0 C523.2 214.4 515.5 199.5 514.0 186.5 C513.8 184.9 513.3 182.0 512.8 180.1 C511.4 173.9 511.4 162.7 512.8 159.0 C513.4 157.3 514.3 154.3 514.6 152.2 C516.8 140.3 522.7 132.4 533.1 127.5 C543.5 122.6 553.3 126.5 563.0 139.6 C566.1 143.7 566.4 144.2 569.5 151.4 C571.0 155.0 573.0 159.4 573.9 161.2 C574.8 162.9 576.1 166.0 576.9 168.0 C577.6 169.9 578.6 172.3 579.1 173.1 C579.7 174.0 580.1 175.0 580.1 175.4 C580.1 176.3 584.6 185.1 585.6 186.3 C586.1 186.8 587.0 188.3 587.8 189.7 C588.5 191.0 590.4 193.3 591.9 194.8 C598.1 200.5 598.6 206.9 592.9 207.6 C588.9 208.1 585.3 205.7 582.8 200.7 C582.3 199.6 581.4 198.1 580.8 197.4 C580.2 196.6 578.0 192.3 576.0 187.9 C570.9 176.9 569.2 175.6 563.7 178.5 C559.3 180.8 557.1 185.0 557.3 190.8 C557.4 193.5 556.2 198.6 554.4 203.3 C553.1 206.5 549.5 210.4 547.6 210.7 C546.7 210.9 544.3 212.3 542.2 213.8 C537.4 217.4 533.4 218.5 529.8 217.0 Z M660.0 211.0 C657.2 210.2 649.3 202.7 647.6 199.4 C646.6 197.5 644.4 189.6 644.1 187.0 C644.0 186.1 643.6 183.6 643.2 181.4 C642.9 179.3 642.5 175.0 642.3 172.1 C641.7 159.2 638.3 153.7 629.0 150.3 C627.4 149.7 624.3 148.2 622.2 146.9 C620.0 145.6 617.5 144.4 616.6 144.2 C614.5 143.7 613.1 142.8 612.0 141.0 C610.0 137.7 611.6 135.9 615.6 137.0 C616.8 137.3 619.5 137.8 621.5 138.0 C625.4 138.5 630.4 140.2 632.3 141.7 C633.2 142.4 634.2 142.6 636.5 142.6 C641.8 142.6 645.2 140.4 647.7 135.5 C651.3 128.3 657.9 120.9 663.0 118.3 C664.1 117.7 666.0 116.7 667.3 116.0 C671.3 113.8 677.6 115.3 680.8 119.2 C685.5 125.0 688.6 136.0 686.1 138.5 C685.2 139.4 682.0 138.1 679.5 135.9 C672.1 129.2 664.5 130.8 658.8 140.3 C653.0 150.1 653.8 157.5 661.8 168.2 C667.4 175.7 672.9 191.5 673.2 201.3 C673.4 208.5 667.0 213.3 660.0 211.0 Z M541.3 208.3 C543.6 207.2 543.9 206.9 544.8 204.3 C545.3 202.8 546.4 200.4 547.2 199.0 C550.2 194.0 552.7 185.4 553.3 177.7 C555.5 150.7 555.2 148.5 549.0 143.6 C545.0 140.4 543.4 139.8 539.0 139.8 C529.4 139.8 524.6 144.2 519.8 157.4 C518.7 160.1 518.4 170.9 519.2 174.9 C519.6 176.9 520.1 179.5 520.2 180.7 C520.4 182.0 521.1 184.5 521.7 186.3 C522.3 188.1 523.4 191.4 524.2 193.7 C526.5 200.7 528.6 204.5 531.3 206.5 C536.0 210.0 537.4 210.3 541.3 208.3 Z M292.3 206.4 C289.7 203.6 289.6 203.4 286.1 190.0 C285.7 188.5 285.0 186.3 284.5 185.1 C284.1 184.0 283.4 181.9 283.0 180.5 C282.6 179.1 281.6 176.2 280.8 174.0 C280.1 171.9 279.0 168.9 278.6 167.5 C277.3 163.5 273.7 157.2 270.9 154.1 C269.1 152.0 268.1 150.4 266.8 147.1 C265.9 144.7 264.6 141.7 264.0 140.5 C260.7 134.4 266.1 127.3 271.4 130.6 C273.3 131.7 275.3 134.5 275.3 135.9 C275.3 136.4 275.8 137.5 276.5 138.2 C277.2 138.9 278.2 140.5 278.7 141.6 C279.2 142.8 280.2 144.6 280.9 145.7 C281.6 146.7 282.2 147.7 282.2 147.9 C282.2 150.0 287.5 160.9 289.3 162.4 C294.7 167.0 297.8 165.1 300.4 155.3 C300.7 154.3 301.2 152.9 301.7 152.3 C302.1 151.6 302.9 150.3 303.4 149.3 C305.4 145.2 310.0 137.3 311.0 136.1 C311.6 135.5 312.7 134.1 313.4 133.2 C316.3 129.2 323.2 128.5 327.7 131.7 C328.5 132.3 330.0 133.3 331.0 133.8 C332.0 134.4 334.2 136.1 335.8 137.5 C337.4 139.0 339.3 140.5 339.9 140.9 C344.4 143.2 352.2 155.7 356.5 167.3 C356.9 168.6 357.9 170.7 358.6 172.1 C359.3 173.5 359.9 175.0 359.9 175.5 C359.9 176.0 360.3 177.1 360.8 178.1 C361.3 179.0 362.6 182.4 363.6 185.6 C364.7 188.8 366.1 192.4 366.8 193.7 C368.7 197.6 368.8 203.9 367.0 206.0 C365.7 207.4 365.3 207.6 363.0 207.6 C359.5 207.6 358.9 206.8 356.9 200.4 C356.0 197.5 354.5 193.2 353.7 190.9 C352.8 188.6 351.7 185.3 351.1 183.5 C350.6 181.7 349.6 179.1 348.9 177.7 C348.3 176.3 347.1 173.0 346.3 170.3 C345.2 166.6 344.3 164.7 342.8 162.7 C340.2 159.4 338.0 155.8 337.0 153.7 C336.2 151.7 335.2 150.7 331.1 147.1 C326.2 142.9 321.0 143.2 317.1 148.2 C316.1 149.5 314.5 151.5 313.6 152.7 C312.6 153.8 311.3 156.0 310.7 157.6 C307.8 164.8 306.6 167.3 305.4 168.9 C304.6 169.8 303.9 171.2 303.7 172.0 C303.6 172.7 303.0 174.5 302.6 175.9 C301.1 180.4 300.5 186.9 301.2 191.6 C302.8 202.6 297.2 211.9 292.3 206.4 Z M120.1 206.9 C111.0 204.9 108.4 200.9 112.5 194.7 C114.6 191.6 115.9 191.1 123.3 191.1 C129.2 191.1 129.8 191.2 133.0 192.5 C139.7 195.2 143.0 195.5 159.9 195.5 C179.0 195.5 179.7 195.4 182.3 191.7 C184.2 189.1 184.2 189.1 184.2 182.8 C184.1 179.4 184.0 175.1 183.7 173.3 C182.5 162.8 181.8 154.7 181.4 147.0 C181.2 142.1 180.8 136.7 180.5 134.9 C179.8 129.9 178.7 117.1 178.7 115.0 C178.9 102.5 177.5 80.7 176.5 79.6 C174.5 77.6 157.4 76.9 150.0 78.5 C147.4 79.0 145.2 79.2 143.5 79.0 C140.0 78.7 136.1 79.3 133.1 80.8 C130.7 82.0 130.6 82.0 128.2 81.3 C126.8 80.9 125.3 80.6 124.8 80.6 C124.3 80.6 123.2 80.3 122.4 79.9 C121.3 79.3 119.9 79.2 113.4 79.5 C101.6 79.9 100.2 80.9 100.5 88.1 C101.0 98.2 98.9 99.2 91.4 92.6 C89.7 91.1 88.1 89.8 87.9 89.8 C86.7 89.8 85.0 85.4 84.8 81.8 C84.4 74.1 88.2 68.8 96.1 66.2 C98.9 65.3 101.0 63.9 104.2 60.9 C108.1 57.2 109.8 57.1 123.3 59.5 C143.5 63.1 175.6 61.8 183.7 57.1 C186.3 55.6 190.9 55.3 193.3 56.7 C194.1 57.1 195.5 57.8 196.3 58.3 C197.7 59.0 200.0 59.1 219.3 59.3 C240.0 59.5 240.9 59.6 243.0 60.5 C245.4 61.7 247.5 64.0 247.5 65.5 C247.5 67.0 244.4 69.8 242.1 70.3 C239.2 71.0 230.5 72.6 225.3 73.4 C222.7 73.8 217.6 74.5 214.0 75.1 C210.5 75.7 206.0 76.3 204.1 76.4 C195.5 77.3 192.8 81.8 192.0 97.1 C191.8 101.9 191.4 107.4 191.1 109.4 C190.6 112.4 190.7 113.8 191.3 118.1 C191.8 120.9 192.2 125.6 192.3 128.6 C192.4 131.6 192.7 136.9 193.1 140.5 C193.5 144.0 194.1 148.8 194.3 151.1 C194.6 153.4 195.0 156.7 195.3 158.5 C195.5 160.3 195.7 163.0 195.7 164.5 C195.7 166.1 195.9 168.0 196.2 168.9 C196.4 169.8 196.7 171.4 196.7 172.4 C196.7 173.4 197.0 175.5 197.4 177.0 C197.7 178.6 198.0 180.7 198.1 181.9 C198.1 186.4 200.8 192.6 203.1 193.3 C203.8 193.6 208.2 193.7 212.9 193.6 C217.6 193.5 223.0 193.7 225.0 194.0 C227.9 194.3 228.8 194.3 229.9 193.7 C230.7 193.3 232.2 193.0 233.2 193.0 C234.3 193.0 237.7 192.5 240.9 192.0 C247.2 190.9 248.2 191.0 249.4 193.2 C250.5 195.3 247.3 196.9 242.2 196.8 C235.9 196.8 233.2 196.5 232.7 195.9 C232.0 195.1 231.2 195.1 230.3 196.2 C229.6 197.1 225.6 198.5 224.0 198.5 C223.6 198.5 222.2 199.2 220.9 200.0 C218.0 201.8 213.3 203.5 209.8 203.8 C208.3 204.0 203.6 204.8 199.3 205.6 C191.6 207.0 191.6 207.0 185.0 206.5 C178.1 205.8 165.5 206.0 158.5 206.9 C151.1 207.8 124.2 207.7 120.1 206.9 Z M492.2 206.7 C491.2 206.1 489.6 203.8 487.5 200.4 C481.6 190.3 478.2 185.0 475.2 181.4 C467.6 171.9 463.7 167.8 461.5 166.9 C460.6 166.5 459.0 165.5 458.0 164.8 C450.8 159.1 442.7 163.3 440.9 173.6 C440.6 175.2 439.9 178.0 439.3 179.8 C437.7 184.6 435.9 190.1 435.1 193.1 C434.3 195.9 430.7 200.5 428.9 201.1 C425.3 202.2 422.6 197.4 422.8 190.3 C422.9 187.2 422.6 185.1 422.0 182.7 C421.5 180.8 420.8 176.2 420.5 172.4 C420.3 168.6 419.8 164.6 419.6 163.6 C419.3 162.6 418.8 159.7 418.5 157.1 C417.4 149.7 415.4 145.8 411.7 144.1 C406.4 141.7 401.2 130.2 402.3 123.3 C403.2 117.0 404.9 114.8 408.7 114.8 C413.6 114.8 419.0 120.0 419.9 125.5 C420.1 126.6 420.6 128.1 421.0 128.9 C421.5 129.7 422.3 132.8 422.8 135.9 C423.3 138.9 423.9 142.0 424.2 142.8 C424.5 143.5 424.9 145.5 425.1 147.3 C426.0 154.3 431.1 161.8 434.3 160.7 C436.0 160.1 437.6 155.4 439.3 146.5 C439.7 144.5 441.7 140.7 445.4 134.9 C447.2 132.1 449.2 128.8 449.8 127.5 C452.3 122.5 457.5 112.9 458.0 112.2 C458.4 111.8 459.6 109.4 460.8 106.9 C463.5 101.3 464.8 100.3 468.6 100.7 C474.0 101.3 474.5 105.5 470.4 116.4 C469.7 118.5 468.7 121.1 468.4 122.2 C467.8 124.2 466.6 125.9 460.5 133.3 C456.1 138.8 455.8 139.3 455.0 142.5 C453.5 148.7 455.0 152.3 461.1 156.8 C463.1 158.4 467.1 161.8 469.9 164.4 C472.8 167.0 476.1 170.0 477.3 171.0 C478.4 172.0 480.0 174.0 480.8 175.4 C481.6 176.7 483.5 179.2 485.1 180.8 C486.8 182.5 488.4 184.5 488.8 185.3 C490.0 187.7 493.7 193.1 494.4 193.3 C495.1 193.6 499.6 201.5 499.6 202.4 C499.6 206.7 495.6 209.0 492.2 206.7 Z M746.6 201.9 C744.2 200.6 743.4 199.2 742.7 194.3 C742.3 191.8 741.8 189.3 741.6 188.7 C741.1 187.4 739.6 178.3 738.6 170.3 C737.6 162.7 736.7 144.2 737.1 138.7 C737.5 132.3 738.6 130.5 742.1 130.5 C747.8 130.5 749.8 137.6 749.9 157.6 C749.9 164.0 750.1 170.0 750.3 171.0 C750.8 173.5 751.5 176.5 752.4 180.0 C752.8 181.7 753.4 184.2 753.7 185.6 C754.1 187.0 754.7 189.1 755.1 190.3 C757.8 198.3 752.9 205.1 746.6 201.9 Z M739.7 76.7 C735.2 72.5 734.4 69.4 735.0 57.7 C735.5 46.6 737.8 43.0 746.0 39.7 C753.7 36.6 763.8 43.0 763.0 50.4 C761.6 63.6 759.6 69.3 754.8 74.5 C750.8 78.7 743.2 79.8 739.7 76.7 Z M753.9 66.1 C756.9 63.1 754.1 54.7 750.2 54.7 C743.8 54.8 740.4 58.4 741.9 63.5 C743.2 67.6 750.8 69.2 753.9 66.1 Z"/></g>
+    <line x1="41.56" y1="19.6" x2="41.56" y2="24.6" stroke="#C8C8C8" stroke-width="0.22"/>
+    <text x="44.96" y="23.6" font-family="Georgia, 'Times New Roman', serif" font-size="4.05" fill="#141414">English</text>
+    <text x="195.00" y="23.5" text-anchor="end" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="2.0" fill="#787878">Black pen · write inside each box · keep 4 black corners in frame</text>
     <line x1="15.00" y1="27.8" x2="195.00" y2="27.8" stroke="#EAEAEA" stroke-width="0.24"/>
   </g>
   <g id="glyph-grid">
@@ -24,366 +23,457 @@
     <text x="13.60" y="48.39" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="1.3" fill="#9A9A9A">x</text>
     <text x="13.60" y="54.27" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="1.3" fill="#B65C55">base</text>
     <text x="15.65" y="39.50" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">A</text>
-    <path d="M 15.10 43.85 V 42.40 H 16.55 M 29.65 42.40 H 31.10 V 43.85 M 31.10 56.42 V 57.87 H 29.65 M 16.55 57.87 H 15.10 V 56.42" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="15.10" y="42.40" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="23.10" y1="42.95" x2="23.10" y2="57.32" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="15.75" y1="47.97" x2="30.45" y2="47.97" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="15.75" y1="53.85" x2="30.45" y2="53.85" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="23.10" y="59.42" text-anchor="middle" font-family="'Consolas', 'Courier New', monospace" font-size="1.15" fill="#9A9A9A">x</text>
     <text x="33.85" y="39.50" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">B</text>
-    <path d="M 33.30 43.85 V 42.40 H 34.75 M 47.85 42.40 H 49.30 V 43.85 M 49.30 56.42 V 57.87 H 47.85 M 34.75 57.87 H 33.30 V 56.42" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="33.30" y="42.40" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="41.30" y1="42.95" x2="41.30" y2="57.32" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="33.95" y1="47.97" x2="48.65" y2="47.97" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="33.95" y1="53.85" x2="48.65" y2="53.85" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="52.05" y="39.50" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">C</text>
-    <path d="M 51.50 43.85 V 42.40 H 52.95 M 66.05 42.40 H 67.50 V 43.85 M 67.50 56.42 V 57.87 H 66.05 M 52.95 57.87 H 51.50 V 56.42" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="51.50" y="42.40" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="59.50" y1="42.95" x2="59.50" y2="57.32" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="52.15" y1="47.97" x2="66.85" y2="47.97" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="52.15" y1="53.85" x2="66.85" y2="53.85" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="70.25" y="39.50" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">D</text>
-    <path d="M 69.70 43.85 V 42.40 H 71.15 M 84.25 42.40 H 85.70 V 43.85 M 85.70 56.42 V 57.87 H 84.25 M 71.15 57.87 H 69.70 V 56.42" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="69.70" y="42.40" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="77.70" y1="42.95" x2="77.70" y2="57.32" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="70.35" y1="47.97" x2="85.05" y2="47.97" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="70.35" y1="53.85" x2="85.05" y2="53.85" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="88.45" y="39.50" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">E</text>
-    <path d="M 87.90 43.85 V 42.40 H 89.35 M 102.45 42.40 H 103.90 V 43.85 M 103.90 56.42 V 57.87 H 102.45 M 89.35 57.87 H 87.90 V 56.42" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="87.90" y="42.40" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="95.90" y1="42.95" x2="95.90" y2="57.32" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="88.55" y1="47.97" x2="103.25" y2="47.97" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="88.55" y1="53.85" x2="103.25" y2="53.85" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="106.65" y="39.50" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">F</text>
-    <path d="M 106.10 43.85 V 42.40 H 107.55 M 120.65 42.40 H 122.10 V 43.85 M 122.10 56.42 V 57.87 H 120.65 M 107.55 57.87 H 106.10 V 56.42" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="106.10" y="42.40" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="114.10" y1="42.95" x2="114.10" y2="57.32" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="106.75" y1="47.97" x2="121.45" y2="47.97" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="106.75" y1="53.85" x2="121.45" y2="53.85" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="124.85" y="39.50" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">G</text>
-    <path d="M 124.30 43.85 V 42.40 H 125.75 M 138.85 42.40 H 140.30 V 43.85 M 140.30 56.42 V 57.87 H 138.85 M 125.75 57.87 H 124.30 V 56.42" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="124.30" y="42.40" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="132.30" y1="42.95" x2="132.30" y2="57.32" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="124.95" y1="47.97" x2="139.65" y2="47.97" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="124.95" y1="53.85" x2="139.65" y2="53.85" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="143.05" y="39.50" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">H</text>
-    <path d="M 142.50 43.85 V 42.40 H 143.95 M 157.05 42.40 H 158.50 V 43.85 M 158.50 56.42 V 57.87 H 157.05 M 143.95 57.87 H 142.50 V 56.42" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="142.50" y="42.40" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="150.50" y1="42.95" x2="150.50" y2="57.32" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="143.15" y1="47.97" x2="157.85" y2="47.97" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="143.15" y1="53.85" x2="157.85" y2="53.85" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="161.25" y="39.50" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">I</text>
-    <path d="M 160.70 43.85 V 42.40 H 162.15 M 175.25 42.40 H 176.70 V 43.85 M 176.70 56.42 V 57.87 H 175.25 M 162.15 57.87 H 160.70 V 56.42" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="160.70" y="42.40" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="168.70" y1="42.95" x2="168.70" y2="57.32" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="161.35" y1="47.97" x2="176.05" y2="47.97" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="161.35" y1="53.85" x2="176.05" y2="53.85" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="179.45" y="39.50" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">J</text>
-    <path d="M 178.90 43.85 V 42.40 H 180.35 M 193.45 42.40 H 194.90 V 43.85 M 194.90 56.42 V 57.87 H 193.45 M 180.35 57.87 H 178.90 V 56.42" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="178.90" y="42.40" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="186.90" y1="42.95" x2="186.90" y2="57.32" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="179.55" y1="47.97" x2="194.25" y2="47.97" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="179.55" y1="53.85" x2="194.25" y2="53.85" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="15.65" y="61.67" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">K</text>
-    <path d="M 15.10 66.02 V 64.57 H 16.55 M 29.65 64.57 H 31.10 V 66.02 M 31.10 78.59 V 80.04 H 29.65 M 16.55 80.04 H 15.10 V 78.59" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="15.10" y="64.57" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="23.10" y1="65.12" x2="23.10" y2="79.49" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="15.75" y1="70.14" x2="30.45" y2="70.14" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="15.75" y1="76.02" x2="30.45" y2="76.02" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="33.85" y="61.67" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">L</text>
-    <path d="M 33.30 66.02 V 64.57 H 34.75 M 47.85 64.57 H 49.30 V 66.02 M 49.30 78.59 V 80.04 H 47.85 M 34.75 80.04 H 33.30 V 78.59" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="33.30" y="64.57" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="41.30" y1="65.12" x2="41.30" y2="79.49" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="33.95" y1="70.14" x2="48.65" y2="70.14" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="33.95" y1="76.02" x2="48.65" y2="76.02" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="52.05" y="61.67" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">M</text>
-    <path d="M 51.50 66.02 V 64.57 H 52.95 M 66.05 64.57 H 67.50 V 66.02 M 67.50 78.59 V 80.04 H 66.05 M 52.95 80.04 H 51.50 V 78.59" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="51.50" y="64.57" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="59.50" y1="65.12" x2="59.50" y2="79.49" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="52.15" y1="70.14" x2="66.85" y2="70.14" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="52.15" y1="76.02" x2="66.85" y2="76.02" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="70.25" y="61.67" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">N</text>
-    <path d="M 69.70 66.02 V 64.57 H 71.15 M 84.25 64.57 H 85.70 V 66.02 M 85.70 78.59 V 80.04 H 84.25 M 71.15 80.04 H 69.70 V 78.59" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="69.70" y="64.57" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="77.70" y1="65.12" x2="77.70" y2="79.49" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="70.35" y1="70.14" x2="85.05" y2="70.14" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="70.35" y1="76.02" x2="85.05" y2="76.02" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="88.45" y="61.67" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">O</text>
-    <path d="M 87.90 66.02 V 64.57 H 89.35 M 102.45 64.57 H 103.90 V 66.02 M 103.90 78.59 V 80.04 H 102.45 M 89.35 80.04 H 87.90 V 78.59" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="87.90" y="64.57" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="95.90" y1="65.12" x2="95.90" y2="79.49" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="88.55" y1="70.14" x2="103.25" y2="70.14" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="88.55" y1="76.02" x2="103.25" y2="76.02" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="106.65" y="61.67" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">P</text>
-    <path d="M 106.10 66.02 V 64.57 H 107.55 M 120.65 64.57 H 122.10 V 66.02 M 122.10 78.59 V 80.04 H 120.65 M 107.55 80.04 H 106.10 V 78.59" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="106.10" y="64.57" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="114.10" y1="65.12" x2="114.10" y2="79.49" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="106.75" y1="70.14" x2="121.45" y2="70.14" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="106.75" y1="76.02" x2="121.45" y2="76.02" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="124.85" y="61.67" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">Q</text>
-    <path d="M 124.30 66.02 V 64.57 H 125.75 M 138.85 64.57 H 140.30 V 66.02 M 140.30 78.59 V 80.04 H 138.85 M 125.75 80.04 H 124.30 V 78.59" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="124.30" y="64.57" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="132.30" y1="65.12" x2="132.30" y2="79.49" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="124.95" y1="70.14" x2="139.65" y2="70.14" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="124.95" y1="76.02" x2="139.65" y2="76.02" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="143.05" y="61.67" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">R</text>
-    <path d="M 142.50 66.02 V 64.57 H 143.95 M 157.05 64.57 H 158.50 V 66.02 M 158.50 78.59 V 80.04 H 157.05 M 143.95 80.04 H 142.50 V 78.59" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="142.50" y="64.57" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="150.50" y1="65.12" x2="150.50" y2="79.49" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="143.15" y1="70.14" x2="157.85" y2="70.14" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="143.15" y1="76.02" x2="157.85" y2="76.02" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="161.25" y="61.67" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">S</text>
-    <path d="M 160.70 66.02 V 64.57 H 162.15 M 175.25 64.57 H 176.70 V 66.02 M 176.70 78.59 V 80.04 H 175.25 M 162.15 80.04 H 160.70 V 78.59" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="160.70" y="64.57" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="168.70" y1="65.12" x2="168.70" y2="79.49" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="161.35" y1="70.14" x2="176.05" y2="70.14" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="161.35" y1="76.02" x2="176.05" y2="76.02" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="179.45" y="61.67" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">T</text>
-    <path d="M 178.90 66.02 V 64.57 H 180.35 M 193.45 64.57 H 194.90 V 66.02 M 194.90 78.59 V 80.04 H 193.45 M 180.35 80.04 H 178.90 V 78.59" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="178.90" y="64.57" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="186.90" y1="65.12" x2="186.90" y2="79.49" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="179.55" y1="70.14" x2="194.25" y2="70.14" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="179.55" y1="76.02" x2="194.25" y2="76.02" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="15.65" y="83.84" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">U</text>
-    <path d="M 15.10 88.19 V 86.74 H 16.55 M 29.65 86.74 H 31.10 V 88.19 M 31.10 100.76 V 102.21 H 29.65 M 16.55 102.21 H 15.10 V 100.76" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="15.10" y="86.74" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="23.10" y1="87.29" x2="23.10" y2="101.66" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="15.75" y1="92.31" x2="30.45" y2="92.31" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="15.75" y1="98.19" x2="30.45" y2="98.19" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="33.85" y="83.84" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">V</text>
-    <path d="M 33.30 88.19 V 86.74 H 34.75 M 47.85 86.74 H 49.30 V 88.19 M 49.30 100.76 V 102.21 H 47.85 M 34.75 102.21 H 33.30 V 100.76" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="33.30" y="86.74" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="41.30" y1="87.29" x2="41.30" y2="101.66" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="33.95" y1="92.31" x2="48.65" y2="92.31" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="33.95" y1="98.19" x2="48.65" y2="98.19" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="52.05" y="83.84" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">W</text>
-    <path d="M 51.50 88.19 V 86.74 H 52.95 M 66.05 86.74 H 67.50 V 88.19 M 67.50 100.76 V 102.21 H 66.05 M 52.95 102.21 H 51.50 V 100.76" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="51.50" y="86.74" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="59.50" y1="87.29" x2="59.50" y2="101.66" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="52.15" y1="92.31" x2="66.85" y2="92.31" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="52.15" y1="98.19" x2="66.85" y2="98.19" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="70.25" y="83.84" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">X</text>
-    <path d="M 69.70 88.19 V 86.74 H 71.15 M 84.25 86.74 H 85.70 V 88.19 M 85.70 100.76 V 102.21 H 84.25 M 71.15 102.21 H 69.70 V 100.76" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="69.70" y="86.74" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="77.70" y1="87.29" x2="77.70" y2="101.66" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="70.35" y1="92.31" x2="85.05" y2="92.31" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="70.35" y1="98.19" x2="85.05" y2="98.19" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="88.45" y="83.84" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">Y</text>
-    <path d="M 87.90 88.19 V 86.74 H 89.35 M 102.45 86.74 H 103.90 V 88.19 M 103.90 100.76 V 102.21 H 102.45 M 89.35 102.21 H 87.90 V 100.76" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="87.90" y="86.74" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="95.90" y1="87.29" x2="95.90" y2="101.66" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="88.55" y1="92.31" x2="103.25" y2="92.31" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="88.55" y1="98.19" x2="103.25" y2="98.19" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="106.65" y="83.84" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">Z</text>
-    <path d="M 106.10 88.19 V 86.74 H 107.55 M 120.65 86.74 H 122.10 V 88.19 M 122.10 100.76 V 102.21 H 120.65 M 107.55 102.21 H 106.10 V 100.76" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="106.10" y="86.74" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="114.10" y1="87.29" x2="114.10" y2="101.66" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="106.75" y1="92.31" x2="121.45" y2="92.31" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="106.75" y1="98.19" x2="121.45" y2="98.19" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="15.10" y="108.96" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="1.95" letter-spacing="0.14" fill="#9A9A9A">Lowercase</text>
     <text x="15.65" y="111.71" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">a</text>
-    <path d="M 15.10 116.06 V 114.61 H 16.55 M 29.65 114.61 H 31.10 V 116.06 M 31.10 128.63 V 130.08 H 29.65 M 16.55 130.08 H 15.10 V 128.63" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="15.10" y="114.61" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="23.10" y1="115.16" x2="23.10" y2="129.53" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="15.75" y1="120.18" x2="30.45" y2="120.18" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="15.75" y1="126.06" x2="30.45" y2="126.06" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="33.85" y="111.71" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">b</text>
-    <path d="M 33.30 116.06 V 114.61 H 34.75 M 47.85 114.61 H 49.30 V 116.06 M 49.30 128.63 V 130.08 H 47.85 M 34.75 130.08 H 33.30 V 128.63" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="33.30" y="114.61" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="41.30" y1="115.16" x2="41.30" y2="129.53" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="33.95" y1="120.18" x2="48.65" y2="120.18" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="33.95" y1="126.06" x2="48.65" y2="126.06" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="52.05" y="111.71" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">c</text>
-    <path d="M 51.50 116.06 V 114.61 H 52.95 M 66.05 114.61 H 67.50 V 116.06 M 67.50 128.63 V 130.08 H 66.05 M 52.95 130.08 H 51.50 V 128.63" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="51.50" y="114.61" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="59.50" y1="115.16" x2="59.50" y2="129.53" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="52.15" y1="120.18" x2="66.85" y2="120.18" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="52.15" y1="126.06" x2="66.85" y2="126.06" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="70.25" y="111.71" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">d</text>
-    <path d="M 69.70 116.06 V 114.61 H 71.15 M 84.25 114.61 H 85.70 V 116.06 M 85.70 128.63 V 130.08 H 84.25 M 71.15 130.08 H 69.70 V 128.63" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="69.70" y="114.61" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="77.70" y1="115.16" x2="77.70" y2="129.53" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="70.35" y1="120.18" x2="85.05" y2="120.18" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="70.35" y1="126.06" x2="85.05" y2="126.06" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="88.45" y="111.71" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">e</text>
-    <path d="M 87.90 116.06 V 114.61 H 89.35 M 102.45 114.61 H 103.90 V 116.06 M 103.90 128.63 V 130.08 H 102.45 M 89.35 130.08 H 87.90 V 128.63" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="87.90" y="114.61" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="95.90" y1="115.16" x2="95.90" y2="129.53" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="88.55" y1="120.18" x2="103.25" y2="120.18" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="88.55" y1="126.06" x2="103.25" y2="126.06" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="106.65" y="111.71" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">f</text>
-    <path d="M 106.10 116.06 V 114.61 H 107.55 M 120.65 114.61 H 122.10 V 116.06 M 122.10 128.63 V 130.08 H 120.65 M 107.55 130.08 H 106.10 V 128.63" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="106.10" y="114.61" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="114.10" y1="115.16" x2="114.10" y2="129.53" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="106.75" y1="120.18" x2="121.45" y2="120.18" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="106.75" y1="126.06" x2="121.45" y2="126.06" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="124.85" y="111.71" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">g</text>
-    <path d="M 124.30 116.06 V 114.61 H 125.75 M 138.85 114.61 H 140.30 V 116.06 M 140.30 128.63 V 130.08 H 138.85 M 125.75 130.08 H 124.30 V 128.63" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="124.30" y="114.61" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="132.30" y1="115.16" x2="132.30" y2="129.53" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="124.95" y1="120.18" x2="139.65" y2="120.18" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="124.95" y1="126.06" x2="139.65" y2="126.06" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="143.05" y="111.71" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">h</text>
-    <path d="M 142.50 116.06 V 114.61 H 143.95 M 157.05 114.61 H 158.50 V 116.06 M 158.50 128.63 V 130.08 H 157.05 M 143.95 130.08 H 142.50 V 128.63" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="142.50" y="114.61" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="150.50" y1="115.16" x2="150.50" y2="129.53" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="143.15" y1="120.18" x2="157.85" y2="120.18" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="143.15" y1="126.06" x2="157.85" y2="126.06" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="161.25" y="111.71" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">i</text>
-    <path d="M 160.70 116.06 V 114.61 H 162.15 M 175.25 114.61 H 176.70 V 116.06 M 176.70 128.63 V 130.08 H 175.25 M 162.15 130.08 H 160.70 V 128.63" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="160.70" y="114.61" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="168.70" y1="115.16" x2="168.70" y2="129.53" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="161.35" y1="120.18" x2="176.05" y2="120.18" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="161.35" y1="126.06" x2="176.05" y2="126.06" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="179.45" y="111.71" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">j</text>
-    <path d="M 178.90 116.06 V 114.61 H 180.35 M 193.45 114.61 H 194.90 V 116.06 M 194.90 128.63 V 130.08 H 193.45 M 180.35 130.08 H 178.90 V 128.63" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="178.90" y="114.61" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="186.90" y1="115.16" x2="186.90" y2="129.53" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="179.55" y1="120.18" x2="194.25" y2="120.18" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="179.55" y1="126.06" x2="194.25" y2="126.06" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="15.65" y="133.88" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">k</text>
-    <path d="M 15.10 138.23 V 136.78 H 16.55 M 29.65 136.78 H 31.10 V 138.23 M 31.10 150.80 V 152.25 H 29.65 M 16.55 152.25 H 15.10 V 150.80" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="15.10" y="136.78" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="23.10" y1="137.33" x2="23.10" y2="151.70" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="15.75" y1="142.35" x2="30.45" y2="142.35" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="15.75" y1="148.23" x2="30.45" y2="148.23" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="33.85" y="133.88" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">l</text>
-    <path d="M 33.30 138.23 V 136.78 H 34.75 M 47.85 136.78 H 49.30 V 138.23 M 49.30 150.80 V 152.25 H 47.85 M 34.75 152.25 H 33.30 V 150.80" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="33.30" y="136.78" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="41.30" y1="137.33" x2="41.30" y2="151.70" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="33.95" y1="142.35" x2="48.65" y2="142.35" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="33.95" y1="148.23" x2="48.65" y2="148.23" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="52.05" y="133.88" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">m</text>
-    <path d="M 51.50 138.23 V 136.78 H 52.95 M 66.05 136.78 H 67.50 V 138.23 M 67.50 150.80 V 152.25 H 66.05 M 52.95 152.25 H 51.50 V 150.80" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="51.50" y="136.78" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="59.50" y1="137.33" x2="59.50" y2="151.70" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="52.15" y1="142.35" x2="66.85" y2="142.35" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="52.15" y1="148.23" x2="66.85" y2="148.23" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="70.25" y="133.88" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">n</text>
-    <path d="M 69.70 138.23 V 136.78 H 71.15 M 84.25 136.78 H 85.70 V 138.23 M 85.70 150.80 V 152.25 H 84.25 M 71.15 152.25 H 69.70 V 150.80" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="69.70" y="136.78" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="77.70" y1="137.33" x2="77.70" y2="151.70" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="70.35" y1="142.35" x2="85.05" y2="142.35" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="70.35" y1="148.23" x2="85.05" y2="148.23" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="88.45" y="133.88" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">o</text>
-    <path d="M 87.90 138.23 V 136.78 H 89.35 M 102.45 136.78 H 103.90 V 138.23 M 103.90 150.80 V 152.25 H 102.45 M 89.35 152.25 H 87.90 V 150.80" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="87.90" y="136.78" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="95.90" y1="137.33" x2="95.90" y2="151.70" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="88.55" y1="142.35" x2="103.25" y2="142.35" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="88.55" y1="148.23" x2="103.25" y2="148.23" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="106.65" y="133.88" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">p</text>
-    <path d="M 106.10 138.23 V 136.78 H 107.55 M 120.65 136.78 H 122.10 V 138.23 M 122.10 150.80 V 152.25 H 120.65 M 107.55 152.25 H 106.10 V 150.80" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="106.10" y="136.78" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="114.10" y1="137.33" x2="114.10" y2="151.70" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="106.75" y1="142.35" x2="121.45" y2="142.35" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="106.75" y1="148.23" x2="121.45" y2="148.23" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="124.85" y="133.88" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">q</text>
-    <path d="M 124.30 138.23 V 136.78 H 125.75 M 138.85 136.78 H 140.30 V 138.23 M 140.30 150.80 V 152.25 H 138.85 M 125.75 152.25 H 124.30 V 150.80" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="124.30" y="136.78" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="132.30" y1="137.33" x2="132.30" y2="151.70" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="124.95" y1="142.35" x2="139.65" y2="142.35" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="124.95" y1="148.23" x2="139.65" y2="148.23" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="143.05" y="133.88" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">r</text>
-    <path d="M 142.50 138.23 V 136.78 H 143.95 M 157.05 136.78 H 158.50 V 138.23 M 158.50 150.80 V 152.25 H 157.05 M 143.95 152.25 H 142.50 V 150.80" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="142.50" y="136.78" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="150.50" y1="137.33" x2="150.50" y2="151.70" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="143.15" y1="142.35" x2="157.85" y2="142.35" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="143.15" y1="148.23" x2="157.85" y2="148.23" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="161.25" y="133.88" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">s</text>
-    <path d="M 160.70 138.23 V 136.78 H 162.15 M 175.25 136.78 H 176.70 V 138.23 M 176.70 150.80 V 152.25 H 175.25 M 162.15 152.25 H 160.70 V 150.80" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="160.70" y="136.78" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="168.70" y1="137.33" x2="168.70" y2="151.70" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="161.35" y1="142.35" x2="176.05" y2="142.35" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="161.35" y1="148.23" x2="176.05" y2="148.23" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="179.45" y="133.88" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">t</text>
-    <path d="M 178.90 138.23 V 136.78 H 180.35 M 193.45 136.78 H 194.90 V 138.23 M 194.90 150.80 V 152.25 H 193.45 M 180.35 152.25 H 178.90 V 150.80" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="178.90" y="136.78" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="186.90" y1="137.33" x2="186.90" y2="151.70" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="179.55" y1="142.35" x2="194.25" y2="142.35" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="179.55" y1="148.23" x2="194.25" y2="148.23" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="15.65" y="156.05" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">u</text>
-    <path d="M 15.10 160.40 V 158.95 H 16.55 M 29.65 158.95 H 31.10 V 160.40 M 31.10 172.97 V 174.42 H 29.65 M 16.55 174.42 H 15.10 V 172.97" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="15.10" y="158.95" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="23.10" y1="159.50" x2="23.10" y2="173.87" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="15.75" y1="164.52" x2="30.45" y2="164.52" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="15.75" y1="170.40" x2="30.45" y2="170.40" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="33.85" y="156.05" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">v</text>
-    <path d="M 33.30 160.40 V 158.95 H 34.75 M 47.85 158.95 H 49.30 V 160.40 M 49.30 172.97 V 174.42 H 47.85 M 34.75 174.42 H 33.30 V 172.97" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="33.30" y="158.95" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="41.30" y1="159.50" x2="41.30" y2="173.87" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="33.95" y1="164.52" x2="48.65" y2="164.52" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="33.95" y1="170.40" x2="48.65" y2="170.40" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="52.05" y="156.05" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">w</text>
-    <path d="M 51.50 160.40 V 158.95 H 52.95 M 66.05 158.95 H 67.50 V 160.40 M 67.50 172.97 V 174.42 H 66.05 M 52.95 174.42 H 51.50 V 172.97" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="51.50" y="158.95" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="59.50" y1="159.50" x2="59.50" y2="173.87" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="52.15" y1="164.52" x2="66.85" y2="164.52" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="52.15" y1="170.40" x2="66.85" y2="170.40" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="70.25" y="156.05" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">x</text>
-    <path d="M 69.70 160.40 V 158.95 H 71.15 M 84.25 158.95 H 85.70 V 160.40 M 85.70 172.97 V 174.42 H 84.25 M 71.15 174.42 H 69.70 V 172.97" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="69.70" y="158.95" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="77.70" y1="159.50" x2="77.70" y2="173.87" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="70.35" y1="164.52" x2="85.05" y2="164.52" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="70.35" y1="170.40" x2="85.05" y2="170.40" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="88.45" y="156.05" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">y</text>
-    <path d="M 87.90 160.40 V 158.95 H 89.35 M 102.45 158.95 H 103.90 V 160.40 M 103.90 172.97 V 174.42 H 102.45 M 89.35 174.42 H 87.90 V 172.97" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="87.90" y="158.95" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="95.90" y1="159.50" x2="95.90" y2="173.87" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="88.55" y1="164.52" x2="103.25" y2="164.52" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="88.55" y1="170.40" x2="103.25" y2="170.40" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="106.65" y="156.05" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">z</text>
-    <path d="M 106.10 160.40 V 158.95 H 107.55 M 120.65 158.95 H 122.10 V 160.40 M 122.10 172.97 V 174.42 H 120.65 M 107.55 174.42 H 106.10 V 172.97" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="106.10" y="158.95" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="114.10" y1="159.50" x2="114.10" y2="173.87" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="106.75" y1="164.52" x2="121.45" y2="164.52" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="106.75" y1="170.40" x2="121.45" y2="170.40" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="15.10" y="181.17" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="1.95" letter-spacing="0.14" fill="#9A9A9A">Digits</text>
     <text x="15.65" y="183.92" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">0</text>
-    <path d="M 15.10 188.27 V 186.82 H 16.55 M 29.65 186.82 H 31.10 V 188.27 M 31.10 200.84 V 202.29 H 29.65 M 16.55 202.29 H 15.10 V 200.84" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="15.10" y="186.82" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="23.10" y1="187.37" x2="23.10" y2="201.74" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="15.75" y1="192.39" x2="30.45" y2="192.39" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="15.75" y1="198.27" x2="30.45" y2="198.27" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="33.85" y="183.92" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">1</text>
-    <path d="M 33.30 188.27 V 186.82 H 34.75 M 47.85 186.82 H 49.30 V 188.27 M 49.30 200.84 V 202.29 H 47.85 M 34.75 202.29 H 33.30 V 200.84" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="33.30" y="186.82" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="41.30" y1="187.37" x2="41.30" y2="201.74" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="33.95" y1="192.39" x2="48.65" y2="192.39" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="33.95" y1="198.27" x2="48.65" y2="198.27" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="52.05" y="183.92" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">2</text>
-    <path d="M 51.50 188.27 V 186.82 H 52.95 M 66.05 186.82 H 67.50 V 188.27 M 67.50 200.84 V 202.29 H 66.05 M 52.95 202.29 H 51.50 V 200.84" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="51.50" y="186.82" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="59.50" y1="187.37" x2="59.50" y2="201.74" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="52.15" y1="192.39" x2="66.85" y2="192.39" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="52.15" y1="198.27" x2="66.85" y2="198.27" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="70.25" y="183.92" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">3</text>
-    <path d="M 69.70 188.27 V 186.82 H 71.15 M 84.25 186.82 H 85.70 V 188.27 M 85.70 200.84 V 202.29 H 84.25 M 71.15 202.29 H 69.70 V 200.84" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="69.70" y="186.82" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="77.70" y1="187.37" x2="77.70" y2="201.74" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="70.35" y1="192.39" x2="85.05" y2="192.39" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="70.35" y1="198.27" x2="85.05" y2="198.27" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="88.45" y="183.92" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">4</text>
-    <path d="M 87.90 188.27 V 186.82 H 89.35 M 102.45 186.82 H 103.90 V 188.27 M 103.90 200.84 V 202.29 H 102.45 M 89.35 202.29 H 87.90 V 200.84" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="87.90" y="186.82" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="95.90" y1="187.37" x2="95.90" y2="201.74" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="88.55" y1="192.39" x2="103.25" y2="192.39" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="88.55" y1="198.27" x2="103.25" y2="198.27" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="106.65" y="183.92" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">5</text>
-    <path d="M 106.10 188.27 V 186.82 H 107.55 M 120.65 186.82 H 122.10 V 188.27 M 122.10 200.84 V 202.29 H 120.65 M 107.55 202.29 H 106.10 V 200.84" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="106.10" y="186.82" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="114.10" y1="187.37" x2="114.10" y2="201.74" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="106.75" y1="192.39" x2="121.45" y2="192.39" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="106.75" y1="198.27" x2="121.45" y2="198.27" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="124.85" y="183.92" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">6</text>
-    <path d="M 124.30 188.27 V 186.82 H 125.75 M 138.85 186.82 H 140.30 V 188.27 M 140.30 200.84 V 202.29 H 138.85 M 125.75 202.29 H 124.30 V 200.84" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="124.30" y="186.82" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="132.30" y1="187.37" x2="132.30" y2="201.74" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="124.95" y1="192.39" x2="139.65" y2="192.39" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="124.95" y1="198.27" x2="139.65" y2="198.27" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="143.05" y="183.92" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">7</text>
-    <path d="M 142.50 188.27 V 186.82 H 143.95 M 157.05 186.82 H 158.50 V 188.27 M 158.50 200.84 V 202.29 H 157.05 M 143.95 202.29 H 142.50 V 200.84" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="142.50" y="186.82" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="150.50" y1="187.37" x2="150.50" y2="201.74" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="143.15" y1="192.39" x2="157.85" y2="192.39" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="143.15" y1="198.27" x2="157.85" y2="198.27" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="161.25" y="183.92" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">8</text>
-    <path d="M 160.70 188.27 V 186.82 H 162.15 M 175.25 186.82 H 176.70 V 188.27 M 176.70 200.84 V 202.29 H 175.25 M 162.15 202.29 H 160.70 V 200.84" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="160.70" y="186.82" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="168.70" y1="187.37" x2="168.70" y2="201.74" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="161.35" y1="192.39" x2="176.05" y2="192.39" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="161.35" y1="198.27" x2="176.05" y2="198.27" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="179.45" y="183.92" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">9</text>
-    <path d="M 178.90 188.27 V 186.82 H 180.35 M 193.45 186.82 H 194.90 V 188.27 M 194.90 200.84 V 202.29 H 193.45 M 180.35 202.29 H 178.90 V 200.84" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="178.90" y="186.82" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="186.90" y1="187.37" x2="186.90" y2="201.74" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="179.55" y1="192.39" x2="194.25" y2="192.39" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="179.55" y1="198.27" x2="194.25" y2="198.27" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="15.10" y="209.04" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="1.95" letter-spacing="0.14" fill="#9A9A9A">Symbols</text>
     <text x="15.65" y="211.79" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">.</text>
-    <path d="M 15.10 216.14 V 214.69 H 16.55 M 29.65 214.69 H 31.10 V 216.14 M 31.10 228.71 V 230.16 H 29.65 M 16.55 230.16 H 15.10 V 228.71" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="15.10" y="214.69" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="23.10" y1="215.24" x2="23.10" y2="229.61" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="15.75" y1="220.26" x2="30.45" y2="220.26" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="15.75" y1="226.14" x2="30.45" y2="226.14" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="33.85" y="211.79" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">,</text>
-    <path d="M 33.30 216.14 V 214.69 H 34.75 M 47.85 214.69 H 49.30 V 216.14 M 49.30 228.71 V 230.16 H 47.85 M 34.75 230.16 H 33.30 V 228.71" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="33.30" y="214.69" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="41.30" y1="215.24" x2="41.30" y2="229.61" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="33.95" y1="220.26" x2="48.65" y2="220.26" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="33.95" y1="226.14" x2="48.65" y2="226.14" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="52.05" y="211.79" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">!</text>
-    <path d="M 51.50 216.14 V 214.69 H 52.95 M 66.05 214.69 H 67.50 V 216.14 M 67.50 228.71 V 230.16 H 66.05 M 52.95 230.16 H 51.50 V 228.71" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="51.50" y="214.69" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="59.50" y1="215.24" x2="59.50" y2="229.61" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="52.15" y1="220.26" x2="66.85" y2="220.26" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="52.15" y1="226.14" x2="66.85" y2="226.14" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="70.25" y="211.79" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">?</text>
-    <path d="M 69.70 216.14 V 214.69 H 71.15 M 84.25 214.69 H 85.70 V 216.14 M 85.70 228.71 V 230.16 H 84.25 M 71.15 230.16 H 69.70 V 228.71" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="69.70" y="214.69" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="77.70" y1="215.24" x2="77.70" y2="229.61" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="70.35" y1="220.26" x2="85.05" y2="220.26" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="70.35" y1="226.14" x2="85.05" y2="226.14" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="88.45" y="211.79" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">&#x27;</text>
-    <path d="M 87.90 216.14 V 214.69 H 89.35 M 102.45 214.69 H 103.90 V 216.14 M 103.90 228.71 V 230.16 H 102.45 M 89.35 230.16 H 87.90 V 228.71" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="87.90" y="214.69" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="95.90" y1="215.24" x2="95.90" y2="229.61" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="88.55" y1="220.26" x2="103.25" y2="220.26" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="88.55" y1="226.14" x2="103.25" y2="226.14" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="106.65" y="211.79" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">&quot;</text>
-    <path d="M 106.10 216.14 V 214.69 H 107.55 M 120.65 214.69 H 122.10 V 216.14 M 122.10 228.71 V 230.16 H 120.65 M 107.55 230.16 H 106.10 V 228.71" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="106.10" y="214.69" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="114.10" y1="215.24" x2="114.10" y2="229.61" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="106.75" y1="220.26" x2="121.45" y2="220.26" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="106.75" y1="226.14" x2="121.45" y2="226.14" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="124.85" y="211.79" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">(</text>
-    <path d="M 124.30 216.14 V 214.69 H 125.75 M 138.85 214.69 H 140.30 V 216.14 M 140.30 228.71 V 230.16 H 138.85 M 125.75 230.16 H 124.30 V 228.71" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="124.30" y="214.69" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="132.30" y1="215.24" x2="132.30" y2="229.61" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="124.95" y1="220.26" x2="139.65" y2="220.26" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="124.95" y1="226.14" x2="139.65" y2="226.14" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="143.05" y="211.79" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">)</text>
-    <path d="M 142.50 216.14 V 214.69 H 143.95 M 157.05 214.69 H 158.50 V 216.14 M 158.50 228.71 V 230.16 H 157.05 M 143.95 230.16 H 142.50 V 228.71" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="142.50" y="214.69" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="150.50" y1="215.24" x2="150.50" y2="229.61" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="143.15" y1="220.26" x2="157.85" y2="220.26" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="143.15" y1="226.14" x2="157.85" y2="226.14" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="161.25" y="211.79" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">-</text>
-    <path d="M 160.70 216.14 V 214.69 H 162.15 M 175.25 214.69 H 176.70 V 216.14 M 176.70 228.71 V 230.16 H 175.25 M 162.15 230.16 H 160.70 V 228.71" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="160.70" y="214.69" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="168.70" y1="215.24" x2="168.70" y2="229.61" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="161.35" y1="220.26" x2="176.05" y2="220.26" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="161.35" y1="226.14" x2="176.05" y2="226.14" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="179.45" y="211.79" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">:</text>
-    <path d="M 178.90 216.14 V 214.69 H 180.35 M 193.45 214.69 H 194.90 V 216.14 M 194.90 228.71 V 230.16 H 193.45 M 180.35 230.16 H 178.90 V 228.71" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="178.90" y="214.69" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="186.90" y1="215.24" x2="186.90" y2="229.61" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="179.55" y1="220.26" x2="194.25" y2="220.26" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="179.55" y1="226.14" x2="194.25" y2="226.14" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="15.65" y="233.96" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">;</text>
-    <path d="M 15.10 238.31 V 236.86 H 16.55 M 29.65 236.86 H 31.10 V 238.31 M 31.10 250.88 V 252.33 H 29.65 M 16.55 252.33 H 15.10 V 250.88" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="15.10" y="236.86" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="23.10" y1="237.41" x2="23.10" y2="251.78" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="15.75" y1="242.43" x2="30.45" y2="242.43" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="15.75" y1="248.31" x2="30.45" y2="248.31" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="33.85" y="233.96" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">@</text>
-    <path d="M 33.30 238.31 V 236.86 H 34.75 M 47.85 236.86 H 49.30 V 238.31 M 49.30 250.88 V 252.33 H 47.85 M 34.75 252.33 H 33.30 V 250.88" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="33.30" y="236.86" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="41.30" y1="237.41" x2="41.30" y2="251.78" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="33.95" y1="242.43" x2="48.65" y2="242.43" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="33.95" y1="248.31" x2="48.65" y2="248.31" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="52.05" y="233.96" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">#</text>
-    <path d="M 51.50 238.31 V 236.86 H 52.95 M 66.05 236.86 H 67.50 V 238.31 M 67.50 250.88 V 252.33 H 66.05 M 52.95 252.33 H 51.50 V 250.88" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="51.50" y="236.86" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="59.50" y1="237.41" x2="59.50" y2="251.78" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="52.15" y1="242.43" x2="66.85" y2="242.43" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="52.15" y1="248.31" x2="66.85" y2="248.31" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="70.25" y="233.96" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">$</text>
-    <path d="M 69.70 238.31 V 236.86 H 71.15 M 84.25 236.86 H 85.70 V 238.31 M 85.70 250.88 V 252.33 H 84.25 M 71.15 252.33 H 69.70 V 250.88" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="69.70" y="236.86" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="77.70" y1="237.41" x2="77.70" y2="251.78" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="70.35" y1="242.43" x2="85.05" y2="242.43" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="70.35" y1="248.31" x2="85.05" y2="248.31" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="88.45" y="233.96" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">%</text>
-    <path d="M 87.90 238.31 V 236.86 H 89.35 M 102.45 236.86 H 103.90 V 238.31 M 103.90 250.88 V 252.33 H 102.45 M 89.35 252.33 H 87.90 V 250.88" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="87.90" y="236.86" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="95.90" y1="237.41" x2="95.90" y2="251.78" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="88.55" y1="242.43" x2="103.25" y2="242.43" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="88.55" y1="248.31" x2="103.25" y2="248.31" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="106.65" y="233.96" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">&amp;</text>
-    <path d="M 106.10 238.31 V 236.86 H 107.55 M 120.65 236.86 H 122.10 V 238.31 M 122.10 250.88 V 252.33 H 120.65 M 107.55 252.33 H 106.10 V 250.88" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="106.10" y="236.86" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="114.10" y1="237.41" x2="114.10" y2="251.78" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="106.75" y1="242.43" x2="121.45" y2="242.43" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="106.75" y1="248.31" x2="121.45" y2="248.31" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="124.85" y="233.96" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">*</text>
-    <path d="M 124.30 238.31 V 236.86 H 125.75 M 138.85 236.86 H 140.30 V 238.31 M 140.30 250.88 V 252.33 H 138.85 M 125.75 252.33 H 124.30 V 250.88" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="124.30" y="236.86" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="132.30" y1="237.41" x2="132.30" y2="251.78" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="124.95" y1="242.43" x2="139.65" y2="242.43" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="124.95" y1="248.31" x2="139.65" y2="248.31" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="143.05" y="233.96" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">+</text>
-    <path d="M 142.50 238.31 V 236.86 H 143.95 M 157.05 236.86 H 158.50 V 238.31 M 158.50 250.88 V 252.33 H 157.05 M 143.95 252.33 H 142.50 V 250.88" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="142.50" y="236.86" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="150.50" y1="237.41" x2="150.50" y2="251.78" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="143.15" y1="242.43" x2="157.85" y2="242.43" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="143.15" y1="248.31" x2="157.85" y2="248.31" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="161.25" y="233.96" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">=</text>
-    <path d="M 160.70 238.31 V 236.86 H 162.15 M 175.25 236.86 H 176.70 V 238.31 M 176.70 250.88 V 252.33 H 175.25 M 162.15 252.33 H 160.70 V 250.88" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="160.70" y="236.86" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="168.70" y1="237.41" x2="168.70" y2="251.78" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="161.35" y1="242.43" x2="176.05" y2="242.43" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="161.35" y1="248.31" x2="176.05" y2="248.31" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="179.45" y="233.96" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">/</text>
-    <path d="M 178.90 238.31 V 236.86 H 180.35 M 193.45 236.86 H 194.90 V 238.31 M 194.90 250.88 V 252.33 H 193.45 M 180.35 252.33 H 178.90 V 250.88" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="178.90" y="236.86" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="186.90" y1="237.41" x2="186.90" y2="251.78" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="179.55" y1="242.43" x2="194.25" y2="242.43" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="179.55" y1="248.31" x2="194.25" y2="248.31" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="15.65" y="256.13" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">\</text>
-    <path d="M 15.10 260.48 V 259.03 H 16.55 M 29.65 259.03 H 31.10 V 260.48 M 31.10 273.05 V 274.50 H 29.65 M 16.55 274.50 H 15.10 V 273.05" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="15.10" y="259.03" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="23.10" y1="259.58" x2="23.10" y2="273.95" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="15.75" y1="264.60" x2="30.45" y2="264.60" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="15.75" y1="270.48" x2="30.45" y2="270.48" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="33.85" y="256.13" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">_</text>
-    <path d="M 33.30 260.48 V 259.03 H 34.75 M 47.85 259.03 H 49.30 V 260.48 M 49.30 273.05 V 274.50 H 47.85 M 34.75 274.50 H 33.30 V 273.05" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="33.30" y="259.03" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="41.30" y1="259.58" x2="41.30" y2="273.95" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="33.95" y1="264.60" x2="48.65" y2="264.60" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="33.95" y1="270.48" x2="48.65" y2="270.48" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="52.05" y="256.13" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">[</text>
-    <path d="M 51.50 260.48 V 259.03 H 52.95 M 66.05 259.03 H 67.50 V 260.48 M 67.50 273.05 V 274.50 H 66.05 M 52.95 274.50 H 51.50 V 273.05" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="51.50" y="259.03" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="59.50" y1="259.58" x2="59.50" y2="273.95" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="52.15" y1="264.60" x2="66.85" y2="264.60" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="52.15" y1="270.48" x2="66.85" y2="270.48" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="70.25" y="256.13" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">]</text>
-    <path d="M 69.70 260.48 V 259.03 H 71.15 M 84.25 259.03 H 85.70 V 260.48 M 85.70 273.05 V 274.50 H 84.25 M 71.15 274.50 H 69.70 V 273.05" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="69.70" y="259.03" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="77.70" y1="259.58" x2="77.70" y2="273.95" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="70.35" y1="264.60" x2="85.05" y2="264.60" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="70.35" y1="270.48" x2="85.05" y2="270.48" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="88.45" y="256.13" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">{</text>
-    <path d="M 87.90 260.48 V 259.03 H 89.35 M 102.45 259.03 H 103.90 V 260.48 M 103.90 273.05 V 274.50 H 102.45 M 89.35 274.50 H 87.90 V 273.05" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="87.90" y="259.03" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="95.90" y1="259.58" x2="95.90" y2="273.95" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="88.55" y1="264.60" x2="103.25" y2="264.60" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="88.55" y1="270.48" x2="103.25" y2="270.48" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="106.65" y="256.13" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">}</text>
-    <path d="M 106.10 260.48 V 259.03 H 107.55 M 120.65 259.03 H 122.10 V 260.48 M 122.10 273.05 V 274.50 H 120.65 M 107.55 274.50 H 106.10 V 273.05" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="106.10" y="259.03" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="114.10" y1="259.58" x2="114.10" y2="273.95" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="106.75" y1="264.60" x2="121.45" y2="264.60" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="106.75" y1="270.48" x2="121.45" y2="270.48" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="124.85" y="256.13" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">&lt;</text>
-    <path d="M 124.30 260.48 V 259.03 H 125.75 M 138.85 259.03 H 140.30 V 260.48 M 140.30 273.05 V 274.50 H 138.85 M 125.75 274.50 H 124.30 V 273.05" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="124.30" y="259.03" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="132.30" y1="259.58" x2="132.30" y2="273.95" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="124.95" y1="264.60" x2="139.65" y2="264.60" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="124.95" y1="270.48" x2="139.65" y2="270.48" stroke="#E4A9A4" stroke-width="0.25"/>
     <text x="143.05" y="256.13" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">&gt;</text>
-    <path d="M 142.50 260.48 V 259.03 H 143.95 M 157.05 259.03 H 158.50 V 260.48 M 158.50 273.05 V 274.50 H 157.05 M 143.95 274.50 H 142.50 V 273.05" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <rect x="142.50" y="259.03" width="16.00" height="15.47" rx="0.55" fill="#FFFFFF" stroke="#C8C8C8" stroke-width="0.22"/>
+    <line x1="150.50" y1="259.58" x2="150.50" y2="273.95" stroke="#DFDFDF" stroke-width="0.16" stroke-dasharray="0.6,0.9"/>
     <line x1="143.15" y1="264.60" x2="157.85" y2="264.60" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
     <line x1="143.15" y1="270.48" x2="157.85" y2="270.48" stroke="#E4A9A4" stroke-width="0.25"/>
   </g>
