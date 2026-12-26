@@ -1,0 +1,282 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297" shape-rendering="geometricPrecision">
+  <title>INKARI Tamil Handwriting Guideline Sheet (TA-01)</title>
+  <rect x="0" y="0" width="210" height="297" fill="#FFFFFF"/>
+  <g id="fiducials">
+    <rect data-fiducial="top_left" x="7.50" y="7.50" width="7.50" height="7.50" fill="#000000"/>
+    <rect data-fiducial="top_right" x="195.00" y="7.50" width="7.50" height="7.50" fill="#000000"/>
+    <rect data-fiducial="bottom_left" x="7.50" y="282.00" width="7.50" height="7.50" fill="#000000"/>
+    <rect data-fiducial="bottom_right" x="195.00" y="282.00" width="7.50" height="7.50" fill="#000000"/>
+    <rect data-fiducial="orientation_bar" x="28.00" y="9.80" width="106.00" height="2.40" fill="#000000"/>
+    <rect data-script-bit="1" x="142.70" y="9.80" width="3.80" height="2.40" fill="#000000"/>
+    <rect data-script-bit="2" x="147.40" y="9.80" width="3.80" height="2.40" fill="#000000"/>
+    <rect data-script-bit="4" x="156.80" y="9.80" width="3.80" height="2.40" fill="#000000"/>
+  </g>
+  <g id="header">
+    <g transform="translate(15.00, 19.6) scale(0.021094)"><path d="M44 36H96V108H160V36H192L212 56V220H160V148L128 180L96 148V220H44Z" fill="#141414"/></g>
+    <text x="22.20" y="23.8" font-family="Georgia, 'Times New Roman', serif" font-size="4.4" letter-spacing="0.28" fill="#141414">INKARI</text>
+    <line x1="42.50" y1="20.0" x2="42.50" y2="24.6" stroke="#C8C8C8" stroke-width="0.22"/>
+    <text x="45.80" y="23.8" font-family="Georgia, 'Times New Roman', serif" font-size="4.2" fill="#141414">Tamil</text>
+    <text x="62.00" y="23.7" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.45" fill="#787878">தமிழ்</text>
+    <text x="195.00" y="23.6" text-anchor="end" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="2.05" fill="#787878">Black pen · write on the faint line · keep 4 black corners in frame</text>
+    <line x1="15.00" y1="27.8" x2="195.00" y2="27.8" stroke="#EAEAEA" stroke-width="0.24"/>
+  </g>
+  <g id="glyph-grid">
+    <text x="18.80" y="37.25" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="1.95" letter-spacing="0.14" fill="#9A9A9A">உயிர் · Vowels</text>
+    <text x="29.80" y="48.62" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="1.3" fill="#9A9A9A">top</text>
+    <text x="29.80" y="54.33" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="1.3" fill="#B65C55">base</text>
+    <text x="31.85" y="40.06" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">அ</text>
+    <path d="M 31.30 44.55 V 43.10 H 32.75 M 52.25 43.10 H 53.70 V 44.55 M 53.70 56.66 V 58.11 H 52.25 M 32.75 58.11 H 31.30 V 56.66" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="31.95" y1="48.20" x2="53.05" y2="48.20" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="31.95" y1="53.91" x2="53.05" y2="53.91" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="56.85" y="40.06" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">ஆ</text>
+    <path d="M 56.30 44.55 V 43.10 H 57.75 M 77.25 43.10 H 78.70 V 44.55 M 78.70 56.66 V 58.11 H 77.25 M 57.75 58.11 H 56.30 V 56.66" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="56.95" y1="48.20" x2="78.05" y2="48.20" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="56.95" y1="53.91" x2="78.05" y2="53.91" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="81.85" y="40.06" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">இ</text>
+    <path d="M 81.30 44.55 V 43.10 H 82.75 M 102.25 43.10 H 103.70 V 44.55 M 103.70 56.66 V 58.11 H 102.25 M 82.75 58.11 H 81.30 V 56.66" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="81.95" y1="48.20" x2="103.05" y2="48.20" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="81.95" y1="53.91" x2="103.05" y2="53.91" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="106.85" y="40.06" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">ஈ</text>
+    <path d="M 106.30 44.55 V 43.10 H 107.75 M 127.25 43.10 H 128.70 V 44.55 M 128.70 56.66 V 58.11 H 127.25 M 107.75 58.11 H 106.30 V 56.66" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="106.95" y1="48.20" x2="128.05" y2="48.20" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="106.95" y1="53.91" x2="128.05" y2="53.91" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="131.85" y="40.06" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">உ</text>
+    <path d="M 131.30 44.55 V 43.10 H 132.75 M 152.25 43.10 H 153.70 V 44.55 M 153.70 56.66 V 58.11 H 152.25 M 132.75 58.11 H 131.30 V 56.66" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="131.95" y1="48.20" x2="153.05" y2="48.20" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="131.95" y1="53.91" x2="153.05" y2="53.91" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="156.85" y="40.06" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">ஊ</text>
+    <path d="M 156.30 44.55 V 43.10 H 157.75 M 177.25 43.10 H 178.70 V 44.55 M 178.70 56.66 V 58.11 H 177.25 M 157.75 58.11 H 156.30 V 56.66" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="156.95" y1="48.20" x2="178.05" y2="48.20" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="156.95" y1="53.91" x2="178.05" y2="53.91" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="19.35" y="61.57" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">எ</text>
+    <path d="M 18.80 66.06 V 64.61 H 20.25 M 39.75 64.61 H 41.20 V 66.06 M 41.20 78.17 V 79.62 H 39.75 M 20.25 79.62 H 18.80 V 78.17" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="19.45" y1="69.71" x2="40.55" y2="69.71" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="19.45" y1="75.42" x2="40.55" y2="75.42" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="44.35" y="61.57" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">ஏ</text>
+    <path d="M 43.80 66.06 V 64.61 H 45.25 M 64.75 64.61 H 66.20 V 66.06 M 66.20 78.17 V 79.62 H 64.75 M 45.25 79.62 H 43.80 V 78.17" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="44.45" y1="69.71" x2="65.55" y2="69.71" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="44.45" y1="75.42" x2="65.55" y2="75.42" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="69.35" y="61.57" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">ஐ</text>
+    <path d="M 68.80 66.06 V 64.61 H 70.25 M 89.75 64.61 H 91.20 V 66.06 M 91.20 78.17 V 79.62 H 89.75 M 70.25 79.62 H 68.80 V 78.17" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="69.45" y1="69.71" x2="90.55" y2="69.71" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="69.45" y1="75.42" x2="90.55" y2="75.42" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="94.35" y="61.57" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">ஒ</text>
+    <path d="M 93.80 66.06 V 64.61 H 95.25 M 114.75 64.61 H 116.20 V 66.06 M 116.20 78.17 V 79.62 H 114.75 M 95.25 79.62 H 93.80 V 78.17" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="94.45" y1="69.71" x2="115.55" y2="69.71" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="94.45" y1="75.42" x2="115.55" y2="75.42" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="119.35" y="61.57" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">ஓ</text>
+    <path d="M 118.80 66.06 V 64.61 H 120.25 M 139.75 64.61 H 141.20 V 66.06 M 141.20 78.17 V 79.62 H 139.75 M 120.25 79.62 H 118.80 V 78.17" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="119.45" y1="69.71" x2="140.55" y2="69.71" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="119.45" y1="75.42" x2="140.55" y2="75.42" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="144.35" y="61.57" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">ஔ</text>
+    <path d="M 143.80 66.06 V 64.61 H 145.25 M 164.75 64.61 H 166.20 V 66.06 M 166.20 78.17 V 79.62 H 164.75 M 145.25 79.62 H 143.80 V 78.17" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="144.45" y1="69.71" x2="165.55" y2="69.71" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="144.45" y1="75.42" x2="165.55" y2="75.42" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="169.35" y="61.57" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">ஃ</text>
+    <path d="M 168.80 66.06 V 64.61 H 170.25 M 189.75 64.61 H 191.20 V 66.06 M 191.20 78.17 V 79.62 H 189.75 M 170.25 79.62 H 168.80 V 78.17" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="169.45" y1="69.71" x2="190.55" y2="69.71" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="169.45" y1="75.42" x2="190.55" y2="75.42" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="18.80" y="85.97" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="1.95" letter-spacing="0.14" fill="#9A9A9A">மெய் · Consonants</text>
+    <text x="31.85" y="88.78" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">க</text>
+    <path d="M 31.30 93.27 V 91.82 H 32.75 M 52.25 91.82 H 53.70 V 93.27 M 53.70 105.38 V 106.83 H 52.25 M 32.75 106.83 H 31.30 V 105.38" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="31.95" y1="96.92" x2="53.05" y2="96.92" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="31.95" y1="102.63" x2="53.05" y2="102.63" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="56.85" y="88.78" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">ங</text>
+    <path d="M 56.30 93.27 V 91.82 H 57.75 M 77.25 91.82 H 78.70 V 93.27 M 78.70 105.38 V 106.83 H 77.25 M 57.75 106.83 H 56.30 V 105.38" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="56.95" y1="96.92" x2="78.05" y2="96.92" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="56.95" y1="102.63" x2="78.05" y2="102.63" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="81.85" y="88.78" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">ச</text>
+    <path d="M 81.30 93.27 V 91.82 H 82.75 M 102.25 91.82 H 103.70 V 93.27 M 103.70 105.38 V 106.83 H 102.25 M 82.75 106.83 H 81.30 V 105.38" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="81.95" y1="96.92" x2="103.05" y2="96.92" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="81.95" y1="102.63" x2="103.05" y2="102.63" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="106.85" y="88.78" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">ஞ</text>
+    <path d="M 106.30 93.27 V 91.82 H 107.75 M 127.25 91.82 H 128.70 V 93.27 M 128.70 105.38 V 106.83 H 127.25 M 107.75 106.83 H 106.30 V 105.38" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="106.95" y1="96.92" x2="128.05" y2="96.92" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="106.95" y1="102.63" x2="128.05" y2="102.63" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="131.85" y="88.78" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">ட</text>
+    <path d="M 131.30 93.27 V 91.82 H 132.75 M 152.25 91.82 H 153.70 V 93.27 M 153.70 105.38 V 106.83 H 152.25 M 132.75 106.83 H 131.30 V 105.38" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="131.95" y1="96.92" x2="153.05" y2="96.92" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="131.95" y1="102.63" x2="153.05" y2="102.63" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="156.85" y="88.78" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">ண</text>
+    <path d="M 156.30 93.27 V 91.82 H 157.75 M 177.25 91.82 H 178.70 V 93.27 M 178.70 105.38 V 106.83 H 177.25 M 157.75 106.83 H 156.30 V 105.38" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="156.95" y1="96.92" x2="178.05" y2="96.92" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="156.95" y1="102.63" x2="178.05" y2="102.63" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="31.85" y="110.29" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">த</text>
+    <path d="M 31.30 114.78 V 113.33 H 32.75 M 52.25 113.33 H 53.70 V 114.78 M 53.70 126.89 V 128.34 H 52.25 M 32.75 128.34 H 31.30 V 126.89" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="31.95" y1="118.43" x2="53.05" y2="118.43" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="31.95" y1="124.14" x2="53.05" y2="124.14" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="56.85" y="110.29" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">ந</text>
+    <path d="M 56.30 114.78 V 113.33 H 57.75 M 77.25 113.33 H 78.70 V 114.78 M 78.70 126.89 V 128.34 H 77.25 M 57.75 128.34 H 56.30 V 126.89" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="56.95" y1="118.43" x2="78.05" y2="118.43" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="56.95" y1="124.14" x2="78.05" y2="124.14" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="81.85" y="110.29" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">ப</text>
+    <path d="M 81.30 114.78 V 113.33 H 82.75 M 102.25 113.33 H 103.70 V 114.78 M 103.70 126.89 V 128.34 H 102.25 M 82.75 128.34 H 81.30 V 126.89" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="81.95" y1="118.43" x2="103.05" y2="118.43" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="81.95" y1="124.14" x2="103.05" y2="124.14" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="106.85" y="110.29" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">ம</text>
+    <path d="M 106.30 114.78 V 113.33 H 107.75 M 127.25 113.33 H 128.70 V 114.78 M 128.70 126.89 V 128.34 H 127.25 M 107.75 128.34 H 106.30 V 126.89" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="106.95" y1="118.43" x2="128.05" y2="118.43" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="106.95" y1="124.14" x2="128.05" y2="124.14" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="131.85" y="110.29" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">ய</text>
+    <path d="M 131.30 114.78 V 113.33 H 132.75 M 152.25 113.33 H 153.70 V 114.78 M 153.70 126.89 V 128.34 H 152.25 M 132.75 128.34 H 131.30 V 126.89" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="131.95" y1="118.43" x2="153.05" y2="118.43" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="131.95" y1="124.14" x2="153.05" y2="124.14" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="156.85" y="110.29" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">ர</text>
+    <path d="M 156.30 114.78 V 113.33 H 157.75 M 177.25 113.33 H 178.70 V 114.78 M 178.70 126.89 V 128.34 H 177.25 M 157.75 128.34 H 156.30 V 126.89" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="156.95" y1="118.43" x2="178.05" y2="118.43" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="156.95" y1="124.14" x2="178.05" y2="124.14" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="31.85" y="131.80" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">ல</text>
+    <path d="M 31.30 136.29 V 134.84 H 32.75 M 52.25 134.84 H 53.70 V 136.29 M 53.70 148.40 V 149.85 H 52.25 M 32.75 149.85 H 31.30 V 148.40" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="31.95" y1="139.94" x2="53.05" y2="139.94" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="31.95" y1="145.65" x2="53.05" y2="145.65" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="56.85" y="131.80" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">வ</text>
+    <path d="M 56.30 136.29 V 134.84 H 57.75 M 77.25 134.84 H 78.70 V 136.29 M 78.70 148.40 V 149.85 H 77.25 M 57.75 149.85 H 56.30 V 148.40" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="56.95" y1="139.94" x2="78.05" y2="139.94" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="56.95" y1="145.65" x2="78.05" y2="145.65" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="81.85" y="131.80" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">ழ</text>
+    <path d="M 81.30 136.29 V 134.84 H 82.75 M 102.25 134.84 H 103.70 V 136.29 M 103.70 148.40 V 149.85 H 102.25 M 82.75 149.85 H 81.30 V 148.40" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="81.95" y1="139.94" x2="103.05" y2="139.94" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="81.95" y1="145.65" x2="103.05" y2="145.65" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="106.85" y="131.80" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">ள</text>
+    <path d="M 106.30 136.29 V 134.84 H 107.75 M 127.25 134.84 H 128.70 V 136.29 M 128.70 148.40 V 149.85 H 127.25 M 107.75 149.85 H 106.30 V 148.40" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="106.95" y1="139.94" x2="128.05" y2="139.94" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="106.95" y1="145.65" x2="128.05" y2="145.65" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="131.85" y="131.80" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">ற</text>
+    <path d="M 131.30 136.29 V 134.84 H 132.75 M 152.25 134.84 H 153.70 V 136.29 M 153.70 148.40 V 149.85 H 152.25 M 132.75 149.85 H 131.30 V 148.40" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="131.95" y1="139.94" x2="153.05" y2="139.94" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="131.95" y1="145.65" x2="153.05" y2="145.65" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="156.85" y="131.80" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">ன</text>
+    <path d="M 156.30 136.29 V 134.84 H 157.75 M 177.25 134.84 H 178.70 V 136.29 M 178.70 148.40 V 149.85 H 177.25 M 157.75 149.85 H 156.30 V 148.40" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="156.95" y1="139.94" x2="178.05" y2="139.94" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="156.95" y1="145.65" x2="178.05" y2="145.65" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="18.80" y="156.20" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="1.95" letter-spacing="0.14" fill="#9A9A9A">கிரந்தம் · Grantha</text>
+    <text x="44.35" y="159.01" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">ஜ</text>
+    <path d="M 43.80 163.50 V 162.05 H 45.25 M 64.75 162.05 H 66.20 V 163.50 M 66.20 175.61 V 177.06 H 64.75 M 45.25 177.06 H 43.80 V 175.61" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="44.45" y1="167.15" x2="65.55" y2="167.15" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="44.45" y1="172.86" x2="65.55" y2="172.86" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="69.35" y="159.01" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">ஶ</text>
+    <path d="M 68.80 163.50 V 162.05 H 70.25 M 89.75 162.05 H 91.20 V 163.50 M 91.20 175.61 V 177.06 H 89.75 M 70.25 177.06 H 68.80 V 175.61" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="69.45" y1="167.15" x2="90.55" y2="167.15" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="69.45" y1="172.86" x2="90.55" y2="172.86" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="94.35" y="159.01" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">ஷ</text>
+    <path d="M 93.80 163.50 V 162.05 H 95.25 M 114.75 162.05 H 116.20 V 163.50 M 116.20 175.61 V 177.06 H 114.75 M 95.25 177.06 H 93.80 V 175.61" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="94.45" y1="167.15" x2="115.55" y2="167.15" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="94.45" y1="172.86" x2="115.55" y2="172.86" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="119.35" y="159.01" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">ஸ</text>
+    <path d="M 118.80 163.50 V 162.05 H 120.25 M 139.75 162.05 H 141.20 V 163.50 M 141.20 175.61 V 177.06 H 139.75 M 120.25 177.06 H 118.80 V 175.61" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="119.45" y1="167.15" x2="140.55" y2="167.15" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="119.45" y1="172.86" x2="140.55" y2="172.86" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="144.35" y="159.01" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">ஹ</text>
+    <path d="M 143.80 163.50 V 162.05 H 145.25 M 164.75 162.05 H 166.20 V 163.50 M 166.20 175.61 V 177.06 H 164.75 M 145.25 177.06 H 143.80 V 175.61" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="144.45" y1="167.15" x2="165.55" y2="167.15" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="144.45" y1="172.86" x2="165.55" y2="172.86" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="18.80" y="183.41" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="1.95" letter-spacing="0.14" fill="#9A9A9A">உயிர்மெய் · Signs</text>
+    <text x="31.85" y="186.22" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">◌ா</text>
+    <path d="M 31.30 190.71 V 189.26 H 32.75 M 52.25 189.26 H 53.70 V 190.71 M 53.70 202.82 V 204.27 H 52.25 M 32.75 204.27 H 31.30 V 202.82" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="31.95" y1="194.36" x2="53.05" y2="194.36" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="31.95" y1="200.07" x2="53.05" y2="200.07" stroke="#E4A9A4" stroke-width="0.25"/>
+    <circle cx="40.04" cy="197.22" r="2.40" fill="none" stroke="#DCDCDC" stroke-width="0.2" stroke-dasharray="0.5,0.65"/>
+    <text x="56.85" y="186.22" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">◌ி</text>
+    <path d="M 56.30 190.71 V 189.26 H 57.75 M 77.25 189.26 H 78.70 V 190.71 M 78.70 202.82 V 204.27 H 77.25 M 57.75 204.27 H 56.30 V 202.82" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="56.95" y1="194.36" x2="78.05" y2="194.36" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="56.95" y1="200.07" x2="78.05" y2="200.07" stroke="#E4A9A4" stroke-width="0.25"/>
+    <circle cx="67.50" cy="197.67" r="2.40" fill="none" stroke="#DCDCDC" stroke-width="0.2" stroke-dasharray="0.5,0.65"/>
+    <text x="81.85" y="186.22" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">◌ீ</text>
+    <path d="M 81.30 190.71 V 189.26 H 82.75 M 102.25 189.26 H 103.70 V 190.71 M 103.70 202.82 V 204.27 H 102.25 M 82.75 204.27 H 81.30 V 202.82" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="81.95" y1="194.36" x2="103.05" y2="194.36" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="81.95" y1="200.07" x2="103.05" y2="200.07" stroke="#E4A9A4" stroke-width="0.25"/>
+    <circle cx="90.04" cy="197.22" r="2.40" fill="none" stroke="#DCDCDC" stroke-width="0.2" stroke-dasharray="0.5,0.65"/>
+    <text x="106.85" y="186.22" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">◌ு</text>
+    <path d="M 106.30 190.71 V 189.26 H 107.75 M 127.25 189.26 H 128.70 V 190.71 M 128.70 202.82 V 204.27 H 127.25 M 107.75 204.27 H 106.30 V 202.82" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="106.95" y1="194.36" x2="128.05" y2="194.36" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="106.95" y1="200.07" x2="128.05" y2="200.07" stroke="#E4A9A4" stroke-width="0.25"/>
+    <circle cx="117.50" cy="196.64" r="2.11" fill="none" stroke="#DCDCDC" stroke-width="0.2" stroke-dasharray="0.5,0.65"/>
+    <text x="131.85" y="186.22" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">◌ூ</text>
+    <path d="M 131.30 190.71 V 189.26 H 132.75 M 152.25 189.26 H 153.70 V 190.71 M 153.70 202.82 V 204.27 H 152.25 M 132.75 204.27 H 131.30 V 202.82" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="131.95" y1="194.36" x2="153.05" y2="194.36" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="131.95" y1="200.07" x2="153.05" y2="200.07" stroke="#E4A9A4" stroke-width="0.25"/>
+    <circle cx="142.50" cy="196.64" r="2.11" fill="none" stroke="#DCDCDC" stroke-width="0.2" stroke-dasharray="0.5,0.65"/>
+    <text x="156.85" y="186.22" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">◌ெ</text>
+    <path d="M 156.30 190.71 V 189.26 H 157.75 M 177.25 189.26 H 178.70 V 190.71 M 178.70 202.82 V 204.27 H 177.25 M 157.75 204.27 H 156.30 V 202.82" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="156.95" y1="194.36" x2="178.05" y2="194.36" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="156.95" y1="200.07" x2="178.05" y2="200.07" stroke="#E4A9A4" stroke-width="0.25"/>
+    <circle cx="169.74" cy="197.22" r="2.40" fill="none" stroke="#DCDCDC" stroke-width="0.2" stroke-dasharray="0.5,0.65"/>
+    <text x="31.85" y="207.73" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">◌ே</text>
+    <path d="M 31.30 212.22 V 210.77 H 32.75 M 52.25 210.77 H 53.70 V 212.22 M 53.70 224.33 V 225.78 H 52.25 M 32.75 225.78 H 31.30 V 224.33" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="31.95" y1="215.87" x2="53.05" y2="215.87" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="31.95" y1="221.58" x2="53.05" y2="221.58" stroke="#E4A9A4" stroke-width="0.25"/>
+    <circle cx="44.74" cy="218.73" r="2.40" fill="none" stroke="#DCDCDC" stroke-width="0.2" stroke-dasharray="0.5,0.65"/>
+    <text x="56.85" y="207.73" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">◌ை</text>
+    <path d="M 56.30 212.22 V 210.77 H 57.75 M 77.25 210.77 H 78.70 V 212.22 M 78.70 224.33 V 225.78 H 77.25 M 57.75 225.78 H 56.30 V 224.33" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="56.95" y1="215.87" x2="78.05" y2="215.87" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="56.95" y1="221.58" x2="78.05" y2="221.58" stroke="#E4A9A4" stroke-width="0.25"/>
+    <circle cx="69.74" cy="218.73" r="2.40" fill="none" stroke="#DCDCDC" stroke-width="0.2" stroke-dasharray="0.5,0.65"/>
+    <text x="81.85" y="207.73" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">◌ொ</text>
+    <path d="M 81.30 212.22 V 210.77 H 82.75 M 102.25 210.77 H 103.70 V 212.22 M 103.70 224.33 V 225.78 H 102.25 M 82.75 225.78 H 81.30 V 224.33" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="81.95" y1="215.87" x2="103.05" y2="215.87" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="81.95" y1="221.58" x2="103.05" y2="221.58" stroke="#E4A9A4" stroke-width="0.25"/>
+    <circle cx="92.50" cy="218.73" r="2.40" fill="none" stroke="#DCDCDC" stroke-width="0.2" stroke-dasharray="0.5,0.65"/>
+    <text x="106.85" y="207.73" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">◌ோ</text>
+    <path d="M 106.30 212.22 V 210.77 H 107.75 M 127.25 210.77 H 128.70 V 212.22 M 128.70 224.33 V 225.78 H 127.25 M 107.75 225.78 H 106.30 V 224.33" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="106.95" y1="215.87" x2="128.05" y2="215.87" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="106.95" y1="221.58" x2="128.05" y2="221.58" stroke="#E4A9A4" stroke-width="0.25"/>
+    <circle cx="117.50" cy="218.73" r="2.40" fill="none" stroke="#DCDCDC" stroke-width="0.2" stroke-dasharray="0.5,0.65"/>
+    <text x="131.85" y="207.73" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">◌ௌ</text>
+    <path d="M 131.30 212.22 V 210.77 H 132.75 M 152.25 210.77 H 153.70 V 212.22 M 153.70 224.33 V 225.78 H 152.25 M 132.75 225.78 H 131.30 V 224.33" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="131.95" y1="215.87" x2="153.05" y2="215.87" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="131.95" y1="221.58" x2="153.05" y2="221.58" stroke="#E4A9A4" stroke-width="0.25"/>
+    <circle cx="142.50" cy="218.73" r="2.40" fill="none" stroke="#DCDCDC" stroke-width="0.2" stroke-dasharray="0.5,0.65"/>
+    <text x="156.85" y="207.73" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">◌்</text>
+    <path d="M 156.30 212.22 V 210.77 H 157.75 M 177.25 210.77 H 178.70 V 212.22 M 178.70 224.33 V 225.78 H 177.25 M 157.75 225.78 H 156.30 V 224.33" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="156.95" y1="215.87" x2="178.05" y2="215.87" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="156.95" y1="221.58" x2="178.05" y2="221.58" stroke="#E4A9A4" stroke-width="0.25"/>
+    <circle cx="167.50" cy="219.18" r="2.40" fill="none" stroke="#DCDCDC" stroke-width="0.2" stroke-dasharray="0.5,0.65"/>
+    <text x="18.80" y="232.13" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="1.95" letter-spacing="0.14" fill="#9A9A9A">எண்கள் · Numerals</text>
+    <text x="44.35" y="234.94" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">௦</text>
+    <path d="M 43.80 239.43 V 237.98 H 45.25 M 64.75 237.98 H 66.20 V 239.43 M 66.20 251.54 V 252.99 H 64.75 M 45.25 252.99 H 43.80 V 251.54" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="44.45" y1="243.08" x2="65.55" y2="243.08" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="44.45" y1="248.79" x2="65.55" y2="248.79" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="69.35" y="234.94" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">௧</text>
+    <path d="M 68.80 239.43 V 237.98 H 70.25 M 89.75 237.98 H 91.20 V 239.43 M 91.20 251.54 V 252.99 H 89.75 M 70.25 252.99 H 68.80 V 251.54" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="69.45" y1="243.08" x2="90.55" y2="243.08" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="69.45" y1="248.79" x2="90.55" y2="248.79" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="94.35" y="234.94" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">௨</text>
+    <path d="M 93.80 239.43 V 237.98 H 95.25 M 114.75 237.98 H 116.20 V 239.43 M 116.20 251.54 V 252.99 H 114.75 M 95.25 252.99 H 93.80 V 251.54" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="94.45" y1="243.08" x2="115.55" y2="243.08" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="94.45" y1="248.79" x2="115.55" y2="248.79" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="119.35" y="234.94" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">௩</text>
+    <path d="M 118.80 239.43 V 237.98 H 120.25 M 139.75 237.98 H 141.20 V 239.43 M 141.20 251.54 V 252.99 H 139.75 M 120.25 252.99 H 118.80 V 251.54" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="119.45" y1="243.08" x2="140.55" y2="243.08" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="119.45" y1="248.79" x2="140.55" y2="248.79" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="144.35" y="234.94" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">௪</text>
+    <path d="M 143.80 239.43 V 237.98 H 145.25 M 164.75 237.98 H 166.20 V 239.43 M 166.20 251.54 V 252.99 H 164.75 M 145.25 252.99 H 143.80 V 251.54" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="144.45" y1="243.08" x2="165.55" y2="243.08" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="144.45" y1="248.79" x2="165.55" y2="248.79" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="44.35" y="256.45" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">௫</text>
+    <path d="M 43.80 260.94 V 259.49 H 45.25 M 64.75 259.49 H 66.20 V 260.94 M 66.20 273.05 V 274.50 H 64.75 M 45.25 274.50 H 43.80 V 273.05" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="44.45" y1="264.59" x2="65.55" y2="264.59" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="44.45" y1="270.30" x2="65.55" y2="270.30" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="69.35" y="256.45" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">௬</text>
+    <path d="M 68.80 260.94 V 259.49 H 70.25 M 89.75 259.49 H 91.20 V 260.94 M 91.20 273.05 V 274.50 H 89.75 M 70.25 274.50 H 68.80 V 273.05" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="69.45" y1="264.59" x2="90.55" y2="264.59" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="69.45" y1="270.30" x2="90.55" y2="270.30" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="94.35" y="256.45" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">௭</text>
+    <path d="M 93.80 260.94 V 259.49 H 95.25 M 114.75 259.49 H 116.20 V 260.94 M 116.20 273.05 V 274.50 H 114.75 M 95.25 274.50 H 93.80 V 273.05" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="94.45" y1="264.59" x2="115.55" y2="264.59" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="94.45" y1="270.30" x2="115.55" y2="270.30" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="119.35" y="256.45" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">௮</text>
+    <path d="M 118.80 260.94 V 259.49 H 120.25 M 139.75 259.49 H 141.20 V 260.94 M 141.20 273.05 V 274.50 H 139.75 M 120.25 274.50 H 118.80 V 273.05" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="119.45" y1="264.59" x2="140.55" y2="264.59" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="119.45" y1="270.30" x2="140.55" y2="270.30" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="144.35" y="256.45" dominant-baseline="central" font-family="&#x27;Nirmala UI&#x27;, &#x27;Noto Sans Bengali&#x27;, &#x27;Noto Sans Devanagari&#x27;, &#x27;Noto Sans Tamil&#x27;, &#x27;Noto Sans Telugu&#x27;, sans-serif" font-size="3.00" font-weight="500" fill="#4F4F4F">௯</text>
+    <path d="M 143.80 260.94 V 259.49 H 145.25 M 164.75 259.49 H 166.20 V 260.94 M 166.20 273.05 V 274.50 H 164.75 M 145.25 274.50 H 143.80 V 273.05" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="144.45" y1="264.59" x2="165.55" y2="264.59" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="144.45" y1="270.30" x2="165.55" y2="270.30" stroke="#E4A9A4" stroke-width="0.25"/>
+  </g>
+  <g id="footer">
+    <line x1="22.0" y1="281.8" x2="188.0" y2="281.8" stroke="#EAEAEA" stroke-width="0.2"/>
+    <text x="22.0" y="286.0" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="1.8" fill="#9A9A9A">inkari · free &amp; open source · no ai training</text>
+    <text x="188.0" y="286.0" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="1.7" fill="#9A9A9A">TA-01 · 58 glyphs</text>
+  </g>
+</svg>

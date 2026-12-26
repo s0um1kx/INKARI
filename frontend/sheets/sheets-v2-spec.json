@@ -1,0 +1,6529 @@
+{
+  "version": "2.1",
+  "pageMm": [
+    210.0,
+    297.0
+  ],
+  "fiducialsMm": {
+    "cornerSize": 7.5,
+    "cornerInset": 7.5,
+    "orientationBar": [
+      28.0,
+      9.8,
+      134.0,
+      12.2
+    ],
+    "scriptIdOrigin": [
+      138.0,
+      9.8
+    ],
+    "scriptIdBitSize": [
+      3.8,
+      2.4
+    ],
+    "scriptIdBitGap": 0.9
+  },
+  "scripts": {
+    "en": {
+      "code": "EN-01",
+      "name": "English",
+      "native": null,
+      "glyphCount": 90,
+      "scriptIdBits": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1
+      ],
+      "pageMm": [
+        210.0,
+        297.0
+      ],
+      "writingBoxSizeMm": [
+        16.0,
+        15.47
+      ],
+      "labelHeightMm": 4.4,
+      "guideRatios": {
+        "asc": 0.14,
+        "mid": 0.36,
+        "base": 0.74,
+        "desc": 0.91
+      },
+      "cells": [
+        {
+          "char": "A",
+          "codepoint": "U+0041",
+          "group": "Uppercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            15.1,
+            42.4,
+            31.1,
+            57.87
+          ],
+          "cellMm": [
+            15.1,
+            38.0,
+            31.1,
+            57.87
+          ]
+        },
+        {
+          "char": "B",
+          "codepoint": "U+0042",
+          "group": "Uppercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            33.3,
+            42.4,
+            49.3,
+            57.87
+          ],
+          "cellMm": [
+            33.3,
+            38.0,
+            49.3,
+            57.87
+          ]
+        },
+        {
+          "char": "C",
+          "codepoint": "U+0043",
+          "group": "Uppercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            51.5,
+            42.4,
+            67.5,
+            57.87
+          ],
+          "cellMm": [
+            51.5,
+            38.0,
+            67.5,
+            57.87
+          ]
+        },
+        {
+          "char": "D",
+          "codepoint": "U+0044",
+          "group": "Uppercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            69.7,
+            42.4,
+            85.7,
+            57.87
+          ],
+          "cellMm": [
+            69.7,
+            38.0,
+            85.7,
+            57.87
+          ]
+        },
+        {
+          "char": "E",
+          "codepoint": "U+0045",
+          "group": "Uppercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            87.9,
+            42.4,
+            103.9,
+            57.87
+          ],
+          "cellMm": [
+            87.9,
+            38.0,
+            103.9,
+            57.87
+          ]
+        },
+        {
+          "char": "F",
+          "codepoint": "U+0046",
+          "group": "Uppercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            106.1,
+            42.4,
+            122.1,
+            57.87
+          ],
+          "cellMm": [
+            106.1,
+            38.0,
+            122.1,
+            57.87
+          ]
+        },
+        {
+          "char": "G",
+          "codepoint": "U+0047",
+          "group": "Uppercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            124.3,
+            42.4,
+            140.3,
+            57.87
+          ],
+          "cellMm": [
+            124.3,
+            38.0,
+            140.3,
+            57.87
+          ]
+        },
+        {
+          "char": "H",
+          "codepoint": "U+0048",
+          "group": "Uppercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            142.5,
+            42.4,
+            158.5,
+            57.87
+          ],
+          "cellMm": [
+            142.5,
+            38.0,
+            158.5,
+            57.87
+          ]
+        },
+        {
+          "char": "I",
+          "codepoint": "U+0049",
+          "group": "Uppercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            160.7,
+            42.4,
+            176.7,
+            57.87
+          ],
+          "cellMm": [
+            160.7,
+            38.0,
+            176.7,
+            57.87
+          ]
+        },
+        {
+          "char": "J",
+          "codepoint": "U+004A",
+          "group": "Uppercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            178.9,
+            42.4,
+            194.9,
+            57.87
+          ],
+          "cellMm": [
+            178.9,
+            38.0,
+            194.9,
+            57.87
+          ]
+        },
+        {
+          "char": "K",
+          "codepoint": "U+004B",
+          "group": "Uppercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            15.1,
+            64.57,
+            31.1,
+            80.04
+          ],
+          "cellMm": [
+            15.1,
+            60.17,
+            31.1,
+            80.04
+          ]
+        },
+        {
+          "char": "L",
+          "codepoint": "U+004C",
+          "group": "Uppercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            33.3,
+            64.57,
+            49.3,
+            80.04
+          ],
+          "cellMm": [
+            33.3,
+            60.17,
+            49.3,
+            80.04
+          ]
+        },
+        {
+          "char": "M",
+          "codepoint": "U+004D",
+          "group": "Uppercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            51.5,
+            64.57,
+            67.5,
+            80.04
+          ],
+          "cellMm": [
+            51.5,
+            60.17,
+            67.5,
+            80.04
+          ]
+        },
+        {
+          "char": "N",
+          "codepoint": "U+004E",
+          "group": "Uppercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            69.7,
+            64.57,
+            85.7,
+            80.04
+          ],
+          "cellMm": [
+            69.7,
+            60.17,
+            85.7,
+            80.04
+          ]
+        },
+        {
+          "char": "O",
+          "codepoint": "U+004F",
+          "group": "Uppercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            87.9,
+            64.57,
+            103.9,
+            80.04
+          ],
+          "cellMm": [
+            87.9,
+            60.17,
+            103.9,
+            80.04
+          ]
+        },
+        {
+          "char": "P",
+          "codepoint": "U+0050",
+          "group": "Uppercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            106.1,
+            64.57,
+            122.1,
+            80.04
+          ],
+          "cellMm": [
+            106.1,
+            60.17,
+            122.1,
+            80.04
+          ]
+        },
+        {
+          "char": "Q",
+          "codepoint": "U+0051",
+          "group": "Uppercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            124.3,
+            64.57,
+            140.3,
+            80.04
+          ],
+          "cellMm": [
+            124.3,
+            60.17,
+            140.3,
+            80.04
+          ]
+        },
+        {
+          "char": "R",
+          "codepoint": "U+0052",
+          "group": "Uppercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            142.5,
+            64.57,
+            158.5,
+            80.04
+          ],
+          "cellMm": [
+            142.5,
+            60.17,
+            158.5,
+            80.04
+          ]
+        },
+        {
+          "char": "S",
+          "codepoint": "U+0053",
+          "group": "Uppercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            160.7,
+            64.57,
+            176.7,
+            80.04
+          ],
+          "cellMm": [
+            160.7,
+            60.17,
+            176.7,
+            80.04
+          ]
+        },
+        {
+          "char": "T",
+          "codepoint": "U+0054",
+          "group": "Uppercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            178.9,
+            64.57,
+            194.9,
+            80.04
+          ],
+          "cellMm": [
+            178.9,
+            60.17,
+            194.9,
+            80.04
+          ]
+        },
+        {
+          "char": "U",
+          "codepoint": "U+0055",
+          "group": "Uppercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            15.1,
+            86.74,
+            31.1,
+            102.21
+          ],
+          "cellMm": [
+            15.1,
+            82.34,
+            31.1,
+            102.21
+          ]
+        },
+        {
+          "char": "V",
+          "codepoint": "U+0056",
+          "group": "Uppercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            33.3,
+            86.74,
+            49.3,
+            102.21
+          ],
+          "cellMm": [
+            33.3,
+            82.34,
+            49.3,
+            102.21
+          ]
+        },
+        {
+          "char": "W",
+          "codepoint": "U+0057",
+          "group": "Uppercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            51.5,
+            86.74,
+            67.5,
+            102.21
+          ],
+          "cellMm": [
+            51.5,
+            82.34,
+            67.5,
+            102.21
+          ]
+        },
+        {
+          "char": "X",
+          "codepoint": "U+0058",
+          "group": "Uppercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            69.7,
+            86.74,
+            85.7,
+            102.21
+          ],
+          "cellMm": [
+            69.7,
+            82.34,
+            85.7,
+            102.21
+          ]
+        },
+        {
+          "char": "Y",
+          "codepoint": "U+0059",
+          "group": "Uppercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            87.9,
+            86.74,
+            103.9,
+            102.21
+          ],
+          "cellMm": [
+            87.9,
+            82.34,
+            103.9,
+            102.21
+          ]
+        },
+        {
+          "char": "Z",
+          "codepoint": "U+005A",
+          "group": "Uppercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            106.1,
+            86.74,
+            122.1,
+            102.21
+          ],
+          "cellMm": [
+            106.1,
+            82.34,
+            122.1,
+            102.21
+          ]
+        },
+        {
+          "char": "a",
+          "codepoint": "U+0061",
+          "group": "Lowercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            15.1,
+            114.61,
+            31.1,
+            130.08
+          ],
+          "cellMm": [
+            15.1,
+            110.21,
+            31.1,
+            130.08
+          ]
+        },
+        {
+          "char": "b",
+          "codepoint": "U+0062",
+          "group": "Lowercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            33.3,
+            114.61,
+            49.3,
+            130.08
+          ],
+          "cellMm": [
+            33.3,
+            110.21,
+            49.3,
+            130.08
+          ]
+        },
+        {
+          "char": "c",
+          "codepoint": "U+0063",
+          "group": "Lowercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            51.5,
+            114.61,
+            67.5,
+            130.08
+          ],
+          "cellMm": [
+            51.5,
+            110.21,
+            67.5,
+            130.08
+          ]
+        },
+        {
+          "char": "d",
+          "codepoint": "U+0064",
+          "group": "Lowercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            69.7,
+            114.61,
+            85.7,
+            130.08
+          ],
+          "cellMm": [
+            69.7,
+            110.21,
+            85.7,
+            130.08
+          ]
+        },
+        {
+          "char": "e",
+          "codepoint": "U+0065",
+          "group": "Lowercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            87.9,
+            114.61,
+            103.9,
+            130.08
+          ],
+          "cellMm": [
+            87.9,
+            110.21,
+            103.9,
+            130.08
+          ]
+        },
+        {
+          "char": "f",
+          "codepoint": "U+0066",
+          "group": "Lowercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            106.1,
+            114.61,
+            122.1,
+            130.08
+          ],
+          "cellMm": [
+            106.1,
+            110.21,
+            122.1,
+            130.08
+          ]
+        },
+        {
+          "char": "g",
+          "codepoint": "U+0067",
+          "group": "Lowercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            124.3,
+            114.61,
+            140.3,
+            130.08
+          ],
+          "cellMm": [
+            124.3,
+            110.21,
+            140.3,
+            130.08
+          ]
+        },
+        {
+          "char": "h",
+          "codepoint": "U+0068",
+          "group": "Lowercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            142.5,
+            114.61,
+            158.5,
+            130.08
+          ],
+          "cellMm": [
+            142.5,
+            110.21,
+            158.5,
+            130.08
+          ]
+        },
+        {
+          "char": "i",
+          "codepoint": "U+0069",
+          "group": "Lowercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            160.7,
+            114.61,
+            176.7,
+            130.08
+          ],
+          "cellMm": [
+            160.7,
+            110.21,
+            176.7,
+            130.08
+          ]
+        },
+        {
+          "char": "j",
+          "codepoint": "U+006A",
+          "group": "Lowercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            178.9,
+            114.61,
+            194.9,
+            130.08
+          ],
+          "cellMm": [
+            178.9,
+            110.21,
+            194.9,
+            130.08
+          ]
+        },
+        {
+          "char": "k",
+          "codepoint": "U+006B",
+          "group": "Lowercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            15.1,
+            136.78,
+            31.1,
+            152.25
+          ],
+          "cellMm": [
+            15.1,
+            132.38,
+            31.1,
+            152.25
+          ]
+        },
+        {
+          "char": "l",
+          "codepoint": "U+006C",
+          "group": "Lowercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            33.3,
+            136.78,
+            49.3,
+            152.25
+          ],
+          "cellMm": [
+            33.3,
+            132.38,
+            49.3,
+            152.25
+          ]
+        },
+        {
+          "char": "m",
+          "codepoint": "U+006D",
+          "group": "Lowercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            51.5,
+            136.78,
+            67.5,
+            152.25
+          ],
+          "cellMm": [
+            51.5,
+            132.38,
+            67.5,
+            152.25
+          ]
+        },
+        {
+          "char": "n",
+          "codepoint": "U+006E",
+          "group": "Lowercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            69.7,
+            136.78,
+            85.7,
+            152.25
+          ],
+          "cellMm": [
+            69.7,
+            132.38,
+            85.7,
+            152.25
+          ]
+        },
+        {
+          "char": "o",
+          "codepoint": "U+006F",
+          "group": "Lowercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            87.9,
+            136.78,
+            103.9,
+            152.25
+          ],
+          "cellMm": [
+            87.9,
+            132.38,
+            103.9,
+            152.25
+          ]
+        },
+        {
+          "char": "p",
+          "codepoint": "U+0070",
+          "group": "Lowercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            106.1,
+            136.78,
+            122.1,
+            152.25
+          ],
+          "cellMm": [
+            106.1,
+            132.38,
+            122.1,
+            152.25
+          ]
+        },
+        {
+          "char": "q",
+          "codepoint": "U+0071",
+          "group": "Lowercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            124.3,
+            136.78,
+            140.3,
+            152.25
+          ],
+          "cellMm": [
+            124.3,
+            132.38,
+            140.3,
+            152.25
+          ]
+        },
+        {
+          "char": "r",
+          "codepoint": "U+0072",
+          "group": "Lowercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            142.5,
+            136.78,
+            158.5,
+            152.25
+          ],
+          "cellMm": [
+            142.5,
+            132.38,
+            158.5,
+            152.25
+          ]
+        },
+        {
+          "char": "s",
+          "codepoint": "U+0073",
+          "group": "Lowercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            160.7,
+            136.78,
+            176.7,
+            152.25
+          ],
+          "cellMm": [
+            160.7,
+            132.38,
+            176.7,
+            152.25
+          ]
+        },
+        {
+          "char": "t",
+          "codepoint": "U+0074",
+          "group": "Lowercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            178.9,
+            136.78,
+            194.9,
+            152.25
+          ],
+          "cellMm": [
+            178.9,
+            132.38,
+            194.9,
+            152.25
+          ]
+        },
+        {
+          "char": "u",
+          "codepoint": "U+0075",
+          "group": "Lowercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            15.1,
+            158.95,
+            31.1,
+            174.42
+          ],
+          "cellMm": [
+            15.1,
+            154.55,
+            31.1,
+            174.42
+          ]
+        },
+        {
+          "char": "v",
+          "codepoint": "U+0076",
+          "group": "Lowercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            33.3,
+            158.95,
+            49.3,
+            174.42
+          ],
+          "cellMm": [
+            33.3,
+            154.55,
+            49.3,
+            174.42
+          ]
+        },
+        {
+          "char": "w",
+          "codepoint": "U+0077",
+          "group": "Lowercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            51.5,
+            158.95,
+            67.5,
+            174.42
+          ],
+          "cellMm": [
+            51.5,
+            154.55,
+            67.5,
+            174.42
+          ]
+        },
+        {
+          "char": "x",
+          "codepoint": "U+0078",
+          "group": "Lowercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            69.7,
+            158.95,
+            85.7,
+            174.42
+          ],
+          "cellMm": [
+            69.7,
+            154.55,
+            85.7,
+            174.42
+          ]
+        },
+        {
+          "char": "y",
+          "codepoint": "U+0079",
+          "group": "Lowercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            87.9,
+            158.95,
+            103.9,
+            174.42
+          ],
+          "cellMm": [
+            87.9,
+            154.55,
+            103.9,
+            174.42
+          ]
+        },
+        {
+          "char": "z",
+          "codepoint": "U+007A",
+          "group": "Lowercase",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            106.1,
+            158.95,
+            122.1,
+            174.42
+          ],
+          "cellMm": [
+            106.1,
+            154.55,
+            122.1,
+            174.42
+          ]
+        },
+        {
+          "char": "0",
+          "codepoint": "U+0030",
+          "group": "Digits",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            15.1,
+            186.82,
+            31.1,
+            202.29
+          ],
+          "cellMm": [
+            15.1,
+            182.42,
+            31.1,
+            202.29
+          ]
+        },
+        {
+          "char": "1",
+          "codepoint": "U+0031",
+          "group": "Digits",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            33.3,
+            186.82,
+            49.3,
+            202.29
+          ],
+          "cellMm": [
+            33.3,
+            182.42,
+            49.3,
+            202.29
+          ]
+        },
+        {
+          "char": "2",
+          "codepoint": "U+0032",
+          "group": "Digits",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            51.5,
+            186.82,
+            67.5,
+            202.29
+          ],
+          "cellMm": [
+            51.5,
+            182.42,
+            67.5,
+            202.29
+          ]
+        },
+        {
+          "char": "3",
+          "codepoint": "U+0033",
+          "group": "Digits",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            69.7,
+            186.82,
+            85.7,
+            202.29
+          ],
+          "cellMm": [
+            69.7,
+            182.42,
+            85.7,
+            202.29
+          ]
+        },
+        {
+          "char": "4",
+          "codepoint": "U+0034",
+          "group": "Digits",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            87.9,
+            186.82,
+            103.9,
+            202.29
+          ],
+          "cellMm": [
+            87.9,
+            182.42,
+            103.9,
+            202.29
+          ]
+        },
+        {
+          "char": "5",
+          "codepoint": "U+0035",
+          "group": "Digits",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            106.1,
+            186.82,
+            122.1,
+            202.29
+          ],
+          "cellMm": [
+            106.1,
+            182.42,
+            122.1,
+            202.29
+          ]
+        },
+        {
+          "char": "6",
+          "codepoint": "U+0036",
+          "group": "Digits",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            124.3,
+            186.82,
+            140.3,
+            202.29
+          ],
+          "cellMm": [
+            124.3,
+            182.42,
+            140.3,
+            202.29
+          ]
+        },
+        {
+          "char": "7",
+          "codepoint": "U+0037",
+          "group": "Digits",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            142.5,
+            186.82,
+            158.5,
+            202.29
+          ],
+          "cellMm": [
+            142.5,
+            182.42,
+            158.5,
+            202.29
+          ]
+        },
+        {
+          "char": "8",
+          "codepoint": "U+0038",
+          "group": "Digits",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            160.7,
+            186.82,
+            176.7,
+            202.29
+          ],
+          "cellMm": [
+            160.7,
+            182.42,
+            176.7,
+            202.29
+          ]
+        },
+        {
+          "char": "9",
+          "codepoint": "U+0039",
+          "group": "Digits",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            178.9,
+            186.82,
+            194.9,
+            202.29
+          ],
+          "cellMm": [
+            178.9,
+            182.42,
+            194.9,
+            202.29
+          ]
+        },
+        {
+          "char": ".",
+          "codepoint": "U+002E",
+          "group": "Symbols",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            15.1,
+            214.69,
+            31.1,
+            230.16
+          ],
+          "cellMm": [
+            15.1,
+            210.29,
+            31.1,
+            230.16
+          ]
+        },
+        {
+          "char": ",",
+          "codepoint": "U+002C",
+          "group": "Symbols",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            33.3,
+            214.69,
+            49.3,
+            230.16
+          ],
+          "cellMm": [
+            33.3,
+            210.29,
+            49.3,
+            230.16
+          ]
+        },
+        {
+          "char": "!",
+          "codepoint": "U+0021",
+          "group": "Symbols",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            51.5,
+            214.69,
+            67.5,
+            230.16
+          ],
+          "cellMm": [
+            51.5,
+            210.29,
+            67.5,
+            230.16
+          ]
+        },
+        {
+          "char": "?",
+          "codepoint": "U+003F",
+          "group": "Symbols",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            69.7,
+            214.69,
+            85.7,
+            230.16
+          ],
+          "cellMm": [
+            69.7,
+            210.29,
+            85.7,
+            230.16
+          ]
+        },
+        {
+          "char": "'",
+          "codepoint": "U+0027",
+          "group": "Symbols",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            87.9,
+            214.69,
+            103.9,
+            230.16
+          ],
+          "cellMm": [
+            87.9,
+            210.29,
+            103.9,
+            230.16
+          ]
+        },
+        {
+          "char": "\"",
+          "codepoint": "U+0022",
+          "group": "Symbols",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            106.1,
+            214.69,
+            122.1,
+            230.16
+          ],
+          "cellMm": [
+            106.1,
+            210.29,
+            122.1,
+            230.16
+          ]
+        },
+        {
+          "char": "(",
+          "codepoint": "U+0028",
+          "group": "Symbols",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            124.3,
+            214.69,
+            140.3,
+            230.16
+          ],
+          "cellMm": [
+            124.3,
+            210.29,
+            140.3,
+            230.16
+          ]
+        },
+        {
+          "char": ")",
+          "codepoint": "U+0029",
+          "group": "Symbols",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            142.5,
+            214.69,
+            158.5,
+            230.16
+          ],
+          "cellMm": [
+            142.5,
+            210.29,
+            158.5,
+            230.16
+          ]
+        },
+        {
+          "char": "-",
+          "codepoint": "U+002D",
+          "group": "Symbols",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            160.7,
+            214.69,
+            176.7,
+            230.16
+          ],
+          "cellMm": [
+            160.7,
+            210.29,
+            176.7,
+            230.16
+          ]
+        },
+        {
+          "char": ":",
+          "codepoint": "U+003A",
+          "group": "Symbols",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            178.9,
+            214.69,
+            194.9,
+            230.16
+          ],
+          "cellMm": [
+            178.9,
+            210.29,
+            194.9,
+            230.16
+          ]
+        },
+        {
+          "char": ";",
+          "codepoint": "U+003B",
+          "group": "Symbols",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            15.1,
+            236.86,
+            31.1,
+            252.33
+          ],
+          "cellMm": [
+            15.1,
+            232.46,
+            31.1,
+            252.33
+          ]
+        },
+        {
+          "char": "@",
+          "codepoint": "U+0040",
+          "group": "Symbols",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            33.3,
+            236.86,
+            49.3,
+            252.33
+          ],
+          "cellMm": [
+            33.3,
+            232.46,
+            49.3,
+            252.33
+          ]
+        },
+        {
+          "char": "#",
+          "codepoint": "U+0023",
+          "group": "Symbols",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            51.5,
+            236.86,
+            67.5,
+            252.33
+          ],
+          "cellMm": [
+            51.5,
+            232.46,
+            67.5,
+            252.33
+          ]
+        },
+        {
+          "char": "$",
+          "codepoint": "U+0024",
+          "group": "Symbols",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            69.7,
+            236.86,
+            85.7,
+            252.33
+          ],
+          "cellMm": [
+            69.7,
+            232.46,
+            85.7,
+            252.33
+          ]
+        },
+        {
+          "char": "%",
+          "codepoint": "U+0025",
+          "group": "Symbols",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            87.9,
+            236.86,
+            103.9,
+            252.33
+          ],
+          "cellMm": [
+            87.9,
+            232.46,
+            103.9,
+            252.33
+          ]
+        },
+        {
+          "char": "&",
+          "codepoint": "U+0026",
+          "group": "Symbols",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            106.1,
+            236.86,
+            122.1,
+            252.33
+          ],
+          "cellMm": [
+            106.1,
+            232.46,
+            122.1,
+            252.33
+          ]
+        },
+        {
+          "char": "*",
+          "codepoint": "U+002A",
+          "group": "Symbols",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            124.3,
+            236.86,
+            140.3,
+            252.33
+          ],
+          "cellMm": [
+            124.3,
+            232.46,
+            140.3,
+            252.33
+          ]
+        },
+        {
+          "char": "+",
+          "codepoint": "U+002B",
+          "group": "Symbols",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            142.5,
+            236.86,
+            158.5,
+            252.33
+          ],
+          "cellMm": [
+            142.5,
+            232.46,
+            158.5,
+            252.33
+          ]
+        },
+        {
+          "char": "=",
+          "codepoint": "U+003D",
+          "group": "Symbols",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            160.7,
+            236.86,
+            176.7,
+            252.33
+          ],
+          "cellMm": [
+            160.7,
+            232.46,
+            176.7,
+            252.33
+          ]
+        },
+        {
+          "char": "/",
+          "codepoint": "U+002F",
+          "group": "Symbols",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            178.9,
+            236.86,
+            194.9,
+            252.33
+          ],
+          "cellMm": [
+            178.9,
+            232.46,
+            194.9,
+            252.33
+          ]
+        },
+        {
+          "char": "\\",
+          "codepoint": "U+005C",
+          "group": "Symbols",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            15.1,
+            259.03,
+            31.1,
+            274.5
+          ],
+          "cellMm": [
+            15.1,
+            254.63,
+            31.1,
+            274.5
+          ]
+        },
+        {
+          "char": "_",
+          "codepoint": "U+005F",
+          "group": "Symbols",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            33.3,
+            259.03,
+            49.3,
+            274.5
+          ],
+          "cellMm": [
+            33.3,
+            254.63,
+            49.3,
+            274.5
+          ]
+        },
+        {
+          "char": "[",
+          "codepoint": "U+005B",
+          "group": "Symbols",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            51.5,
+            259.03,
+            67.5,
+            274.5
+          ],
+          "cellMm": [
+            51.5,
+            254.63,
+            67.5,
+            274.5
+          ]
+        },
+        {
+          "char": "]",
+          "codepoint": "U+005D",
+          "group": "Symbols",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            69.7,
+            259.03,
+            85.7,
+            274.5
+          ],
+          "cellMm": [
+            69.7,
+            254.63,
+            85.7,
+            274.5
+          ]
+        },
+        {
+          "char": "{",
+          "codepoint": "U+007B",
+          "group": "Symbols",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            87.9,
+            259.03,
+            103.9,
+            274.5
+          ],
+          "cellMm": [
+            87.9,
+            254.63,
+            103.9,
+            274.5
+          ]
+        },
+        {
+          "char": "}",
+          "codepoint": "U+007D",
+          "group": "Symbols",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            106.1,
+            259.03,
+            122.1,
+            274.5
+          ],
+          "cellMm": [
+            106.1,
+            254.63,
+            122.1,
+            274.5
+          ]
+        },
+        {
+          "char": "<",
+          "codepoint": "U+003C",
+          "group": "Symbols",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            124.3,
+            259.03,
+            140.3,
+            274.5
+          ],
+          "cellMm": [
+            124.3,
+            254.63,
+            140.3,
+            274.5
+          ]
+        },
+        {
+          "char": ">",
+          "codepoint": "U+003E",
+          "group": "Symbols",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            142.5,
+            259.03,
+            158.5,
+            274.5
+          ],
+          "cellMm": [
+            142.5,
+            254.63,
+            158.5,
+            274.5
+          ]
+        }
+      ]
+    },
+    "bn": {
+      "code": "BN-01",
+      "name": "Bengali",
+      "native": "বাংলা",
+      "glyphCount": 60,
+      "scriptIdBits": [
+        0,
+        0,
+        1,
+        1,
+        0,
+        0
+      ],
+      "pageMm": [
+        210.0,
+        297.0
+      ],
+      "writingBoxSizeMm": [
+        22.4,
+        13.564
+      ],
+      "labelHeightMm": 4.8,
+      "guideRatios": {
+        "asc": 0.14,
+        "mid": 0.3,
+        "base": 0.72,
+        "desc": 0.9
+      },
+      "cells": [
+        {
+          "char": "অ",
+          "codepoint": "U+0985",
+          "group": "স্বরবর্ণ · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            31.3,
+            43.7,
+            53.7,
+            57.264
+          ],
+          "cellMm": [
+            31.3,
+            38.9,
+            53.7,
+            57.264
+          ]
+        },
+        {
+          "char": "আ",
+          "codepoint": "U+0986",
+          "group": "স্বরবর্ণ · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            56.3,
+            43.7,
+            78.7,
+            57.264
+          ],
+          "cellMm": [
+            56.3,
+            38.9,
+            78.7,
+            57.264
+          ]
+        },
+        {
+          "char": "ই",
+          "codepoint": "U+0987",
+          "group": "স্বরবর্ণ · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            81.3,
+            43.7,
+            103.7,
+            57.264
+          ],
+          "cellMm": [
+            81.3,
+            38.9,
+            103.7,
+            57.264
+          ]
+        },
+        {
+          "char": "ঈ",
+          "codepoint": "U+0988",
+          "group": "স্বরবর্ণ · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            106.3,
+            43.7,
+            128.7,
+            57.264
+          ],
+          "cellMm": [
+            106.3,
+            38.9,
+            128.7,
+            57.264
+          ]
+        },
+        {
+          "char": "উ",
+          "codepoint": "U+0989",
+          "group": "স্বরবর্ণ · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            131.3,
+            43.7,
+            153.7,
+            57.264
+          ],
+          "cellMm": [
+            131.3,
+            38.9,
+            153.7,
+            57.264
+          ]
+        },
+        {
+          "char": "ঊ",
+          "codepoint": "U+098A",
+          "group": "স্বরবর্ণ · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            156.3,
+            43.7,
+            178.7,
+            57.264
+          ],
+          "cellMm": [
+            156.3,
+            38.9,
+            178.7,
+            57.264
+          ]
+        },
+        {
+          "char": "ঋ",
+          "codepoint": "U+098B",
+          "group": "স্বরবর্ণ · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            43.8,
+            64.064,
+            66.2,
+            77.627
+          ],
+          "cellMm": [
+            43.8,
+            59.264,
+            66.2,
+            77.627
+          ]
+        },
+        {
+          "char": "এ",
+          "codepoint": "U+098F",
+          "group": "স্বরবর্ণ · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            68.8,
+            64.064,
+            91.2,
+            77.627
+          ],
+          "cellMm": [
+            68.8,
+            59.264,
+            91.2,
+            77.627
+          ]
+        },
+        {
+          "char": "ঐ",
+          "codepoint": "U+0990",
+          "group": "স্বরবর্ণ · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            93.8,
+            64.064,
+            116.2,
+            77.627
+          ],
+          "cellMm": [
+            93.8,
+            59.264,
+            116.2,
+            77.627
+          ]
+        },
+        {
+          "char": "ও",
+          "codepoint": "U+0993",
+          "group": "স্বরবর্ণ · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            118.8,
+            64.064,
+            141.2,
+            77.627
+          ],
+          "cellMm": [
+            118.8,
+            59.264,
+            141.2,
+            77.627
+          ]
+        },
+        {
+          "char": "ঔ",
+          "codepoint": "U+0994",
+          "group": "স্বরবর্ণ · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            143.8,
+            64.064,
+            166.2,
+            77.627
+          ],
+          "cellMm": [
+            143.8,
+            59.264,
+            166.2,
+            77.627
+          ]
+        },
+        {
+          "char": "ক",
+          "codepoint": "U+0995",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            43.8,
+            91.227,
+            66.2,
+            104.791
+          ],
+          "cellMm": [
+            43.8,
+            86.427,
+            66.2,
+            104.791
+          ]
+        },
+        {
+          "char": "খ",
+          "codepoint": "U+0996",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            68.8,
+            91.227,
+            91.2,
+            104.791
+          ],
+          "cellMm": [
+            68.8,
+            86.427,
+            91.2,
+            104.791
+          ]
+        },
+        {
+          "char": "গ",
+          "codepoint": "U+0997",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            93.8,
+            91.227,
+            116.2,
+            104.791
+          ],
+          "cellMm": [
+            93.8,
+            86.427,
+            116.2,
+            104.791
+          ]
+        },
+        {
+          "char": "ঘ",
+          "codepoint": "U+0998",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            118.8,
+            91.227,
+            141.2,
+            104.791
+          ],
+          "cellMm": [
+            118.8,
+            86.427,
+            141.2,
+            104.791
+          ]
+        },
+        {
+          "char": "ঙ",
+          "codepoint": "U+0999",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            143.8,
+            91.227,
+            166.2,
+            104.791
+          ],
+          "cellMm": [
+            143.8,
+            86.427,
+            166.2,
+            104.791
+          ]
+        },
+        {
+          "char": "চ",
+          "codepoint": "U+099A",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            43.8,
+            111.591,
+            66.2,
+            125.155
+          ],
+          "cellMm": [
+            43.8,
+            106.791,
+            66.2,
+            125.155
+          ]
+        },
+        {
+          "char": "ছ",
+          "codepoint": "U+099B",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            68.8,
+            111.591,
+            91.2,
+            125.155
+          ],
+          "cellMm": [
+            68.8,
+            106.791,
+            91.2,
+            125.155
+          ]
+        },
+        {
+          "char": "জ",
+          "codepoint": "U+099C",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            93.8,
+            111.591,
+            116.2,
+            125.155
+          ],
+          "cellMm": [
+            93.8,
+            106.791,
+            116.2,
+            125.155
+          ]
+        },
+        {
+          "char": "ঝ",
+          "codepoint": "U+099D",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            118.8,
+            111.591,
+            141.2,
+            125.155
+          ],
+          "cellMm": [
+            118.8,
+            106.791,
+            141.2,
+            125.155
+          ]
+        },
+        {
+          "char": "ঞ",
+          "codepoint": "U+099E",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            143.8,
+            111.591,
+            166.2,
+            125.155
+          ],
+          "cellMm": [
+            143.8,
+            106.791,
+            166.2,
+            125.155
+          ]
+        },
+        {
+          "char": "ট",
+          "codepoint": "U+099F",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            43.8,
+            131.955,
+            66.2,
+            145.518
+          ],
+          "cellMm": [
+            43.8,
+            127.155,
+            66.2,
+            145.518
+          ]
+        },
+        {
+          "char": "ঠ",
+          "codepoint": "U+09A0",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            68.8,
+            131.955,
+            91.2,
+            145.518
+          ],
+          "cellMm": [
+            68.8,
+            127.155,
+            91.2,
+            145.518
+          ]
+        },
+        {
+          "char": "ড",
+          "codepoint": "U+09A1",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            93.8,
+            131.955,
+            116.2,
+            145.518
+          ],
+          "cellMm": [
+            93.8,
+            127.155,
+            116.2,
+            145.518
+          ]
+        },
+        {
+          "char": "ঢ",
+          "codepoint": "U+09A2",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            118.8,
+            131.955,
+            141.2,
+            145.518
+          ],
+          "cellMm": [
+            118.8,
+            127.155,
+            141.2,
+            145.518
+          ]
+        },
+        {
+          "char": "ণ",
+          "codepoint": "U+09A3",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            143.8,
+            131.955,
+            166.2,
+            145.518
+          ],
+          "cellMm": [
+            143.8,
+            127.155,
+            166.2,
+            145.518
+          ]
+        },
+        {
+          "char": "ত",
+          "codepoint": "U+09A4",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            43.8,
+            152.318,
+            66.2,
+            165.882
+          ],
+          "cellMm": [
+            43.8,
+            147.518,
+            66.2,
+            165.882
+          ]
+        },
+        {
+          "char": "থ",
+          "codepoint": "U+09A5",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            68.8,
+            152.318,
+            91.2,
+            165.882
+          ],
+          "cellMm": [
+            68.8,
+            147.518,
+            91.2,
+            165.882
+          ]
+        },
+        {
+          "char": "দ",
+          "codepoint": "U+09A6",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            93.8,
+            152.318,
+            116.2,
+            165.882
+          ],
+          "cellMm": [
+            93.8,
+            147.518,
+            116.2,
+            165.882
+          ]
+        },
+        {
+          "char": "ধ",
+          "codepoint": "U+09A7",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            118.8,
+            152.318,
+            141.2,
+            165.882
+          ],
+          "cellMm": [
+            118.8,
+            147.518,
+            141.2,
+            165.882
+          ]
+        },
+        {
+          "char": "ন",
+          "codepoint": "U+09A8",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            143.8,
+            152.318,
+            166.2,
+            165.882
+          ],
+          "cellMm": [
+            143.8,
+            147.518,
+            166.2,
+            165.882
+          ]
+        },
+        {
+          "char": "প",
+          "codepoint": "U+09AA",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            43.8,
+            172.682,
+            66.2,
+            186.245
+          ],
+          "cellMm": [
+            43.8,
+            167.882,
+            66.2,
+            186.245
+          ]
+        },
+        {
+          "char": "ফ",
+          "codepoint": "U+09AB",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            68.8,
+            172.682,
+            91.2,
+            186.245
+          ],
+          "cellMm": [
+            68.8,
+            167.882,
+            91.2,
+            186.245
+          ]
+        },
+        {
+          "char": "ব",
+          "codepoint": "U+09AC",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            93.8,
+            172.682,
+            116.2,
+            186.245
+          ],
+          "cellMm": [
+            93.8,
+            167.882,
+            116.2,
+            186.245
+          ]
+        },
+        {
+          "char": "ভ",
+          "codepoint": "U+09AD",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            118.8,
+            172.682,
+            141.2,
+            186.245
+          ],
+          "cellMm": [
+            118.8,
+            167.882,
+            141.2,
+            186.245
+          ]
+        },
+        {
+          "char": "ম",
+          "codepoint": "U+09AE",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            143.8,
+            172.682,
+            166.2,
+            186.245
+          ],
+          "cellMm": [
+            143.8,
+            167.882,
+            166.2,
+            186.245
+          ]
+        },
+        {
+          "char": "য",
+          "codepoint": "U+09AF",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            18.8,
+            193.045,
+            41.2,
+            206.609
+          ],
+          "cellMm": [
+            18.8,
+            188.245,
+            41.2,
+            206.609
+          ]
+        },
+        {
+          "char": "র",
+          "codepoint": "U+09B0",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            43.8,
+            193.045,
+            66.2,
+            206.609
+          ],
+          "cellMm": [
+            43.8,
+            188.245,
+            66.2,
+            206.609
+          ]
+        },
+        {
+          "char": "ল",
+          "codepoint": "U+09B2",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            68.8,
+            193.045,
+            91.2,
+            206.609
+          ],
+          "cellMm": [
+            68.8,
+            188.245,
+            91.2,
+            206.609
+          ]
+        },
+        {
+          "char": "শ",
+          "codepoint": "U+09B6",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            93.8,
+            193.045,
+            116.2,
+            206.609
+          ],
+          "cellMm": [
+            93.8,
+            188.245,
+            116.2,
+            206.609
+          ]
+        },
+        {
+          "char": "ষ",
+          "codepoint": "U+09B7",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            118.8,
+            193.045,
+            141.2,
+            206.609
+          ],
+          "cellMm": [
+            118.8,
+            188.245,
+            141.2,
+            206.609
+          ]
+        },
+        {
+          "char": "স",
+          "codepoint": "U+09B8",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            143.8,
+            193.045,
+            166.2,
+            206.609
+          ],
+          "cellMm": [
+            143.8,
+            188.245,
+            166.2,
+            206.609
+          ]
+        },
+        {
+          "char": "হ",
+          "codepoint": "U+09B9",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            168.8,
+            193.045,
+            191.2,
+            206.609
+          ],
+          "cellMm": [
+            168.8,
+            188.245,
+            191.2,
+            206.609
+          ]
+        },
+        {
+          "char": "ড়",
+          "codepoint": "U+09DC",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            18.8,
+            213.409,
+            41.2,
+            226.973
+          ],
+          "cellMm": [
+            18.8,
+            208.609,
+            41.2,
+            226.973
+          ]
+        },
+        {
+          "char": "ঢ়",
+          "codepoint": "U+09DD",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            43.8,
+            213.409,
+            66.2,
+            226.973
+          ],
+          "cellMm": [
+            43.8,
+            208.609,
+            66.2,
+            226.973
+          ]
+        },
+        {
+          "char": "য়",
+          "codepoint": "U+09DF",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            68.8,
+            213.409,
+            91.2,
+            226.973
+          ],
+          "cellMm": [
+            68.8,
+            208.609,
+            91.2,
+            226.973
+          ]
+        },
+        {
+          "char": "ৎ",
+          "codepoint": "U+09CE",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            93.8,
+            213.409,
+            116.2,
+            226.973
+          ],
+          "cellMm": [
+            93.8,
+            208.609,
+            116.2,
+            226.973
+          ]
+        },
+        {
+          "char": "ং",
+          "codepoint": "U+0982",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": true,
+          "markRole": "post",
+          "boxMm": [
+            118.8,
+            213.409,
+            141.2,
+            226.973
+          ],
+          "cellMm": [
+            118.8,
+            208.609,
+            141.2,
+            226.973
+          ]
+        },
+        {
+          "char": "ঃ",
+          "codepoint": "U+0983",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": true,
+          "markRole": "post",
+          "boxMm": [
+            143.8,
+            213.409,
+            166.2,
+            226.973
+          ],
+          "cellMm": [
+            143.8,
+            208.609,
+            166.2,
+            226.973
+          ]
+        },
+        {
+          "char": "ঁ",
+          "codepoint": "U+0981",
+          "group": "ব্যঞ্জনবর্ণ · Consonants",
+          "isMark": true,
+          "markRole": "upper",
+          "boxMm": [
+            168.8,
+            213.409,
+            191.2,
+            226.973
+          ],
+          "cellMm": [
+            168.8,
+            208.609,
+            191.2,
+            226.973
+          ]
+        },
+        {
+          "char": "া",
+          "codepoint": "U+09BE",
+          "group": "কারচিহ্ন · Vowel signs",
+          "isMark": true,
+          "markRole": "post",
+          "boxMm": [
+            43.8,
+            240.573,
+            66.2,
+            254.136
+          ],
+          "cellMm": [
+            43.8,
+            235.773,
+            66.2,
+            254.136
+          ]
+        },
+        {
+          "char": "ি",
+          "codepoint": "U+09BF",
+          "group": "কারচিহ্ন · Vowel signs",
+          "isMark": true,
+          "markRole": "pre",
+          "boxMm": [
+            68.8,
+            240.573,
+            91.2,
+            254.136
+          ],
+          "cellMm": [
+            68.8,
+            235.773,
+            91.2,
+            254.136
+          ]
+        },
+        {
+          "char": "ী",
+          "codepoint": "U+09C0",
+          "group": "কারচিহ্ন · Vowel signs",
+          "isMark": true,
+          "markRole": "post",
+          "boxMm": [
+            93.8,
+            240.573,
+            116.2,
+            254.136
+          ],
+          "cellMm": [
+            93.8,
+            235.773,
+            116.2,
+            254.136
+          ]
+        },
+        {
+          "char": "ু",
+          "codepoint": "U+09C1",
+          "group": "কারচিহ্ন · Vowel signs",
+          "isMark": true,
+          "markRole": "lower",
+          "boxMm": [
+            118.8,
+            240.573,
+            141.2,
+            254.136
+          ],
+          "cellMm": [
+            118.8,
+            235.773,
+            141.2,
+            254.136
+          ]
+        },
+        {
+          "char": "ূ",
+          "codepoint": "U+09C2",
+          "group": "কারচিহ্ন · Vowel signs",
+          "isMark": true,
+          "markRole": "lower",
+          "boxMm": [
+            143.8,
+            240.573,
+            166.2,
+            254.136
+          ],
+          "cellMm": [
+            143.8,
+            235.773,
+            166.2,
+            254.136
+          ]
+        },
+        {
+          "char": "ৃ",
+          "codepoint": "U+09C3",
+          "group": "কারচিহ্ন · Vowel signs",
+          "isMark": true,
+          "markRole": "lower",
+          "boxMm": [
+            43.8,
+            260.936,
+            66.2,
+            274.5
+          ],
+          "cellMm": [
+            43.8,
+            256.136,
+            66.2,
+            274.5
+          ]
+        },
+        {
+          "char": "ে",
+          "codepoint": "U+09C7",
+          "group": "কারচিহ্ন · Vowel signs",
+          "isMark": true,
+          "markRole": "pre",
+          "boxMm": [
+            68.8,
+            260.936,
+            91.2,
+            274.5
+          ],
+          "cellMm": [
+            68.8,
+            256.136,
+            91.2,
+            274.5
+          ]
+        },
+        {
+          "char": "ৈ",
+          "codepoint": "U+09C8",
+          "group": "কারচিহ্ন · Vowel signs",
+          "isMark": true,
+          "markRole": "pre",
+          "boxMm": [
+            93.8,
+            260.936,
+            116.2,
+            274.5
+          ],
+          "cellMm": [
+            93.8,
+            256.136,
+            116.2,
+            274.5
+          ]
+        },
+        {
+          "char": "ো",
+          "codepoint": "U+09CB",
+          "group": "কারচিহ্ন · Vowel signs",
+          "isMark": true,
+          "markRole": "circum",
+          "boxMm": [
+            118.8,
+            260.936,
+            141.2,
+            274.5
+          ],
+          "cellMm": [
+            118.8,
+            256.136,
+            141.2,
+            274.5
+          ]
+        },
+        {
+          "char": "ৌ",
+          "codepoint": "U+09CC",
+          "group": "কারচিহ্ন · Vowel signs",
+          "isMark": true,
+          "markRole": "circum",
+          "boxMm": [
+            143.8,
+            260.936,
+            166.2,
+            274.5
+          ],
+          "cellMm": [
+            143.8,
+            256.136,
+            166.2,
+            274.5
+          ]
+        }
+      ]
+    },
+    "hi": {
+      "code": "HI-01",
+      "name": "Hindi",
+      "native": "हिन्दी",
+      "glyphCount": 60,
+      "scriptIdBits": [
+        0,
+        1,
+        0,
+        1,
+        0,
+        1
+      ],
+      "pageMm": [
+        210.0,
+        297.0
+      ],
+      "writingBoxSizeMm": [
+        22.4,
+        13.564
+      ],
+      "labelHeightMm": 4.8,
+      "guideRatios": {
+        "asc": 0.14,
+        "mid": 0.3,
+        "base": 0.72,
+        "desc": 0.9
+      },
+      "cells": [
+        {
+          "char": "अ",
+          "codepoint": "U+0905",
+          "group": "स्वर · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            31.3,
+            43.7,
+            53.7,
+            57.264
+          ],
+          "cellMm": [
+            31.3,
+            38.9,
+            53.7,
+            57.264
+          ]
+        },
+        {
+          "char": "आ",
+          "codepoint": "U+0906",
+          "group": "स्वर · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            56.3,
+            43.7,
+            78.7,
+            57.264
+          ],
+          "cellMm": [
+            56.3,
+            38.9,
+            78.7,
+            57.264
+          ]
+        },
+        {
+          "char": "इ",
+          "codepoint": "U+0907",
+          "group": "स्वर · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            81.3,
+            43.7,
+            103.7,
+            57.264
+          ],
+          "cellMm": [
+            81.3,
+            38.9,
+            103.7,
+            57.264
+          ]
+        },
+        {
+          "char": "ई",
+          "codepoint": "U+0908",
+          "group": "स्वर · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            106.3,
+            43.7,
+            128.7,
+            57.264
+          ],
+          "cellMm": [
+            106.3,
+            38.9,
+            128.7,
+            57.264
+          ]
+        },
+        {
+          "char": "उ",
+          "codepoint": "U+0909",
+          "group": "स्वर · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            131.3,
+            43.7,
+            153.7,
+            57.264
+          ],
+          "cellMm": [
+            131.3,
+            38.9,
+            153.7,
+            57.264
+          ]
+        },
+        {
+          "char": "ऊ",
+          "codepoint": "U+090A",
+          "group": "स्वर · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            156.3,
+            43.7,
+            178.7,
+            57.264
+          ],
+          "cellMm": [
+            156.3,
+            38.9,
+            178.7,
+            57.264
+          ]
+        },
+        {
+          "char": "ऋ",
+          "codepoint": "U+090B",
+          "group": "स्वर · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            43.8,
+            64.064,
+            66.2,
+            77.627
+          ],
+          "cellMm": [
+            43.8,
+            59.264,
+            66.2,
+            77.627
+          ]
+        },
+        {
+          "char": "ए",
+          "codepoint": "U+090F",
+          "group": "स्वर · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            68.8,
+            64.064,
+            91.2,
+            77.627
+          ],
+          "cellMm": [
+            68.8,
+            59.264,
+            91.2,
+            77.627
+          ]
+        },
+        {
+          "char": "ऐ",
+          "codepoint": "U+0910",
+          "group": "स्वर · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            93.8,
+            64.064,
+            116.2,
+            77.627
+          ],
+          "cellMm": [
+            93.8,
+            59.264,
+            116.2,
+            77.627
+          ]
+        },
+        {
+          "char": "ओ",
+          "codepoint": "U+0913",
+          "group": "स्वर · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            118.8,
+            64.064,
+            141.2,
+            77.627
+          ],
+          "cellMm": [
+            118.8,
+            59.264,
+            141.2,
+            77.627
+          ]
+        },
+        {
+          "char": "औ",
+          "codepoint": "U+0914",
+          "group": "स्वर · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            143.8,
+            64.064,
+            166.2,
+            77.627
+          ],
+          "cellMm": [
+            143.8,
+            59.264,
+            166.2,
+            77.627
+          ]
+        },
+        {
+          "char": "क",
+          "codepoint": "U+0915",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            43.8,
+            91.227,
+            66.2,
+            104.791
+          ],
+          "cellMm": [
+            43.8,
+            86.427,
+            66.2,
+            104.791
+          ]
+        },
+        {
+          "char": "ख",
+          "codepoint": "U+0916",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            68.8,
+            91.227,
+            91.2,
+            104.791
+          ],
+          "cellMm": [
+            68.8,
+            86.427,
+            91.2,
+            104.791
+          ]
+        },
+        {
+          "char": "ग",
+          "codepoint": "U+0917",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            93.8,
+            91.227,
+            116.2,
+            104.791
+          ],
+          "cellMm": [
+            93.8,
+            86.427,
+            116.2,
+            104.791
+          ]
+        },
+        {
+          "char": "घ",
+          "codepoint": "U+0918",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            118.8,
+            91.227,
+            141.2,
+            104.791
+          ],
+          "cellMm": [
+            118.8,
+            86.427,
+            141.2,
+            104.791
+          ]
+        },
+        {
+          "char": "ङ",
+          "codepoint": "U+0919",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            143.8,
+            91.227,
+            166.2,
+            104.791
+          ],
+          "cellMm": [
+            143.8,
+            86.427,
+            166.2,
+            104.791
+          ]
+        },
+        {
+          "char": "च",
+          "codepoint": "U+091A",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            43.8,
+            111.591,
+            66.2,
+            125.155
+          ],
+          "cellMm": [
+            43.8,
+            106.791,
+            66.2,
+            125.155
+          ]
+        },
+        {
+          "char": "छ",
+          "codepoint": "U+091B",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            68.8,
+            111.591,
+            91.2,
+            125.155
+          ],
+          "cellMm": [
+            68.8,
+            106.791,
+            91.2,
+            125.155
+          ]
+        },
+        {
+          "char": "ज",
+          "codepoint": "U+091C",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            93.8,
+            111.591,
+            116.2,
+            125.155
+          ],
+          "cellMm": [
+            93.8,
+            106.791,
+            116.2,
+            125.155
+          ]
+        },
+        {
+          "char": "झ",
+          "codepoint": "U+091D",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            118.8,
+            111.591,
+            141.2,
+            125.155
+          ],
+          "cellMm": [
+            118.8,
+            106.791,
+            141.2,
+            125.155
+          ]
+        },
+        {
+          "char": "ञ",
+          "codepoint": "U+091E",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            143.8,
+            111.591,
+            166.2,
+            125.155
+          ],
+          "cellMm": [
+            143.8,
+            106.791,
+            166.2,
+            125.155
+          ]
+        },
+        {
+          "char": "ट",
+          "codepoint": "U+091F",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            43.8,
+            131.955,
+            66.2,
+            145.518
+          ],
+          "cellMm": [
+            43.8,
+            127.155,
+            66.2,
+            145.518
+          ]
+        },
+        {
+          "char": "ठ",
+          "codepoint": "U+0920",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            68.8,
+            131.955,
+            91.2,
+            145.518
+          ],
+          "cellMm": [
+            68.8,
+            127.155,
+            91.2,
+            145.518
+          ]
+        },
+        {
+          "char": "ड",
+          "codepoint": "U+0921",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            93.8,
+            131.955,
+            116.2,
+            145.518
+          ],
+          "cellMm": [
+            93.8,
+            127.155,
+            116.2,
+            145.518
+          ]
+        },
+        {
+          "char": "ढ",
+          "codepoint": "U+0922",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            118.8,
+            131.955,
+            141.2,
+            145.518
+          ],
+          "cellMm": [
+            118.8,
+            127.155,
+            141.2,
+            145.518
+          ]
+        },
+        {
+          "char": "ण",
+          "codepoint": "U+0923",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            143.8,
+            131.955,
+            166.2,
+            145.518
+          ],
+          "cellMm": [
+            143.8,
+            127.155,
+            166.2,
+            145.518
+          ]
+        },
+        {
+          "char": "त",
+          "codepoint": "U+0924",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            43.8,
+            152.318,
+            66.2,
+            165.882
+          ],
+          "cellMm": [
+            43.8,
+            147.518,
+            66.2,
+            165.882
+          ]
+        },
+        {
+          "char": "थ",
+          "codepoint": "U+0925",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            68.8,
+            152.318,
+            91.2,
+            165.882
+          ],
+          "cellMm": [
+            68.8,
+            147.518,
+            91.2,
+            165.882
+          ]
+        },
+        {
+          "char": "द",
+          "codepoint": "U+0926",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            93.8,
+            152.318,
+            116.2,
+            165.882
+          ],
+          "cellMm": [
+            93.8,
+            147.518,
+            116.2,
+            165.882
+          ]
+        },
+        {
+          "char": "ध",
+          "codepoint": "U+0927",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            118.8,
+            152.318,
+            141.2,
+            165.882
+          ],
+          "cellMm": [
+            118.8,
+            147.518,
+            141.2,
+            165.882
+          ]
+        },
+        {
+          "char": "न",
+          "codepoint": "U+0928",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            143.8,
+            152.318,
+            166.2,
+            165.882
+          ],
+          "cellMm": [
+            143.8,
+            147.518,
+            166.2,
+            165.882
+          ]
+        },
+        {
+          "char": "प",
+          "codepoint": "U+092A",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            43.8,
+            172.682,
+            66.2,
+            186.245
+          ],
+          "cellMm": [
+            43.8,
+            167.882,
+            66.2,
+            186.245
+          ]
+        },
+        {
+          "char": "फ",
+          "codepoint": "U+092B",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            68.8,
+            172.682,
+            91.2,
+            186.245
+          ],
+          "cellMm": [
+            68.8,
+            167.882,
+            91.2,
+            186.245
+          ]
+        },
+        {
+          "char": "ब",
+          "codepoint": "U+092C",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            93.8,
+            172.682,
+            116.2,
+            186.245
+          ],
+          "cellMm": [
+            93.8,
+            167.882,
+            116.2,
+            186.245
+          ]
+        },
+        {
+          "char": "भ",
+          "codepoint": "U+092D",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            118.8,
+            172.682,
+            141.2,
+            186.245
+          ],
+          "cellMm": [
+            118.8,
+            167.882,
+            141.2,
+            186.245
+          ]
+        },
+        {
+          "char": "म",
+          "codepoint": "U+092E",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            143.8,
+            172.682,
+            166.2,
+            186.245
+          ],
+          "cellMm": [
+            143.8,
+            167.882,
+            166.2,
+            186.245
+          ]
+        },
+        {
+          "char": "य",
+          "codepoint": "U+092F",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            18.8,
+            193.045,
+            41.2,
+            206.609
+          ],
+          "cellMm": [
+            18.8,
+            188.245,
+            41.2,
+            206.609
+          ]
+        },
+        {
+          "char": "र",
+          "codepoint": "U+0930",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            43.8,
+            193.045,
+            66.2,
+            206.609
+          ],
+          "cellMm": [
+            43.8,
+            188.245,
+            66.2,
+            206.609
+          ]
+        },
+        {
+          "char": "ल",
+          "codepoint": "U+0932",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            68.8,
+            193.045,
+            91.2,
+            206.609
+          ],
+          "cellMm": [
+            68.8,
+            188.245,
+            91.2,
+            206.609
+          ]
+        },
+        {
+          "char": "व",
+          "codepoint": "U+0935",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            93.8,
+            193.045,
+            116.2,
+            206.609
+          ],
+          "cellMm": [
+            93.8,
+            188.245,
+            116.2,
+            206.609
+          ]
+        },
+        {
+          "char": "श",
+          "codepoint": "U+0936",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            118.8,
+            193.045,
+            141.2,
+            206.609
+          ],
+          "cellMm": [
+            118.8,
+            188.245,
+            141.2,
+            206.609
+          ]
+        },
+        {
+          "char": "ष",
+          "codepoint": "U+0937",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            143.8,
+            193.045,
+            166.2,
+            206.609
+          ],
+          "cellMm": [
+            143.8,
+            188.245,
+            166.2,
+            206.609
+          ]
+        },
+        {
+          "char": "स",
+          "codepoint": "U+0938",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            168.8,
+            193.045,
+            191.2,
+            206.609
+          ],
+          "cellMm": [
+            168.8,
+            188.245,
+            191.2,
+            206.609
+          ]
+        },
+        {
+          "char": "ह",
+          "codepoint": "U+0939",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            18.8,
+            213.409,
+            41.2,
+            226.973
+          ],
+          "cellMm": [
+            18.8,
+            208.609,
+            41.2,
+            226.973
+          ]
+        },
+        {
+          "char": "ड़",
+          "codepoint": "U+095C",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            43.8,
+            213.409,
+            66.2,
+            226.973
+          ],
+          "cellMm": [
+            43.8,
+            208.609,
+            66.2,
+            226.973
+          ]
+        },
+        {
+          "char": "ढ़",
+          "codepoint": "U+095D",
+          "group": "व्यंजन · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            68.8,
+            213.409,
+            91.2,
+            226.973
+          ],
+          "cellMm": [
+            68.8,
+            208.609,
+            91.2,
+            226.973
+          ]
+        },
+        {
+          "char": "ं",
+          "codepoint": "U+0902",
+          "group": "व्यंजन · Consonants",
+          "isMark": true,
+          "markRole": "upper",
+          "boxMm": [
+            93.8,
+            213.409,
+            116.2,
+            226.973
+          ],
+          "cellMm": [
+            93.8,
+            208.609,
+            116.2,
+            226.973
+          ]
+        },
+        {
+          "char": "ः",
+          "codepoint": "U+0903",
+          "group": "व्यंजन · Consonants",
+          "isMark": true,
+          "markRole": "post",
+          "boxMm": [
+            118.8,
+            213.409,
+            141.2,
+            226.973
+          ],
+          "cellMm": [
+            118.8,
+            208.609,
+            141.2,
+            226.973
+          ]
+        },
+        {
+          "char": "ँ",
+          "codepoint": "U+0901",
+          "group": "व्यंजन · Consonants",
+          "isMark": true,
+          "markRole": "upper",
+          "boxMm": [
+            143.8,
+            213.409,
+            166.2,
+            226.973
+          ],
+          "cellMm": [
+            143.8,
+            208.609,
+            166.2,
+            226.973
+          ]
+        },
+        {
+          "char": "्",
+          "codepoint": "U+094D",
+          "group": "व्यंजन · Consonants",
+          "isMark": true,
+          "markRole": "lower",
+          "boxMm": [
+            168.8,
+            213.409,
+            191.2,
+            226.973
+          ],
+          "cellMm": [
+            168.8,
+            208.609,
+            191.2,
+            226.973
+          ]
+        },
+        {
+          "char": "ा",
+          "codepoint": "U+093E",
+          "group": "मात्राएँ · Vowel signs",
+          "isMark": true,
+          "markRole": "post",
+          "boxMm": [
+            43.8,
+            240.573,
+            66.2,
+            254.136
+          ],
+          "cellMm": [
+            43.8,
+            235.773,
+            66.2,
+            254.136
+          ]
+        },
+        {
+          "char": "ि",
+          "codepoint": "U+093F",
+          "group": "मात्राएँ · Vowel signs",
+          "isMark": true,
+          "markRole": "pre",
+          "boxMm": [
+            68.8,
+            240.573,
+            91.2,
+            254.136
+          ],
+          "cellMm": [
+            68.8,
+            235.773,
+            91.2,
+            254.136
+          ]
+        },
+        {
+          "char": "ी",
+          "codepoint": "U+0940",
+          "group": "मात्राएँ · Vowel signs",
+          "isMark": true,
+          "markRole": "post",
+          "boxMm": [
+            93.8,
+            240.573,
+            116.2,
+            254.136
+          ],
+          "cellMm": [
+            93.8,
+            235.773,
+            116.2,
+            254.136
+          ]
+        },
+        {
+          "char": "ु",
+          "codepoint": "U+0941",
+          "group": "मात्राएँ · Vowel signs",
+          "isMark": true,
+          "markRole": "lower",
+          "boxMm": [
+            118.8,
+            240.573,
+            141.2,
+            254.136
+          ],
+          "cellMm": [
+            118.8,
+            235.773,
+            141.2,
+            254.136
+          ]
+        },
+        {
+          "char": "ू",
+          "codepoint": "U+0942",
+          "group": "मात्राएँ · Vowel signs",
+          "isMark": true,
+          "markRole": "lower",
+          "boxMm": [
+            143.8,
+            240.573,
+            166.2,
+            254.136
+          ],
+          "cellMm": [
+            143.8,
+            235.773,
+            166.2,
+            254.136
+          ]
+        },
+        {
+          "char": "ृ",
+          "codepoint": "U+0943",
+          "group": "मात्राएँ · Vowel signs",
+          "isMark": true,
+          "markRole": "lower",
+          "boxMm": [
+            43.8,
+            260.936,
+            66.2,
+            274.5
+          ],
+          "cellMm": [
+            43.8,
+            256.136,
+            66.2,
+            274.5
+          ]
+        },
+        {
+          "char": "े",
+          "codepoint": "U+0947",
+          "group": "मात्राएँ · Vowel signs",
+          "isMark": true,
+          "markRole": "upper",
+          "boxMm": [
+            68.8,
+            260.936,
+            91.2,
+            274.5
+          ],
+          "cellMm": [
+            68.8,
+            256.136,
+            91.2,
+            274.5
+          ]
+        },
+        {
+          "char": "ै",
+          "codepoint": "U+0948",
+          "group": "मात्राएँ · Vowel signs",
+          "isMark": true,
+          "markRole": "upper",
+          "boxMm": [
+            93.8,
+            260.936,
+            116.2,
+            274.5
+          ],
+          "cellMm": [
+            93.8,
+            256.136,
+            116.2,
+            274.5
+          ]
+        },
+        {
+          "char": "ो",
+          "codepoint": "U+094B",
+          "group": "मात्राएँ · Vowel signs",
+          "isMark": true,
+          "markRole": "circum",
+          "boxMm": [
+            118.8,
+            260.936,
+            141.2,
+            274.5
+          ],
+          "cellMm": [
+            118.8,
+            256.136,
+            141.2,
+            274.5
+          ]
+        },
+        {
+          "char": "ौ",
+          "codepoint": "U+094C",
+          "group": "मात्राएँ · Vowel signs",
+          "isMark": true,
+          "markRole": "circum",
+          "boxMm": [
+            143.8,
+            260.936,
+            166.2,
+            274.5
+          ],
+          "cellMm": [
+            143.8,
+            256.136,
+            166.2,
+            274.5
+          ]
+        }
+      ]
+    },
+    "ta": {
+      "code": "TA-01",
+      "name": "Tamil",
+      "native": "தமிழ்",
+      "glyphCount": 58,
+      "scriptIdBits": [
+        0,
+        1,
+        1,
+        0,
+        1,
+        0
+      ],
+      "pageMm": [
+        210.0,
+        297.0
+      ],
+      "writingBoxSizeMm": [
+        22.4,
+        15.01
+      ],
+      "labelHeightMm": 4.6,
+      "guideRatios": {
+        "asc": 0.14,
+        "mid": 0.34,
+        "base": 0.72,
+        "desc": 0.9
+      },
+      "cells": [
+        {
+          "char": "அ",
+          "codepoint": "U+0B85",
+          "group": "உயிர் · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            31.3,
+            43.1,
+            53.7,
+            58.11
+          ],
+          "cellMm": [
+            31.3,
+            38.5,
+            53.7,
+            58.11
+          ]
+        },
+        {
+          "char": "ஆ",
+          "codepoint": "U+0B86",
+          "group": "உயிர் · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            56.3,
+            43.1,
+            78.7,
+            58.11
+          ],
+          "cellMm": [
+            56.3,
+            38.5,
+            78.7,
+            58.11
+          ]
+        },
+        {
+          "char": "இ",
+          "codepoint": "U+0B87",
+          "group": "உயிர் · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            81.3,
+            43.1,
+            103.7,
+            58.11
+          ],
+          "cellMm": [
+            81.3,
+            38.5,
+            103.7,
+            58.11
+          ]
+        },
+        {
+          "char": "ஈ",
+          "codepoint": "U+0B88",
+          "group": "உயிர் · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            106.3,
+            43.1,
+            128.7,
+            58.11
+          ],
+          "cellMm": [
+            106.3,
+            38.5,
+            128.7,
+            58.11
+          ]
+        },
+        {
+          "char": "உ",
+          "codepoint": "U+0B89",
+          "group": "உயிர் · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            131.3,
+            43.1,
+            153.7,
+            58.11
+          ],
+          "cellMm": [
+            131.3,
+            38.5,
+            153.7,
+            58.11
+          ]
+        },
+        {
+          "char": "ஊ",
+          "codepoint": "U+0B8A",
+          "group": "உயிர் · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            156.3,
+            43.1,
+            178.7,
+            58.11
+          ],
+          "cellMm": [
+            156.3,
+            38.5,
+            178.7,
+            58.11
+          ]
+        },
+        {
+          "char": "எ",
+          "codepoint": "U+0B8E",
+          "group": "உயிர் · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            18.8,
+            64.61,
+            41.2,
+            79.62
+          ],
+          "cellMm": [
+            18.8,
+            60.01,
+            41.2,
+            79.62
+          ]
+        },
+        {
+          "char": "ஏ",
+          "codepoint": "U+0B8F",
+          "group": "உயிர் · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            43.8,
+            64.61,
+            66.2,
+            79.62
+          ],
+          "cellMm": [
+            43.8,
+            60.01,
+            66.2,
+            79.62
+          ]
+        },
+        {
+          "char": "ஐ",
+          "codepoint": "U+0B90",
+          "group": "உயிர் · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            68.8,
+            64.61,
+            91.2,
+            79.62
+          ],
+          "cellMm": [
+            68.8,
+            60.01,
+            91.2,
+            79.62
+          ]
+        },
+        {
+          "char": "ஒ",
+          "codepoint": "U+0B92",
+          "group": "உயிர் · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            93.8,
+            64.61,
+            116.2,
+            79.62
+          ],
+          "cellMm": [
+            93.8,
+            60.01,
+            116.2,
+            79.62
+          ]
+        },
+        {
+          "char": "ஓ",
+          "codepoint": "U+0B93",
+          "group": "உயிர் · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            118.8,
+            64.61,
+            141.2,
+            79.62
+          ],
+          "cellMm": [
+            118.8,
+            60.01,
+            141.2,
+            79.62
+          ]
+        },
+        {
+          "char": "ஔ",
+          "codepoint": "U+0B94",
+          "group": "உயிர் · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            143.8,
+            64.61,
+            166.2,
+            79.62
+          ],
+          "cellMm": [
+            143.8,
+            60.01,
+            166.2,
+            79.62
+          ]
+        },
+        {
+          "char": "ஃ",
+          "codepoint": "U+0B83",
+          "group": "உயிர் · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            168.8,
+            64.61,
+            191.2,
+            79.62
+          ],
+          "cellMm": [
+            168.8,
+            60.01,
+            191.2,
+            79.62
+          ]
+        },
+        {
+          "char": "க",
+          "codepoint": "U+0B95",
+          "group": "மெய் · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            31.3,
+            91.82,
+            53.7,
+            106.83
+          ],
+          "cellMm": [
+            31.3,
+            87.22,
+            53.7,
+            106.83
+          ]
+        },
+        {
+          "char": "ங",
+          "codepoint": "U+0B99",
+          "group": "மெய் · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            56.3,
+            91.82,
+            78.7,
+            106.83
+          ],
+          "cellMm": [
+            56.3,
+            87.22,
+            78.7,
+            106.83
+          ]
+        },
+        {
+          "char": "ச",
+          "codepoint": "U+0B9A",
+          "group": "மெய் · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            81.3,
+            91.82,
+            103.7,
+            106.83
+          ],
+          "cellMm": [
+            81.3,
+            87.22,
+            103.7,
+            106.83
+          ]
+        },
+        {
+          "char": "ஞ",
+          "codepoint": "U+0B9E",
+          "group": "மெய் · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            106.3,
+            91.82,
+            128.7,
+            106.83
+          ],
+          "cellMm": [
+            106.3,
+            87.22,
+            128.7,
+            106.83
+          ]
+        },
+        {
+          "char": "ட",
+          "codepoint": "U+0B9F",
+          "group": "மெய் · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            131.3,
+            91.82,
+            153.7,
+            106.83
+          ],
+          "cellMm": [
+            131.3,
+            87.22,
+            153.7,
+            106.83
+          ]
+        },
+        {
+          "char": "ண",
+          "codepoint": "U+0BA3",
+          "group": "மெய் · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            156.3,
+            91.82,
+            178.7,
+            106.83
+          ],
+          "cellMm": [
+            156.3,
+            87.22,
+            178.7,
+            106.83
+          ]
+        },
+        {
+          "char": "த",
+          "codepoint": "U+0BA4",
+          "group": "மெய் · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            31.3,
+            113.33,
+            53.7,
+            128.34
+          ],
+          "cellMm": [
+            31.3,
+            108.73,
+            53.7,
+            128.34
+          ]
+        },
+        {
+          "char": "ந",
+          "codepoint": "U+0BA8",
+          "group": "மெய் · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            56.3,
+            113.33,
+            78.7,
+            128.34
+          ],
+          "cellMm": [
+            56.3,
+            108.73,
+            78.7,
+            128.34
+          ]
+        },
+        {
+          "char": "ப",
+          "codepoint": "U+0BAA",
+          "group": "மெய் · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            81.3,
+            113.33,
+            103.7,
+            128.34
+          ],
+          "cellMm": [
+            81.3,
+            108.73,
+            103.7,
+            128.34
+          ]
+        },
+        {
+          "char": "ம",
+          "codepoint": "U+0BAE",
+          "group": "மெய் · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            106.3,
+            113.33,
+            128.7,
+            128.34
+          ],
+          "cellMm": [
+            106.3,
+            108.73,
+            128.7,
+            128.34
+          ]
+        },
+        {
+          "char": "ய",
+          "codepoint": "U+0BAF",
+          "group": "மெய் · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            131.3,
+            113.33,
+            153.7,
+            128.34
+          ],
+          "cellMm": [
+            131.3,
+            108.73,
+            153.7,
+            128.34
+          ]
+        },
+        {
+          "char": "ர",
+          "codepoint": "U+0BB0",
+          "group": "மெய் · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            156.3,
+            113.33,
+            178.7,
+            128.34
+          ],
+          "cellMm": [
+            156.3,
+            108.73,
+            178.7,
+            128.34
+          ]
+        },
+        {
+          "char": "ல",
+          "codepoint": "U+0BB2",
+          "group": "மெய் · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            31.3,
+            134.84,
+            53.7,
+            149.85
+          ],
+          "cellMm": [
+            31.3,
+            130.24,
+            53.7,
+            149.85
+          ]
+        },
+        {
+          "char": "வ",
+          "codepoint": "U+0BB5",
+          "group": "மெய் · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            56.3,
+            134.84,
+            78.7,
+            149.85
+          ],
+          "cellMm": [
+            56.3,
+            130.24,
+            78.7,
+            149.85
+          ]
+        },
+        {
+          "char": "ழ",
+          "codepoint": "U+0BB4",
+          "group": "மெய் · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            81.3,
+            134.84,
+            103.7,
+            149.85
+          ],
+          "cellMm": [
+            81.3,
+            130.24,
+            103.7,
+            149.85
+          ]
+        },
+        {
+          "char": "ள",
+          "codepoint": "U+0BB3",
+          "group": "மெய் · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            106.3,
+            134.84,
+            128.7,
+            149.85
+          ],
+          "cellMm": [
+            106.3,
+            130.24,
+            128.7,
+            149.85
+          ]
+        },
+        {
+          "char": "ற",
+          "codepoint": "U+0BB1",
+          "group": "மெய் · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            131.3,
+            134.84,
+            153.7,
+            149.85
+          ],
+          "cellMm": [
+            131.3,
+            130.24,
+            153.7,
+            149.85
+          ]
+        },
+        {
+          "char": "ன",
+          "codepoint": "U+0BA9",
+          "group": "மெய் · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            156.3,
+            134.84,
+            178.7,
+            149.85
+          ],
+          "cellMm": [
+            156.3,
+            130.24,
+            178.7,
+            149.85
+          ]
+        },
+        {
+          "char": "ஜ",
+          "codepoint": "U+0B9C",
+          "group": "கிரந்தம் · Grantha",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            43.8,
+            162.05,
+            66.2,
+            177.06
+          ],
+          "cellMm": [
+            43.8,
+            157.45,
+            66.2,
+            177.06
+          ]
+        },
+        {
+          "char": "ஶ",
+          "codepoint": "U+0BB6",
+          "group": "கிரந்தம் · Grantha",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            68.8,
+            162.05,
+            91.2,
+            177.06
+          ],
+          "cellMm": [
+            68.8,
+            157.45,
+            91.2,
+            177.06
+          ]
+        },
+        {
+          "char": "ஷ",
+          "codepoint": "U+0BB7",
+          "group": "கிரந்தம் · Grantha",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            93.8,
+            162.05,
+            116.2,
+            177.06
+          ],
+          "cellMm": [
+            93.8,
+            157.45,
+            116.2,
+            177.06
+          ]
+        },
+        {
+          "char": "ஸ",
+          "codepoint": "U+0BB8",
+          "group": "கிரந்தம் · Grantha",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            118.8,
+            162.05,
+            141.2,
+            177.06
+          ],
+          "cellMm": [
+            118.8,
+            157.45,
+            141.2,
+            177.06
+          ]
+        },
+        {
+          "char": "ஹ",
+          "codepoint": "U+0BB9",
+          "group": "கிரந்தம் · Grantha",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            143.8,
+            162.05,
+            166.2,
+            177.06
+          ],
+          "cellMm": [
+            143.8,
+            157.45,
+            166.2,
+            177.06
+          ]
+        },
+        {
+          "char": "ா",
+          "codepoint": "U+0BBE",
+          "group": "உயிர்மெய் · Signs",
+          "isMark": true,
+          "markRole": "post",
+          "boxMm": [
+            31.3,
+            189.26,
+            53.7,
+            204.27
+          ],
+          "cellMm": [
+            31.3,
+            184.66,
+            53.7,
+            204.27
+          ]
+        },
+        {
+          "char": "ி",
+          "codepoint": "U+0BBF",
+          "group": "உயிர்மெய் · Signs",
+          "isMark": true,
+          "markRole": "upper",
+          "boxMm": [
+            56.3,
+            189.26,
+            78.7,
+            204.27
+          ],
+          "cellMm": [
+            56.3,
+            184.66,
+            78.7,
+            204.27
+          ]
+        },
+        {
+          "char": "ீ",
+          "codepoint": "U+0BC0",
+          "group": "உயிர்மெய் · Signs",
+          "isMark": true,
+          "markRole": "post",
+          "boxMm": [
+            81.3,
+            189.26,
+            103.7,
+            204.27
+          ],
+          "cellMm": [
+            81.3,
+            184.66,
+            103.7,
+            204.27
+          ]
+        },
+        {
+          "char": "ு",
+          "codepoint": "U+0BC1",
+          "group": "உயிர்மெய் · Signs",
+          "isMark": true,
+          "markRole": "lower",
+          "boxMm": [
+            106.3,
+            189.26,
+            128.7,
+            204.27
+          ],
+          "cellMm": [
+            106.3,
+            184.66,
+            128.7,
+            204.27
+          ]
+        },
+        {
+          "char": "ூ",
+          "codepoint": "U+0BC2",
+          "group": "உயிர்மெய் · Signs",
+          "isMark": true,
+          "markRole": "lower",
+          "boxMm": [
+            131.3,
+            189.26,
+            153.7,
+            204.27
+          ],
+          "cellMm": [
+            131.3,
+            184.66,
+            153.7,
+            204.27
+          ]
+        },
+        {
+          "char": "ெ",
+          "codepoint": "U+0BC6",
+          "group": "உயிர்மெய் · Signs",
+          "isMark": true,
+          "markRole": "pre",
+          "boxMm": [
+            156.3,
+            189.26,
+            178.7,
+            204.27
+          ],
+          "cellMm": [
+            156.3,
+            184.66,
+            178.7,
+            204.27
+          ]
+        },
+        {
+          "char": "ே",
+          "codepoint": "U+0BC7",
+          "group": "உயிர்மெய் · Signs",
+          "isMark": true,
+          "markRole": "pre",
+          "boxMm": [
+            31.3,
+            210.77,
+            53.7,
+            225.78
+          ],
+          "cellMm": [
+            31.3,
+            206.17,
+            53.7,
+            225.78
+          ]
+        },
+        {
+          "char": "ை",
+          "codepoint": "U+0BC8",
+          "group": "உயிர்மெய் · Signs",
+          "isMark": true,
+          "markRole": "pre",
+          "boxMm": [
+            56.3,
+            210.77,
+            78.7,
+            225.78
+          ],
+          "cellMm": [
+            56.3,
+            206.17,
+            78.7,
+            225.78
+          ]
+        },
+        {
+          "char": "ொ",
+          "codepoint": "U+0BCA",
+          "group": "உயிர்மெய் · Signs",
+          "isMark": true,
+          "markRole": "circum",
+          "boxMm": [
+            81.3,
+            210.77,
+            103.7,
+            225.78
+          ],
+          "cellMm": [
+            81.3,
+            206.17,
+            103.7,
+            225.78
+          ]
+        },
+        {
+          "char": "ோ",
+          "codepoint": "U+0BCB",
+          "group": "உயிர்மெய் · Signs",
+          "isMark": true,
+          "markRole": "circum",
+          "boxMm": [
+            106.3,
+            210.77,
+            128.7,
+            225.78
+          ],
+          "cellMm": [
+            106.3,
+            206.17,
+            128.7,
+            225.78
+          ]
+        },
+        {
+          "char": "ௌ",
+          "codepoint": "U+0BCC",
+          "group": "உயிர்மெய் · Signs",
+          "isMark": true,
+          "markRole": "circum",
+          "boxMm": [
+            131.3,
+            210.77,
+            153.7,
+            225.78
+          ],
+          "cellMm": [
+            131.3,
+            206.17,
+            153.7,
+            225.78
+          ]
+        },
+        {
+          "char": "்",
+          "codepoint": "U+0BCD",
+          "group": "உயிர்மெய் · Signs",
+          "isMark": true,
+          "markRole": "upper",
+          "boxMm": [
+            156.3,
+            210.77,
+            178.7,
+            225.78
+          ],
+          "cellMm": [
+            156.3,
+            206.17,
+            178.7,
+            225.78
+          ]
+        },
+        {
+          "char": "௦",
+          "codepoint": "U+0BE6",
+          "group": "எண்கள் · Numerals",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            43.8,
+            237.98,
+            66.2,
+            252.99
+          ],
+          "cellMm": [
+            43.8,
+            233.38,
+            66.2,
+            252.99
+          ]
+        },
+        {
+          "char": "௧",
+          "codepoint": "U+0BE7",
+          "group": "எண்கள் · Numerals",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            68.8,
+            237.98,
+            91.2,
+            252.99
+          ],
+          "cellMm": [
+            68.8,
+            233.38,
+            91.2,
+            252.99
+          ]
+        },
+        {
+          "char": "௨",
+          "codepoint": "U+0BE8",
+          "group": "எண்கள் · Numerals",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            93.8,
+            237.98,
+            116.2,
+            252.99
+          ],
+          "cellMm": [
+            93.8,
+            233.38,
+            116.2,
+            252.99
+          ]
+        },
+        {
+          "char": "௩",
+          "codepoint": "U+0BE9",
+          "group": "எண்கள் · Numerals",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            118.8,
+            237.98,
+            141.2,
+            252.99
+          ],
+          "cellMm": [
+            118.8,
+            233.38,
+            141.2,
+            252.99
+          ]
+        },
+        {
+          "char": "௪",
+          "codepoint": "U+0BEA",
+          "group": "எண்கள் · Numerals",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            143.8,
+            237.98,
+            166.2,
+            252.99
+          ],
+          "cellMm": [
+            143.8,
+            233.38,
+            166.2,
+            252.99
+          ]
+        },
+        {
+          "char": "௫",
+          "codepoint": "U+0BEB",
+          "group": "எண்கள் · Numerals",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            43.8,
+            259.49,
+            66.2,
+            274.5
+          ],
+          "cellMm": [
+            43.8,
+            254.89,
+            66.2,
+            274.5
+          ]
+        },
+        {
+          "char": "௬",
+          "codepoint": "U+0BEC",
+          "group": "எண்கள் · Numerals",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            68.8,
+            259.49,
+            91.2,
+            274.5
+          ],
+          "cellMm": [
+            68.8,
+            254.89,
+            91.2,
+            274.5
+          ]
+        },
+        {
+          "char": "௭",
+          "codepoint": "U+0BED",
+          "group": "எண்கள் · Numerals",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            93.8,
+            259.49,
+            116.2,
+            274.5
+          ],
+          "cellMm": [
+            93.8,
+            254.89,
+            116.2,
+            274.5
+          ]
+        },
+        {
+          "char": "௮",
+          "codepoint": "U+0BEE",
+          "group": "எண்கள் · Numerals",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            118.8,
+            259.49,
+            141.2,
+            274.5
+          ],
+          "cellMm": [
+            118.8,
+            254.89,
+            141.2,
+            274.5
+          ]
+        },
+        {
+          "char": "௯",
+          "codepoint": "U+0BEF",
+          "group": "எண்கள் · Numerals",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            143.8,
+            259.49,
+            166.2,
+            274.5
+          ],
+          "cellMm": [
+            143.8,
+            254.89,
+            166.2,
+            274.5
+          ]
+        }
+      ]
+    },
+    "te": {
+      "code": "TE-01",
+      "name": "Telugu",
+      "native": "తెలుగు",
+      "glyphCount": 66,
+      "scriptIdBits": [
+        1,
+        0,
+        0,
+        1,
+        1,
+        0
+      ],
+      "pageMm": [
+        210.0,
+        297.0
+      ],
+      "writingBoxSizeMm": [
+        22.4,
+        13.033
+      ],
+      "labelHeightMm": 4.4,
+      "guideRatios": {
+        "asc": 0.14,
+        "mid": 0.32,
+        "base": 0.72,
+        "desc": 0.9
+      },
+      "cells": [
+        {
+          "char": "అ",
+          "codepoint": "U+0C05",
+          "group": "అచ్చులు · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            31.3,
+            42.2,
+            53.7,
+            55.233
+          ],
+          "cellMm": [
+            31.3,
+            37.8,
+            53.7,
+            55.233
+          ]
+        },
+        {
+          "char": "ఆ",
+          "codepoint": "U+0C06",
+          "group": "అచ్చులు · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            56.3,
+            42.2,
+            78.7,
+            55.233
+          ],
+          "cellMm": [
+            56.3,
+            37.8,
+            78.7,
+            55.233
+          ]
+        },
+        {
+          "char": "ఇ",
+          "codepoint": "U+0C07",
+          "group": "అచ్చులు · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            81.3,
+            42.2,
+            103.7,
+            55.233
+          ],
+          "cellMm": [
+            81.3,
+            37.8,
+            103.7,
+            55.233
+          ]
+        },
+        {
+          "char": "ఈ",
+          "codepoint": "U+0C08",
+          "group": "అచ్చులు · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            106.3,
+            42.2,
+            128.7,
+            55.233
+          ],
+          "cellMm": [
+            106.3,
+            37.8,
+            128.7,
+            55.233
+          ]
+        },
+        {
+          "char": "ఉ",
+          "codepoint": "U+0C09",
+          "group": "అచ్చులు · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            131.3,
+            42.2,
+            153.7,
+            55.233
+          ],
+          "cellMm": [
+            131.3,
+            37.8,
+            153.7,
+            55.233
+          ]
+        },
+        {
+          "char": "ఊ",
+          "codepoint": "U+0C0A",
+          "group": "అచ్చులు · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            156.3,
+            42.2,
+            178.7,
+            55.233
+          ],
+          "cellMm": [
+            156.3,
+            37.8,
+            178.7,
+            55.233
+          ]
+        },
+        {
+          "char": "ఋ",
+          "codepoint": "U+0C0B",
+          "group": "అచ్చులు · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            31.3,
+            61.133,
+            53.7,
+            74.167
+          ],
+          "cellMm": [
+            31.3,
+            56.733,
+            53.7,
+            74.167
+          ]
+        },
+        {
+          "char": "ౠ",
+          "codepoint": "U+0C60",
+          "group": "అచ్చులు · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            56.3,
+            61.133,
+            78.7,
+            74.167
+          ],
+          "cellMm": [
+            56.3,
+            56.733,
+            78.7,
+            74.167
+          ]
+        },
+        {
+          "char": "ఎ",
+          "codepoint": "U+0C0E",
+          "group": "అచ్చులు · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            81.3,
+            61.133,
+            103.7,
+            74.167
+          ],
+          "cellMm": [
+            81.3,
+            56.733,
+            103.7,
+            74.167
+          ]
+        },
+        {
+          "char": "ఏ",
+          "codepoint": "U+0C0F",
+          "group": "అచ్చులు · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            106.3,
+            61.133,
+            128.7,
+            74.167
+          ],
+          "cellMm": [
+            106.3,
+            56.733,
+            128.7,
+            74.167
+          ]
+        },
+        {
+          "char": "ఐ",
+          "codepoint": "U+0C10",
+          "group": "అచ్చులు · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            131.3,
+            61.133,
+            153.7,
+            74.167
+          ],
+          "cellMm": [
+            131.3,
+            56.733,
+            153.7,
+            74.167
+          ]
+        },
+        {
+          "char": "ఒ",
+          "codepoint": "U+0C12",
+          "group": "అచ్చులు · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            156.3,
+            61.133,
+            178.7,
+            74.167
+          ],
+          "cellMm": [
+            156.3,
+            56.733,
+            178.7,
+            74.167
+          ]
+        },
+        {
+          "char": "ఓ",
+          "codepoint": "U+0C13",
+          "group": "అచ్చులు · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            43.8,
+            80.067,
+            66.2,
+            93.1
+          ],
+          "cellMm": [
+            43.8,
+            75.667,
+            66.2,
+            93.1
+          ]
+        },
+        {
+          "char": "ఔ",
+          "codepoint": "U+0C14",
+          "group": "అచ్చులు · Vowels",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            68.8,
+            80.067,
+            91.2,
+            93.1
+          ],
+          "cellMm": [
+            68.8,
+            75.667,
+            91.2,
+            93.1
+          ]
+        },
+        {
+          "char": "ం",
+          "codepoint": "U+0C02",
+          "group": "అచ్చులు · Vowels",
+          "isMark": true,
+          "markRole": "post",
+          "boxMm": [
+            93.8,
+            80.067,
+            116.2,
+            93.1
+          ],
+          "cellMm": [
+            93.8,
+            75.667,
+            116.2,
+            93.1
+          ]
+        },
+        {
+          "char": "ః",
+          "codepoint": "U+0C03",
+          "group": "అచ్చులు · Vowels",
+          "isMark": true,
+          "markRole": "post",
+          "boxMm": [
+            118.8,
+            80.067,
+            141.2,
+            93.1
+          ],
+          "cellMm": [
+            118.8,
+            75.667,
+            141.2,
+            93.1
+          ]
+        },
+        {
+          "char": "ఁ",
+          "codepoint": "U+0C01",
+          "group": "అచ్చులు · Vowels",
+          "isMark": true,
+          "markRole": "upper",
+          "boxMm": [
+            143.8,
+            80.067,
+            166.2,
+            93.1
+          ],
+          "cellMm": [
+            143.8,
+            75.667,
+            166.2,
+            93.1
+          ]
+        },
+        {
+          "char": "క",
+          "codepoint": "U+0C15",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            43.8,
+            104.5,
+            66.2,
+            117.533
+          ],
+          "cellMm": [
+            43.8,
+            100.1,
+            66.2,
+            117.533
+          ]
+        },
+        {
+          "char": "ఖ",
+          "codepoint": "U+0C16",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            68.8,
+            104.5,
+            91.2,
+            117.533
+          ],
+          "cellMm": [
+            68.8,
+            100.1,
+            91.2,
+            117.533
+          ]
+        },
+        {
+          "char": "గ",
+          "codepoint": "U+0C17",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            93.8,
+            104.5,
+            116.2,
+            117.533
+          ],
+          "cellMm": [
+            93.8,
+            100.1,
+            116.2,
+            117.533
+          ]
+        },
+        {
+          "char": "ఘ",
+          "codepoint": "U+0C18",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            118.8,
+            104.5,
+            141.2,
+            117.533
+          ],
+          "cellMm": [
+            118.8,
+            100.1,
+            141.2,
+            117.533
+          ]
+        },
+        {
+          "char": "ఙ",
+          "codepoint": "U+0C19",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            143.8,
+            104.5,
+            166.2,
+            117.533
+          ],
+          "cellMm": [
+            143.8,
+            100.1,
+            166.2,
+            117.533
+          ]
+        },
+        {
+          "char": "చ",
+          "codepoint": "U+0C1A",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            43.8,
+            123.433,
+            66.2,
+            136.467
+          ],
+          "cellMm": [
+            43.8,
+            119.033,
+            66.2,
+            136.467
+          ]
+        },
+        {
+          "char": "ఛ",
+          "codepoint": "U+0C1B",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            68.8,
+            123.433,
+            91.2,
+            136.467
+          ],
+          "cellMm": [
+            68.8,
+            119.033,
+            91.2,
+            136.467
+          ]
+        },
+        {
+          "char": "జ",
+          "codepoint": "U+0C1C",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            93.8,
+            123.433,
+            116.2,
+            136.467
+          ],
+          "cellMm": [
+            93.8,
+            119.033,
+            116.2,
+            136.467
+          ]
+        },
+        {
+          "char": "ఝ",
+          "codepoint": "U+0C1D",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            118.8,
+            123.433,
+            141.2,
+            136.467
+          ],
+          "cellMm": [
+            118.8,
+            119.033,
+            141.2,
+            136.467
+          ]
+        },
+        {
+          "char": "ఞ",
+          "codepoint": "U+0C1E",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            143.8,
+            123.433,
+            166.2,
+            136.467
+          ],
+          "cellMm": [
+            143.8,
+            119.033,
+            166.2,
+            136.467
+          ]
+        },
+        {
+          "char": "ట",
+          "codepoint": "U+0C1F",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            43.8,
+            142.367,
+            66.2,
+            155.4
+          ],
+          "cellMm": [
+            43.8,
+            137.967,
+            66.2,
+            155.4
+          ]
+        },
+        {
+          "char": "ఠ",
+          "codepoint": "U+0C20",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            68.8,
+            142.367,
+            91.2,
+            155.4
+          ],
+          "cellMm": [
+            68.8,
+            137.967,
+            91.2,
+            155.4
+          ]
+        },
+        {
+          "char": "డ",
+          "codepoint": "U+0C21",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            93.8,
+            142.367,
+            116.2,
+            155.4
+          ],
+          "cellMm": [
+            93.8,
+            137.967,
+            116.2,
+            155.4
+          ]
+        },
+        {
+          "char": "ఢ",
+          "codepoint": "U+0C22",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            118.8,
+            142.367,
+            141.2,
+            155.4
+          ],
+          "cellMm": [
+            118.8,
+            137.967,
+            141.2,
+            155.4
+          ]
+        },
+        {
+          "char": "ణ",
+          "codepoint": "U+0C23",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            143.8,
+            142.367,
+            166.2,
+            155.4
+          ],
+          "cellMm": [
+            143.8,
+            137.967,
+            166.2,
+            155.4
+          ]
+        },
+        {
+          "char": "త",
+          "codepoint": "U+0C24",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            43.8,
+            161.3,
+            66.2,
+            174.333
+          ],
+          "cellMm": [
+            43.8,
+            156.9,
+            66.2,
+            174.333
+          ]
+        },
+        {
+          "char": "థ",
+          "codepoint": "U+0C25",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            68.8,
+            161.3,
+            91.2,
+            174.333
+          ],
+          "cellMm": [
+            68.8,
+            156.9,
+            91.2,
+            174.333
+          ]
+        },
+        {
+          "char": "ద",
+          "codepoint": "U+0C26",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            93.8,
+            161.3,
+            116.2,
+            174.333
+          ],
+          "cellMm": [
+            93.8,
+            156.9,
+            116.2,
+            174.333
+          ]
+        },
+        {
+          "char": "ధ",
+          "codepoint": "U+0C27",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            118.8,
+            161.3,
+            141.2,
+            174.333
+          ],
+          "cellMm": [
+            118.8,
+            156.9,
+            141.2,
+            174.333
+          ]
+        },
+        {
+          "char": "న",
+          "codepoint": "U+0C28",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            143.8,
+            161.3,
+            166.2,
+            174.333
+          ],
+          "cellMm": [
+            143.8,
+            156.9,
+            166.2,
+            174.333
+          ]
+        },
+        {
+          "char": "ప",
+          "codepoint": "U+0C2A",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            43.8,
+            180.233,
+            66.2,
+            193.267
+          ],
+          "cellMm": [
+            43.8,
+            175.833,
+            66.2,
+            193.267
+          ]
+        },
+        {
+          "char": "ఫ",
+          "codepoint": "U+0C2B",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            68.8,
+            180.233,
+            91.2,
+            193.267
+          ],
+          "cellMm": [
+            68.8,
+            175.833,
+            91.2,
+            193.267
+          ]
+        },
+        {
+          "char": "బ",
+          "codepoint": "U+0C2C",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            93.8,
+            180.233,
+            116.2,
+            193.267
+          ],
+          "cellMm": [
+            93.8,
+            175.833,
+            116.2,
+            193.267
+          ]
+        },
+        {
+          "char": "భ",
+          "codepoint": "U+0C2D",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            118.8,
+            180.233,
+            141.2,
+            193.267
+          ],
+          "cellMm": [
+            118.8,
+            175.833,
+            141.2,
+            193.267
+          ]
+        },
+        {
+          "char": "మ",
+          "codepoint": "U+0C2E",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            143.8,
+            180.233,
+            166.2,
+            193.267
+          ],
+          "cellMm": [
+            143.8,
+            175.833,
+            166.2,
+            193.267
+          ]
+        },
+        {
+          "char": "య",
+          "codepoint": "U+0C2F",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            43.8,
+            199.167,
+            66.2,
+            212.2
+          ],
+          "cellMm": [
+            43.8,
+            194.767,
+            66.2,
+            212.2
+          ]
+        },
+        {
+          "char": "ర",
+          "codepoint": "U+0C30",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            68.8,
+            199.167,
+            91.2,
+            212.2
+          ],
+          "cellMm": [
+            68.8,
+            194.767,
+            91.2,
+            212.2
+          ]
+        },
+        {
+          "char": "ల",
+          "codepoint": "U+0C32",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            93.8,
+            199.167,
+            116.2,
+            212.2
+          ],
+          "cellMm": [
+            93.8,
+            194.767,
+            116.2,
+            212.2
+          ]
+        },
+        {
+          "char": "వ",
+          "codepoint": "U+0C35",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            118.8,
+            199.167,
+            141.2,
+            212.2
+          ],
+          "cellMm": [
+            118.8,
+            194.767,
+            141.2,
+            212.2
+          ]
+        },
+        {
+          "char": "శ",
+          "codepoint": "U+0C36",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            143.8,
+            199.167,
+            166.2,
+            212.2
+          ],
+          "cellMm": [
+            143.8,
+            194.767,
+            166.2,
+            212.2
+          ]
+        },
+        {
+          "char": "ష",
+          "codepoint": "U+0C37",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            43.8,
+            218.1,
+            66.2,
+            231.133
+          ],
+          "cellMm": [
+            43.8,
+            213.7,
+            66.2,
+            231.133
+          ]
+        },
+        {
+          "char": "స",
+          "codepoint": "U+0C38",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            68.8,
+            218.1,
+            91.2,
+            231.133
+          ],
+          "cellMm": [
+            68.8,
+            213.7,
+            91.2,
+            231.133
+          ]
+        },
+        {
+          "char": "హ",
+          "codepoint": "U+0C39",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            93.8,
+            218.1,
+            116.2,
+            231.133
+          ],
+          "cellMm": [
+            93.8,
+            213.7,
+            116.2,
+            231.133
+          ]
+        },
+        {
+          "char": "ళ",
+          "codepoint": "U+0C33",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            118.8,
+            218.1,
+            141.2,
+            231.133
+          ],
+          "cellMm": [
+            118.8,
+            213.7,
+            141.2,
+            231.133
+          ]
+        },
+        {
+          "char": "ఱ",
+          "codepoint": "U+0C31",
+          "group": "హల్లులు · Consonants",
+          "isMark": false,
+          "markRole": null,
+          "boxMm": [
+            143.8,
+            218.1,
+            166.2,
+            231.133
+          ],
+          "cellMm": [
+            143.8,
+            213.7,
+            166.2,
+            231.133
+          ]
+        },
+        {
+          "char": "ా",
+          "codepoint": "U+0C3E",
+          "group": "గుణింతాలు · Signs",
+          "isMark": true,
+          "markRole": "post",
+          "boxMm": [
+            18.8,
+            242.533,
+            41.2,
+            255.567
+          ],
+          "cellMm": [
+            18.8,
+            238.133,
+            41.2,
+            255.567
+          ]
+        },
+        {
+          "char": "ి",
+          "codepoint": "U+0C3F",
+          "group": "గుణింతాలు · Signs",
+          "isMark": true,
+          "markRole": "upper",
+          "boxMm": [
+            43.8,
+            242.533,
+            66.2,
+            255.567
+          ],
+          "cellMm": [
+            43.8,
+            238.133,
+            66.2,
+            255.567
+          ]
+        },
+        {
+          "char": "ీ",
+          "codepoint": "U+0C40",
+          "group": "గుణింతాలు · Signs",
+          "isMark": true,
+          "markRole": "upper",
+          "boxMm": [
+            68.8,
+            242.533,
+            91.2,
+            255.567
+          ],
+          "cellMm": [
+            68.8,
+            238.133,
+            91.2,
+            255.567
+          ]
+        },
+        {
+          "char": "ు",
+          "codepoint": "U+0C41",
+          "group": "గుణింతాలు · Signs",
+          "isMark": true,
+          "markRole": "lower",
+          "boxMm": [
+            93.8,
+            242.533,
+            116.2,
+            255.567
+          ],
+          "cellMm": [
+            93.8,
+            238.133,
+            116.2,
+            255.567
+          ]
+        },
+        {
+          "char": "ూ",
+          "codepoint": "U+0C42",
+          "group": "గుణింతాలు · Signs",
+          "isMark": true,
+          "markRole": "lower",
+          "boxMm": [
+            118.8,
+            242.533,
+            141.2,
+            255.567
+          ],
+          "cellMm": [
+            118.8,
+            238.133,
+            141.2,
+            255.567
+          ]
+        },
+        {
+          "char": "ృ",
+          "codepoint": "U+0C43",
+          "group": "గుణింతాలు · Signs",
+          "isMark": true,
+          "markRole": "lower",
+          "boxMm": [
+            143.8,
+            242.533,
+            166.2,
+            255.567
+          ],
+          "cellMm": [
+            143.8,
+            238.133,
+            166.2,
+            255.567
+          ]
+        },
+        {
+          "char": "ౄ",
+          "codepoint": "U+0C44",
+          "group": "గుణింతాలు · Signs",
+          "isMark": true,
+          "markRole": "lower",
+          "boxMm": [
+            168.8,
+            242.533,
+            191.2,
+            255.567
+          ],
+          "cellMm": [
+            168.8,
+            238.133,
+            191.2,
+            255.567
+          ]
+        },
+        {
+          "char": "ె",
+          "codepoint": "U+0C46",
+          "group": "గుణింతాలు · Signs",
+          "isMark": true,
+          "markRole": "upper",
+          "boxMm": [
+            18.8,
+            261.467,
+            41.2,
+            274.5
+          ],
+          "cellMm": [
+            18.8,
+            257.067,
+            41.2,
+            274.5
+          ]
+        },
+        {
+          "char": "ే",
+          "codepoint": "U+0C47",
+          "group": "గుణింతాలు · Signs",
+          "isMark": true,
+          "markRole": "upper",
+          "boxMm": [
+            43.8,
+            261.467,
+            66.2,
+            274.5
+          ],
+          "cellMm": [
+            43.8,
+            257.067,
+            66.2,
+            274.5
+          ]
+        },
+        {
+          "char": "ై",
+          "codepoint": "U+0C48",
+          "group": "గుణింతాలు · Signs",
+          "isMark": true,
+          "markRole": "upper",
+          "boxMm": [
+            68.8,
+            261.467,
+            91.2,
+            274.5
+          ],
+          "cellMm": [
+            68.8,
+            257.067,
+            91.2,
+            274.5
+          ]
+        },
+        {
+          "char": "ొ",
+          "codepoint": "U+0C4A",
+          "group": "గుణింతాలు · Signs",
+          "isMark": true,
+          "markRole": "upper",
+          "boxMm": [
+            93.8,
+            261.467,
+            116.2,
+            274.5
+          ],
+          "cellMm": [
+            93.8,
+            257.067,
+            116.2,
+            274.5
+          ]
+        },
+        {
+          "char": "ో",
+          "codepoint": "U+0C4B",
+          "group": "గుణింతాలు · Signs",
+          "isMark": true,
+          "markRole": "upper",
+          "boxMm": [
+            118.8,
+            261.467,
+            141.2,
+            274.5
+          ],
+          "cellMm": [
+            118.8,
+            257.067,
+            141.2,
+            274.5
+          ]
+        },
+        {
+          "char": "ౌ",
+          "codepoint": "U+0C4C",
+          "group": "గుణింతాలు · Signs",
+          "isMark": true,
+          "markRole": "upper",
+          "boxMm": [
+            143.8,
+            261.467,
+            166.2,
+            274.5
+          ],
+          "cellMm": [
+            143.8,
+            257.067,
+            166.2,
+            274.5
+          ]
+        },
+        {
+          "char": "్",
+          "codepoint": "U+0C4D",
+          "group": "గుణింతాలు · Signs",
+          "isMark": true,
+          "markRole": "lower",
+          "boxMm": [
+            168.8,
+            261.467,
+            191.2,
+            274.5
+          ],
+          "cellMm": [
+            168.8,
+            257.067,
+            191.2,
+            274.5
+          ]
+        }
+      ]
+    }
+  }
+}

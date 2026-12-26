@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="210mm" height="297mm" viewBox="0 0 210 297" shape-rendering="geometricPrecision">
+  <title>INKARI English Handwriting Guideline Sheet (EN-01)</title>
+  <rect x="0" y="0" width="210" height="297" fill="#FFFFFF"/>
+  <g id="fiducials">
+    <rect data-fiducial="top_left" x="7.50" y="7.50" width="7.50" height="7.50" fill="#000000"/>
+    <rect data-fiducial="top_right" x="195.00" y="7.50" width="7.50" height="7.50" fill="#000000"/>
+    <rect data-fiducial="bottom_left" x="7.50" y="282.00" width="7.50" height="7.50" fill="#000000"/>
+    <rect data-fiducial="bottom_right" x="195.00" y="282.00" width="7.50" height="7.50" fill="#000000"/>
+    <rect data-fiducial="orientation_bar" x="28.00" y="9.80" width="106.00" height="2.40" fill="#000000"/>
+    <rect data-script-bit="4" x="156.80" y="9.80" width="3.80" height="2.40" fill="#000000"/>
+    <rect data-script-bit="5" x="161.50" y="9.80" width="3.80" height="2.40" fill="#000000"/>
+  </g>
+  <g id="header">
+    <g transform="translate(15.00, 19.6) scale(0.021094)"><path d="M44 36H96V108H160V36H192L212 56V220H160V148L128 180L96 148V220H44Z" fill="#141414"/></g>
+    <text x="22.20" y="23.8" font-family="Georgia, 'Times New Roman', serif" font-size="4.4" letter-spacing="0.28" fill="#141414">INKARI</text>
+    <line x1="42.50" y1="20.0" x2="42.50" y2="24.6" stroke="#C8C8C8" stroke-width="0.22"/>
+    <text x="45.80" y="23.8" font-family="Georgia, 'Times New Roman', serif" font-size="4.2" fill="#141414">English</text>
+    <text x="195.00" y="23.6" text-anchor="end" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="2.05" fill="#787878">Black pen · write on the faint line · keep 4 black corners in frame</text>
+    <line x1="15.00" y1="27.8" x2="195.00" y2="27.8" stroke="#EAEAEA" stroke-width="0.24"/>
+  </g>
+  <g id="glyph-grid">
+    <text x="15.10" y="36.75" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="1.95" letter-spacing="0.14" fill="#9A9A9A">Uppercase</text>
+    <text x="13.60" y="48.39" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="1.3" fill="#9A9A9A">x</text>
+    <text x="13.60" y="54.27" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="1.3" fill="#B65C55">base</text>
+    <text x="15.65" y="39.50" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">A</text>
+    <path d="M 15.10 43.85 V 42.40 H 16.55 M 29.65 42.40 H 31.10 V 43.85 M 31.10 56.42 V 57.87 H 29.65 M 16.55 57.87 H 15.10 V 56.42" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="15.75" y1="47.97" x2="30.45" y2="47.97" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="15.75" y1="53.85" x2="30.45" y2="53.85" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="33.85" y="39.50" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">B</text>
+    <path d="M 33.30 43.85 V 42.40 H 34.75 M 47.85 42.40 H 49.30 V 43.85 M 49.30 56.42 V 57.87 H 47.85 M 34.75 57.87 H 33.30 V 56.42" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="33.95" y1="47.97" x2="48.65" y2="47.97" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="33.95" y1="53.85" x2="48.65" y2="53.85" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="52.05" y="39.50" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">C</text>
+    <path d="M 51.50 43.85 V 42.40 H 52.95 M 66.05 42.40 H 67.50 V 43.85 M 67.50 56.42 V 57.87 H 66.05 M 52.95 57.87 H 51.50 V 56.42" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="52.15" y1="47.97" x2="66.85" y2="47.97" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="52.15" y1="53.85" x2="66.85" y2="53.85" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="70.25" y="39.50" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">D</text>
+    <path d="M 69.70 43.85 V 42.40 H 71.15 M 84.25 42.40 H 85.70 V 43.85 M 85.70 56.42 V 57.87 H 84.25 M 71.15 57.87 H 69.70 V 56.42" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="70.35" y1="47.97" x2="85.05" y2="47.97" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="70.35" y1="53.85" x2="85.05" y2="53.85" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="88.45" y="39.50" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">E</text>
+    <path d="M 87.90 43.85 V 42.40 H 89.35 M 102.45 42.40 H 103.90 V 43.85 M 103.90 56.42 V 57.87 H 102.45 M 89.35 57.87 H 87.90 V 56.42" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="88.55" y1="47.97" x2="103.25" y2="47.97" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="88.55" y1="53.85" x2="103.25" y2="53.85" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="106.65" y="39.50" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">F</text>
+    <path d="M 106.10 43.85 V 42.40 H 107.55 M 120.65 42.40 H 122.10 V 43.85 M 122.10 56.42 V 57.87 H 120.65 M 107.55 57.87 H 106.10 V 56.42" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="106.75" y1="47.97" x2="121.45" y2="47.97" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="106.75" y1="53.85" x2="121.45" y2="53.85" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="124.85" y="39.50" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">G</text>
+    <path d="M 124.30 43.85 V 42.40 H 125.75 M 138.85 42.40 H 140.30 V 43.85 M 140.30 56.42 V 57.87 H 138.85 M 125.75 57.87 H 124.30 V 56.42" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="124.95" y1="47.97" x2="139.65" y2="47.97" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="124.95" y1="53.85" x2="139.65" y2="53.85" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="143.05" y="39.50" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">H</text>
+    <path d="M 142.50 43.85 V 42.40 H 143.95 M 157.05 42.40 H 158.50 V 43.85 M 158.50 56.42 V 57.87 H 157.05 M 143.95 57.87 H 142.50 V 56.42" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="143.15" y1="47.97" x2="157.85" y2="47.97" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="143.15" y1="53.85" x2="157.85" y2="53.85" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="161.25" y="39.50" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">I</text>
+    <path d="M 160.70 43.85 V 42.40 H 162.15 M 175.25 42.40 H 176.70 V 43.85 M 176.70 56.42 V 57.87 H 175.25 M 162.15 57.87 H 160.70 V 56.42" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="161.35" y1="47.97" x2="176.05" y2="47.97" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="161.35" y1="53.85" x2="176.05" y2="53.85" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="179.45" y="39.50" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">J</text>
+    <path d="M 178.90 43.85 V 42.40 H 180.35 M 193.45 42.40 H 194.90 V 43.85 M 194.90 56.42 V 57.87 H 193.45 M 180.35 57.87 H 178.90 V 56.42" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="179.55" y1="47.97" x2="194.25" y2="47.97" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="179.55" y1="53.85" x2="194.25" y2="53.85" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="15.65" y="61.67" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">K</text>
+    <path d="M 15.10 66.02 V 64.57 H 16.55 M 29.65 64.57 H 31.10 V 66.02 M 31.10 78.59 V 80.04 H 29.65 M 16.55 80.04 H 15.10 V 78.59" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="15.75" y1="70.14" x2="30.45" y2="70.14" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="15.75" y1="76.02" x2="30.45" y2="76.02" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="33.85" y="61.67" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">L</text>
+    <path d="M 33.30 66.02 V 64.57 H 34.75 M 47.85 64.57 H 49.30 V 66.02 M 49.30 78.59 V 80.04 H 47.85 M 34.75 80.04 H 33.30 V 78.59" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="33.95" y1="70.14" x2="48.65" y2="70.14" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="33.95" y1="76.02" x2="48.65" y2="76.02" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="52.05" y="61.67" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">M</text>
+    <path d="M 51.50 66.02 V 64.57 H 52.95 M 66.05 64.57 H 67.50 V 66.02 M 67.50 78.59 V 80.04 H 66.05 M 52.95 80.04 H 51.50 V 78.59" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="52.15" y1="70.14" x2="66.85" y2="70.14" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="52.15" y1="76.02" x2="66.85" y2="76.02" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="70.25" y="61.67" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">N</text>
+    <path d="M 69.70 66.02 V 64.57 H 71.15 M 84.25 64.57 H 85.70 V 66.02 M 85.70 78.59 V 80.04 H 84.25 M 71.15 80.04 H 69.70 V 78.59" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="70.35" y1="70.14" x2="85.05" y2="70.14" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="70.35" y1="76.02" x2="85.05" y2="76.02" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="88.45" y="61.67" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">O</text>
+    <path d="M 87.90 66.02 V 64.57 H 89.35 M 102.45 64.57 H 103.90 V 66.02 M 103.90 78.59 V 80.04 H 102.45 M 89.35 80.04 H 87.90 V 78.59" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="88.55" y1="70.14" x2="103.25" y2="70.14" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="88.55" y1="76.02" x2="103.25" y2="76.02" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="106.65" y="61.67" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">P</text>
+    <path d="M 106.10 66.02 V 64.57 H 107.55 M 120.65 64.57 H 122.10 V 66.02 M 122.10 78.59 V 80.04 H 120.65 M 107.55 80.04 H 106.10 V 78.59" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="106.75" y1="70.14" x2="121.45" y2="70.14" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="106.75" y1="76.02" x2="121.45" y2="76.02" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="124.85" y="61.67" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">Q</text>
+    <path d="M 124.30 66.02 V 64.57 H 125.75 M 138.85 64.57 H 140.30 V 66.02 M 140.30 78.59 V 80.04 H 138.85 M 125.75 80.04 H 124.30 V 78.59" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="124.95" y1="70.14" x2="139.65" y2="70.14" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="124.95" y1="76.02" x2="139.65" y2="76.02" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="143.05" y="61.67" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">R</text>
+    <path d="M 142.50 66.02 V 64.57 H 143.95 M 157.05 64.57 H 158.50 V 66.02 M 158.50 78.59 V 80.04 H 157.05 M 143.95 80.04 H 142.50 V 78.59" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="143.15" y1="70.14" x2="157.85" y2="70.14" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="143.15" y1="76.02" x2="157.85" y2="76.02" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="161.25" y="61.67" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">S</text>
+    <path d="M 160.70 66.02 V 64.57 H 162.15 M 175.25 64.57 H 176.70 V 66.02 M 176.70 78.59 V 80.04 H 175.25 M 162.15 80.04 H 160.70 V 78.59" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="161.35" y1="70.14" x2="176.05" y2="70.14" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="161.35" y1="76.02" x2="176.05" y2="76.02" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="179.45" y="61.67" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">T</text>
+    <path d="M 178.90 66.02 V 64.57 H 180.35 M 193.45 64.57 H 194.90 V 66.02 M 194.90 78.59 V 80.04 H 193.45 M 180.35 80.04 H 178.90 V 78.59" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="179.55" y1="70.14" x2="194.25" y2="70.14" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="179.55" y1="76.02" x2="194.25" y2="76.02" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="15.65" y="83.84" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">U</text>
+    <path d="M 15.10 88.19 V 86.74 H 16.55 M 29.65 86.74 H 31.10 V 88.19 M 31.10 100.76 V 102.21 H 29.65 M 16.55 102.21 H 15.10 V 100.76" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="15.75" y1="92.31" x2="30.45" y2="92.31" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="15.75" y1="98.19" x2="30.45" y2="98.19" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="33.85" y="83.84" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">V</text>
+    <path d="M 33.30 88.19 V 86.74 H 34.75 M 47.85 86.74 H 49.30 V 88.19 M 49.30 100.76 V 102.21 H 47.85 M 34.75 102.21 H 33.30 V 100.76" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="33.95" y1="92.31" x2="48.65" y2="92.31" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="33.95" y1="98.19" x2="48.65" y2="98.19" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="52.05" y="83.84" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">W</text>
+    <path d="M 51.50 88.19 V 86.74 H 52.95 M 66.05 86.74 H 67.50 V 88.19 M 67.50 100.76 V 102.21 H 66.05 M 52.95 102.21 H 51.50 V 100.76" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="52.15" y1="92.31" x2="66.85" y2="92.31" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="52.15" y1="98.19" x2="66.85" y2="98.19" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="70.25" y="83.84" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">X</text>
+    <path d="M 69.70 88.19 V 86.74 H 71.15 M 84.25 86.74 H 85.70 V 88.19 M 85.70 100.76 V 102.21 H 84.25 M 71.15 102.21 H 69.70 V 100.76" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="70.35" y1="92.31" x2="85.05" y2="92.31" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="70.35" y1="98.19" x2="85.05" y2="98.19" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="88.45" y="83.84" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">Y</text>
+    <path d="M 87.90 88.19 V 86.74 H 89.35 M 102.45 86.74 H 103.90 V 88.19 M 103.90 100.76 V 102.21 H 102.45 M 89.35 102.21 H 87.90 V 100.76" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="88.55" y1="92.31" x2="103.25" y2="92.31" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="88.55" y1="98.19" x2="103.25" y2="98.19" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="106.65" y="83.84" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">Z</text>
+    <path d="M 106.10 88.19 V 86.74 H 107.55 M 120.65 86.74 H 122.10 V 88.19 M 122.10 100.76 V 102.21 H 120.65 M 107.55 102.21 H 106.10 V 100.76" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="106.75" y1="92.31" x2="121.45" y2="92.31" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="106.75" y1="98.19" x2="121.45" y2="98.19" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="15.10" y="108.96" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="1.95" letter-spacing="0.14" fill="#9A9A9A">Lowercase</text>
+    <text x="15.65" y="111.71" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">a</text>
+    <path d="M 15.10 116.06 V 114.61 H 16.55 M 29.65 114.61 H 31.10 V 116.06 M 31.10 128.63 V 130.08 H 29.65 M 16.55 130.08 H 15.10 V 128.63" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="15.75" y1="120.18" x2="30.45" y2="120.18" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="15.75" y1="126.06" x2="30.45" y2="126.06" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="33.85" y="111.71" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">b</text>
+    <path d="M 33.30 116.06 V 114.61 H 34.75 M 47.85 114.61 H 49.30 V 116.06 M 49.30 128.63 V 130.08 H 47.85 M 34.75 130.08 H 33.30 V 128.63" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="33.95" y1="120.18" x2="48.65" y2="120.18" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="33.95" y1="126.06" x2="48.65" y2="126.06" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="52.05" y="111.71" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">c</text>
+    <path d="M 51.50 116.06 V 114.61 H 52.95 M 66.05 114.61 H 67.50 V 116.06 M 67.50 128.63 V 130.08 H 66.05 M 52.95 130.08 H 51.50 V 128.63" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="52.15" y1="120.18" x2="66.85" y2="120.18" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="52.15" y1="126.06" x2="66.85" y2="126.06" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="70.25" y="111.71" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">d</text>
+    <path d="M 69.70 116.06 V 114.61 H 71.15 M 84.25 114.61 H 85.70 V 116.06 M 85.70 128.63 V 130.08 H 84.25 M 71.15 130.08 H 69.70 V 128.63" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="70.35" y1="120.18" x2="85.05" y2="120.18" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="70.35" y1="126.06" x2="85.05" y2="126.06" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="88.45" y="111.71" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">e</text>
+    <path d="M 87.90 116.06 V 114.61 H 89.35 M 102.45 114.61 H 103.90 V 116.06 M 103.90 128.63 V 130.08 H 102.45 M 89.35 130.08 H 87.90 V 128.63" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="88.55" y1="120.18" x2="103.25" y2="120.18" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="88.55" y1="126.06" x2="103.25" y2="126.06" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="106.65" y="111.71" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">f</text>
+    <path d="M 106.10 116.06 V 114.61 H 107.55 M 120.65 114.61 H 122.10 V 116.06 M 122.10 128.63 V 130.08 H 120.65 M 107.55 130.08 H 106.10 V 128.63" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="106.75" y1="120.18" x2="121.45" y2="120.18" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="106.75" y1="126.06" x2="121.45" y2="126.06" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="124.85" y="111.71" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">g</text>
+    <path d="M 124.30 116.06 V 114.61 H 125.75 M 138.85 114.61 H 140.30 V 116.06 M 140.30 128.63 V 130.08 H 138.85 M 125.75 130.08 H 124.30 V 128.63" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="124.95" y1="120.18" x2="139.65" y2="120.18" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="124.95" y1="126.06" x2="139.65" y2="126.06" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="143.05" y="111.71" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">h</text>
+    <path d="M 142.50 116.06 V 114.61 H 143.95 M 157.05 114.61 H 158.50 V 116.06 M 158.50 128.63 V 130.08 H 157.05 M 143.95 130.08 H 142.50 V 128.63" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="143.15" y1="120.18" x2="157.85" y2="120.18" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="143.15" y1="126.06" x2="157.85" y2="126.06" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="161.25" y="111.71" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">i</text>
+    <path d="M 160.70 116.06 V 114.61 H 162.15 M 175.25 114.61 H 176.70 V 116.06 M 176.70 128.63 V 130.08 H 175.25 M 162.15 130.08 H 160.70 V 128.63" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="161.35" y1="120.18" x2="176.05" y2="120.18" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="161.35" y1="126.06" x2="176.05" y2="126.06" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="179.45" y="111.71" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">j</text>
+    <path d="M 178.90 116.06 V 114.61 H 180.35 M 193.45 114.61 H 194.90 V 116.06 M 194.90 128.63 V 130.08 H 193.45 M 180.35 130.08 H 178.90 V 128.63" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="179.55" y1="120.18" x2="194.25" y2="120.18" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="179.55" y1="126.06" x2="194.25" y2="126.06" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="15.65" y="133.88" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">k</text>
+    <path d="M 15.10 138.23 V 136.78 H 16.55 M 29.65 136.78 H 31.10 V 138.23 M 31.10 150.80 V 152.25 H 29.65 M 16.55 152.25 H 15.10 V 150.80" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="15.75" y1="142.35" x2="30.45" y2="142.35" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="15.75" y1="148.23" x2="30.45" y2="148.23" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="33.85" y="133.88" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">l</text>
+    <path d="M 33.30 138.23 V 136.78 H 34.75 M 47.85 136.78 H 49.30 V 138.23 M 49.30 150.80 V 152.25 H 47.85 M 34.75 152.25 H 33.30 V 150.80" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="33.95" y1="142.35" x2="48.65" y2="142.35" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="33.95" y1="148.23" x2="48.65" y2="148.23" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="52.05" y="133.88" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">m</text>
+    <path d="M 51.50 138.23 V 136.78 H 52.95 M 66.05 136.78 H 67.50 V 138.23 M 67.50 150.80 V 152.25 H 66.05 M 52.95 152.25 H 51.50 V 150.80" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="52.15" y1="142.35" x2="66.85" y2="142.35" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="52.15" y1="148.23" x2="66.85" y2="148.23" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="70.25" y="133.88" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">n</text>
+    <path d="M 69.70 138.23 V 136.78 H 71.15 M 84.25 136.78 H 85.70 V 138.23 M 85.70 150.80 V 152.25 H 84.25 M 71.15 152.25 H 69.70 V 150.80" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="70.35" y1="142.35" x2="85.05" y2="142.35" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="70.35" y1="148.23" x2="85.05" y2="148.23" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="88.45" y="133.88" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">o</text>
+    <path d="M 87.90 138.23 V 136.78 H 89.35 M 102.45 136.78 H 103.90 V 138.23 M 103.90 150.80 V 152.25 H 102.45 M 89.35 152.25 H 87.90 V 150.80" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="88.55" y1="142.35" x2="103.25" y2="142.35" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="88.55" y1="148.23" x2="103.25" y2="148.23" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="106.65" y="133.88" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">p</text>
+    <path d="M 106.10 138.23 V 136.78 H 107.55 M 120.65 136.78 H 122.10 V 138.23 M 122.10 150.80 V 152.25 H 120.65 M 107.55 152.25 H 106.10 V 150.80" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="106.75" y1="142.35" x2="121.45" y2="142.35" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="106.75" y1="148.23" x2="121.45" y2="148.23" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="124.85" y="133.88" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">q</text>
+    <path d="M 124.30 138.23 V 136.78 H 125.75 M 138.85 136.78 H 140.30 V 138.23 M 140.30 150.80 V 152.25 H 138.85 M 125.75 152.25 H 124.30 V 150.80" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="124.95" y1="142.35" x2="139.65" y2="142.35" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="124.95" y1="148.23" x2="139.65" y2="148.23" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="143.05" y="133.88" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">r</text>
+    <path d="M 142.50 138.23 V 136.78 H 143.95 M 157.05 136.78 H 158.50 V 138.23 M 158.50 150.80 V 152.25 H 157.05 M 143.95 152.25 H 142.50 V 150.80" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="143.15" y1="142.35" x2="157.85" y2="142.35" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="143.15" y1="148.23" x2="157.85" y2="148.23" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="161.25" y="133.88" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">s</text>
+    <path d="M 160.70 138.23 V 136.78 H 162.15 M 175.25 136.78 H 176.70 V 138.23 M 176.70 150.80 V 152.25 H 175.25 M 162.15 152.25 H 160.70 V 150.80" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="161.35" y1="142.35" x2="176.05" y2="142.35" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="161.35" y1="148.23" x2="176.05" y2="148.23" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="179.45" y="133.88" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">t</text>
+    <path d="M 178.90 138.23 V 136.78 H 180.35 M 193.45 136.78 H 194.90 V 138.23 M 194.90 150.80 V 152.25 H 193.45 M 180.35 152.25 H 178.90 V 150.80" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="179.55" y1="142.35" x2="194.25" y2="142.35" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="179.55" y1="148.23" x2="194.25" y2="148.23" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="15.65" y="156.05" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">u</text>
+    <path d="M 15.10 160.40 V 158.95 H 16.55 M 29.65 158.95 H 31.10 V 160.40 M 31.10 172.97 V 174.42 H 29.65 M 16.55 174.42 H 15.10 V 172.97" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="15.75" y1="164.52" x2="30.45" y2="164.52" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="15.75" y1="170.40" x2="30.45" y2="170.40" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="33.85" y="156.05" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">v</text>
+    <path d="M 33.30 160.40 V 158.95 H 34.75 M 47.85 158.95 H 49.30 V 160.40 M 49.30 172.97 V 174.42 H 47.85 M 34.75 174.42 H 33.30 V 172.97" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="33.95" y1="164.52" x2="48.65" y2="164.52" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="33.95" y1="170.40" x2="48.65" y2="170.40" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="52.05" y="156.05" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">w</text>
+    <path d="M 51.50 160.40 V 158.95 H 52.95 M 66.05 158.95 H 67.50 V 160.40 M 67.50 172.97 V 174.42 H 66.05 M 52.95 174.42 H 51.50 V 172.97" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="52.15" y1="164.52" x2="66.85" y2="164.52" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="52.15" y1="170.40" x2="66.85" y2="170.40" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="70.25" y="156.05" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">x</text>
+    <path d="M 69.70 160.40 V 158.95 H 71.15 M 84.25 158.95 H 85.70 V 160.40 M 85.70 172.97 V 174.42 H 84.25 M 71.15 174.42 H 69.70 V 172.97" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="70.35" y1="164.52" x2="85.05" y2="164.52" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="70.35" y1="170.40" x2="85.05" y2="170.40" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="88.45" y="156.05" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">y</text>
+    <path d="M 87.90 160.40 V 158.95 H 89.35 M 102.45 158.95 H 103.90 V 160.40 M 103.90 172.97 V 174.42 H 102.45 M 89.35 174.42 H 87.90 V 172.97" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="88.55" y1="164.52" x2="103.25" y2="164.52" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="88.55" y1="170.40" x2="103.25" y2="170.40" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="106.65" y="156.05" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">z</text>
+    <path d="M 106.10 160.40 V 158.95 H 107.55 M 120.65 158.95 H 122.10 V 160.40 M 122.10 172.97 V 174.42 H 120.65 M 107.55 174.42 H 106.10 V 172.97" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="106.75" y1="164.52" x2="121.45" y2="164.52" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="106.75" y1="170.40" x2="121.45" y2="170.40" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="15.10" y="181.17" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="1.95" letter-spacing="0.14" fill="#9A9A9A">Digits</text>
+    <text x="15.65" y="183.92" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">0</text>
+    <path d="M 15.10 188.27 V 186.82 H 16.55 M 29.65 186.82 H 31.10 V 188.27 M 31.10 200.84 V 202.29 H 29.65 M 16.55 202.29 H 15.10 V 200.84" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="15.75" y1="192.39" x2="30.45" y2="192.39" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="15.75" y1="198.27" x2="30.45" y2="198.27" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="33.85" y="183.92" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">1</text>
+    <path d="M 33.30 188.27 V 186.82 H 34.75 M 47.85 186.82 H 49.30 V 188.27 M 49.30 200.84 V 202.29 H 47.85 M 34.75 202.29 H 33.30 V 200.84" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="33.95" y1="192.39" x2="48.65" y2="192.39" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="33.95" y1="198.27" x2="48.65" y2="198.27" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="52.05" y="183.92" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">2</text>
+    <path d="M 51.50 188.27 V 186.82 H 52.95 M 66.05 186.82 H 67.50 V 188.27 M 67.50 200.84 V 202.29 H 66.05 M 52.95 202.29 H 51.50 V 200.84" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="52.15" y1="192.39" x2="66.85" y2="192.39" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="52.15" y1="198.27" x2="66.85" y2="198.27" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="70.25" y="183.92" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">3</text>
+    <path d="M 69.70 188.27 V 186.82 H 71.15 M 84.25 186.82 H 85.70 V 188.27 M 85.70 200.84 V 202.29 H 84.25 M 71.15 202.29 H 69.70 V 200.84" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="70.35" y1="192.39" x2="85.05" y2="192.39" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="70.35" y1="198.27" x2="85.05" y2="198.27" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="88.45" y="183.92" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">4</text>
+    <path d="M 87.90 188.27 V 186.82 H 89.35 M 102.45 186.82 H 103.90 V 188.27 M 103.90 200.84 V 202.29 H 102.45 M 89.35 202.29 H 87.90 V 200.84" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="88.55" y1="192.39" x2="103.25" y2="192.39" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="88.55" y1="198.27" x2="103.25" y2="198.27" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="106.65" y="183.92" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">5</text>
+    <path d="M 106.10 188.27 V 186.82 H 107.55 M 120.65 186.82 H 122.10 V 188.27 M 122.10 200.84 V 202.29 H 120.65 M 107.55 202.29 H 106.10 V 200.84" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="106.75" y1="192.39" x2="121.45" y2="192.39" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="106.75" y1="198.27" x2="121.45" y2="198.27" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="124.85" y="183.92" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">6</text>
+    <path d="M 124.30 188.27 V 186.82 H 125.75 M 138.85 186.82 H 140.30 V 188.27 M 140.30 200.84 V 202.29 H 138.85 M 125.75 202.29 H 124.30 V 200.84" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="124.95" y1="192.39" x2="139.65" y2="192.39" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="124.95" y1="198.27" x2="139.65" y2="198.27" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="143.05" y="183.92" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">7</text>
+    <path d="M 142.50 188.27 V 186.82 H 143.95 M 157.05 186.82 H 158.50 V 188.27 M 158.50 200.84 V 202.29 H 157.05 M 143.95 202.29 H 142.50 V 200.84" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="143.15" y1="192.39" x2="157.85" y2="192.39" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="143.15" y1="198.27" x2="157.85" y2="198.27" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="161.25" y="183.92" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">8</text>
+    <path d="M 160.70 188.27 V 186.82 H 162.15 M 175.25 186.82 H 176.70 V 188.27 M 176.70 200.84 V 202.29 H 175.25 M 162.15 202.29 H 160.70 V 200.84" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="161.35" y1="192.39" x2="176.05" y2="192.39" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="161.35" y1="198.27" x2="176.05" y2="198.27" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="179.45" y="183.92" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">9</text>
+    <path d="M 178.90 188.27 V 186.82 H 180.35 M 193.45 186.82 H 194.90 V 188.27 M 194.90 200.84 V 202.29 H 193.45 M 180.35 202.29 H 178.90 V 200.84" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="179.55" y1="192.39" x2="194.25" y2="192.39" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="179.55" y1="198.27" x2="194.25" y2="198.27" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="15.10" y="209.04" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="1.95" letter-spacing="0.14" fill="#9A9A9A">Symbols</text>
+    <text x="15.65" y="211.79" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">.</text>
+    <path d="M 15.10 216.14 V 214.69 H 16.55 M 29.65 214.69 H 31.10 V 216.14 M 31.10 228.71 V 230.16 H 29.65 M 16.55 230.16 H 15.10 V 228.71" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="15.75" y1="220.26" x2="30.45" y2="220.26" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="15.75" y1="226.14" x2="30.45" y2="226.14" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="33.85" y="211.79" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">,</text>
+    <path d="M 33.30 216.14 V 214.69 H 34.75 M 47.85 214.69 H 49.30 V 216.14 M 49.30 228.71 V 230.16 H 47.85 M 34.75 230.16 H 33.30 V 228.71" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="33.95" y1="220.26" x2="48.65" y2="220.26" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="33.95" y1="226.14" x2="48.65" y2="226.14" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="52.05" y="211.79" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">!</text>
+    <path d="M 51.50 216.14 V 214.69 H 52.95 M 66.05 214.69 H 67.50 V 216.14 M 67.50 228.71 V 230.16 H 66.05 M 52.95 230.16 H 51.50 V 228.71" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="52.15" y1="220.26" x2="66.85" y2="220.26" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="52.15" y1="226.14" x2="66.85" y2="226.14" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="70.25" y="211.79" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">?</text>
+    <path d="M 69.70 216.14 V 214.69 H 71.15 M 84.25 214.69 H 85.70 V 216.14 M 85.70 228.71 V 230.16 H 84.25 M 71.15 230.16 H 69.70 V 228.71" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="70.35" y1="220.26" x2="85.05" y2="220.26" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="70.35" y1="226.14" x2="85.05" y2="226.14" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="88.45" y="211.79" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">&#x27;</text>
+    <path d="M 87.90 216.14 V 214.69 H 89.35 M 102.45 214.69 H 103.90 V 216.14 M 103.90 228.71 V 230.16 H 102.45 M 89.35 230.16 H 87.90 V 228.71" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="88.55" y1="220.26" x2="103.25" y2="220.26" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="88.55" y1="226.14" x2="103.25" y2="226.14" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="106.65" y="211.79" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">&quot;</text>
+    <path d="M 106.10 216.14 V 214.69 H 107.55 M 120.65 214.69 H 122.10 V 216.14 M 122.10 228.71 V 230.16 H 120.65 M 107.55 230.16 H 106.10 V 228.71" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="106.75" y1="220.26" x2="121.45" y2="220.26" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="106.75" y1="226.14" x2="121.45" y2="226.14" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="124.85" y="211.79" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">(</text>
+    <path d="M 124.30 216.14 V 214.69 H 125.75 M 138.85 214.69 H 140.30 V 216.14 M 140.30 228.71 V 230.16 H 138.85 M 125.75 230.16 H 124.30 V 228.71" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="124.95" y1="220.26" x2="139.65" y2="220.26" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="124.95" y1="226.14" x2="139.65" y2="226.14" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="143.05" y="211.79" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">)</text>
+    <path d="M 142.50 216.14 V 214.69 H 143.95 M 157.05 214.69 H 158.50 V 216.14 M 158.50 228.71 V 230.16 H 157.05 M 143.95 230.16 H 142.50 V 228.71" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="143.15" y1="220.26" x2="157.85" y2="220.26" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="143.15" y1="226.14" x2="157.85" y2="226.14" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="161.25" y="211.79" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">-</text>
+    <path d="M 160.70 216.14 V 214.69 H 162.15 M 175.25 214.69 H 176.70 V 216.14 M 176.70 228.71 V 230.16 H 175.25 M 162.15 230.16 H 160.70 V 228.71" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="161.35" y1="220.26" x2="176.05" y2="220.26" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="161.35" y1="226.14" x2="176.05" y2="226.14" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="179.45" y="211.79" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">:</text>
+    <path d="M 178.90 216.14 V 214.69 H 180.35 M 193.45 214.69 H 194.90 V 216.14 M 194.90 228.71 V 230.16 H 193.45 M 180.35 230.16 H 178.90 V 228.71" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="179.55" y1="220.26" x2="194.25" y2="220.26" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="179.55" y1="226.14" x2="194.25" y2="226.14" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="15.65" y="233.96" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">;</text>
+    <path d="M 15.10 238.31 V 236.86 H 16.55 M 29.65 236.86 H 31.10 V 238.31 M 31.10 250.88 V 252.33 H 29.65 M 16.55 252.33 H 15.10 V 250.88" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="15.75" y1="242.43" x2="30.45" y2="242.43" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="15.75" y1="248.31" x2="30.45" y2="248.31" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="33.85" y="233.96" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">@</text>
+    <path d="M 33.30 238.31 V 236.86 H 34.75 M 47.85 236.86 H 49.30 V 238.31 M 49.30 250.88 V 252.33 H 47.85 M 34.75 252.33 H 33.30 V 250.88" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="33.95" y1="242.43" x2="48.65" y2="242.43" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="33.95" y1="248.31" x2="48.65" y2="248.31" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="52.05" y="233.96" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">#</text>
+    <path d="M 51.50 238.31 V 236.86 H 52.95 M 66.05 236.86 H 67.50 V 238.31 M 67.50 250.88 V 252.33 H 66.05 M 52.95 252.33 H 51.50 V 250.88" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="52.15" y1="242.43" x2="66.85" y2="242.43" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="52.15" y1="248.31" x2="66.85" y2="248.31" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="70.25" y="233.96" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">$</text>
+    <path d="M 69.70 238.31 V 236.86 H 71.15 M 84.25 236.86 H 85.70 V 238.31 M 85.70 250.88 V 252.33 H 84.25 M 71.15 252.33 H 69.70 V 250.88" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="70.35" y1="242.43" x2="85.05" y2="242.43" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="70.35" y1="248.31" x2="85.05" y2="248.31" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="88.45" y="233.96" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">%</text>
+    <path d="M 87.90 238.31 V 236.86 H 89.35 M 102.45 236.86 H 103.90 V 238.31 M 103.90 250.88 V 252.33 H 102.45 M 89.35 252.33 H 87.90 V 250.88" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="88.55" y1="242.43" x2="103.25" y2="242.43" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="88.55" y1="248.31" x2="103.25" y2="248.31" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="106.65" y="233.96" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">&amp;</text>
+    <path d="M 106.10 238.31 V 236.86 H 107.55 M 120.65 236.86 H 122.10 V 238.31 M 122.10 250.88 V 252.33 H 120.65 M 107.55 252.33 H 106.10 V 250.88" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="106.75" y1="242.43" x2="121.45" y2="242.43" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="106.75" y1="248.31" x2="121.45" y2="248.31" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="124.85" y="233.96" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">*</text>
+    <path d="M 124.30 238.31 V 236.86 H 125.75 M 138.85 236.86 H 140.30 V 238.31 M 140.30 250.88 V 252.33 H 138.85 M 125.75 252.33 H 124.30 V 250.88" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="124.95" y1="242.43" x2="139.65" y2="242.43" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="124.95" y1="248.31" x2="139.65" y2="248.31" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="143.05" y="233.96" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">+</text>
+    <path d="M 142.50 238.31 V 236.86 H 143.95 M 157.05 236.86 H 158.50 V 238.31 M 158.50 250.88 V 252.33 H 157.05 M 143.95 252.33 H 142.50 V 250.88" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="143.15" y1="242.43" x2="157.85" y2="242.43" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="143.15" y1="248.31" x2="157.85" y2="248.31" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="161.25" y="233.96" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">=</text>
+    <path d="M 160.70 238.31 V 236.86 H 162.15 M 175.25 236.86 H 176.70 V 238.31 M 176.70 250.88 V 252.33 H 175.25 M 162.15 252.33 H 160.70 V 250.88" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="161.35" y1="242.43" x2="176.05" y2="242.43" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="161.35" y1="248.31" x2="176.05" y2="248.31" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="179.45" y="233.96" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">/</text>
+    <path d="M 178.90 238.31 V 236.86 H 180.35 M 193.45 236.86 H 194.90 V 238.31 M 194.90 250.88 V 252.33 H 193.45 M 180.35 252.33 H 178.90 V 250.88" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="179.55" y1="242.43" x2="194.25" y2="242.43" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="179.55" y1="248.31" x2="194.25" y2="248.31" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="15.65" y="256.13" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">\</text>
+    <path d="M 15.10 260.48 V 259.03 H 16.55 M 29.65 259.03 H 31.10 V 260.48 M 31.10 273.05 V 274.50 H 29.65 M 16.55 274.50 H 15.10 V 273.05" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="15.75" y1="264.60" x2="30.45" y2="264.60" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="15.75" y1="270.48" x2="30.45" y2="270.48" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="33.85" y="256.13" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">_</text>
+    <path d="M 33.30 260.48 V 259.03 H 34.75 M 47.85 259.03 H 49.30 V 260.48 M 49.30 273.05 V 274.50 H 47.85 M 34.75 274.50 H 33.30 V 273.05" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="33.95" y1="264.60" x2="48.65" y2="264.60" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="33.95" y1="270.48" x2="48.65" y2="270.48" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="52.05" y="256.13" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">[</text>
+    <path d="M 51.50 260.48 V 259.03 H 52.95 M 66.05 259.03 H 67.50 V 260.48 M 67.50 273.05 V 274.50 H 66.05 M 52.95 274.50 H 51.50 V 273.05" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="52.15" y1="264.60" x2="66.85" y2="264.60" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="52.15" y1="270.48" x2="66.85" y2="270.48" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="70.25" y="256.13" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">]</text>
+    <path d="M 69.70 260.48 V 259.03 H 71.15 M 84.25 259.03 H 85.70 V 260.48 M 85.70 273.05 V 274.50 H 84.25 M 71.15 274.50 H 69.70 V 273.05" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="70.35" y1="264.60" x2="85.05" y2="264.60" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="70.35" y1="270.48" x2="85.05" y2="270.48" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="88.45" y="256.13" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">{</text>
+    <path d="M 87.90 260.48 V 259.03 H 89.35 M 102.45 259.03 H 103.90 V 260.48 M 103.90 273.05 V 274.50 H 102.45 M 89.35 274.50 H 87.90 V 273.05" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="88.55" y1="264.60" x2="103.25" y2="264.60" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="88.55" y1="270.48" x2="103.25" y2="270.48" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="106.65" y="256.13" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">}</text>
+    <path d="M 106.10 260.48 V 259.03 H 107.55 M 120.65 259.03 H 122.10 V 260.48 M 122.10 273.05 V 274.50 H 120.65 M 107.55 274.50 H 106.10 V 273.05" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="106.75" y1="264.60" x2="121.45" y2="264.60" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="106.75" y1="270.48" x2="121.45" y2="270.48" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="124.85" y="256.13" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">&lt;</text>
+    <path d="M 124.30 260.48 V 259.03 H 125.75 M 138.85 259.03 H 140.30 V 260.48 M 140.30 273.05 V 274.50 H 138.85 M 125.75 274.50 H 124.30 V 273.05" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="124.95" y1="264.60" x2="139.65" y2="264.60" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="124.95" y1="270.48" x2="139.65" y2="270.48" stroke="#E4A9A4" stroke-width="0.25"/>
+    <text x="143.05" y="256.13" dominant-baseline="central" font-family="&#x27;Segoe UI&#x27;, Arial, sans-serif" font-size="2.90" font-weight="500" fill="#4F4F4F">&gt;</text>
+    <path d="M 142.50 260.48 V 259.03 H 143.95 M 157.05 259.03 H 158.50 V 260.48 M 158.50 273.05 V 274.50 H 157.05 M 143.95 274.50 H 142.50 V 273.05" fill="none" stroke="#C8C8C8" stroke-width="0.22" stroke-linecap="round"/>
+    <line x1="143.15" y1="264.60" x2="157.85" y2="264.60" stroke="#D0D0D0" stroke-width="0.16" stroke-dasharray="0.65,0.75"/>
+    <line x1="143.15" y1="270.48" x2="157.85" y2="270.48" stroke="#E4A9A4" stroke-width="0.25"/>
+  </g>
+  <g id="footer">
+    <line x1="22.0" y1="281.8" x2="188.0" y2="281.8" stroke="#EAEAEA" stroke-width="0.2"/>
+    <text x="22.0" y="286.0" font-family="'Segoe UI', -apple-system, Helvetica, Arial, sans-serif" font-size="1.8" fill="#9A9A9A">inkari · free &amp; open source · no ai training</text>
+    <text x="188.0" y="286.0" text-anchor="end" font-family="'Consolas', 'Courier New', monospace" font-size="1.7" fill="#9A9A9A">EN-01 · 90 glyphs</text>
+  </g>
+</svg>
