@@ -285,8 +285,8 @@ function sampleBilinear(img, x, y) {
   return top * (1 - fy) + bot * fy;
 }
 
-export function perspectiveCorrect(img, markerCenters, turns = 0) {
-  const canonicalBoxes = cornerMarkerBoxes(SHEET_WIDTH, SHEET_HEIGHT);
+export function perspectiveCorrect(img, markerCenters, turns = 0, customBoxes = null) {
+  const canonicalBoxes = customBoxes || cornerMarkerBoxes(SHEET_WIDTH, SHEET_HEIGHT);
   const canonicalCenters = {};
   for (const name of CORNER_ORDER) {
     const [x0, y0, x1, y1] = canonicalBoxes[name];

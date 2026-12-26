@@ -1,8 +1,9 @@
 import { decodeToGrayscale, IngestError } from "./ingest.js";
-import { straighten, BadSheetShape } from "./straighten.js";
+import { findCornerMarkers, perspectiveCorrect, straighten, BadSheetShape } from "./straighten.js";
 import { binarizeSheet } from "./cleanup.js";
-import { segmentSheet } from "./segment.js";
+import { checkSheetIsFilled, segmentSheet } from "./segment.js";
 import { buildFont } from "./compile.js";
+import { binarizeV2Sheet, cropV2Glyphs, getV2BaselineFraction, tryStraightenV2 } from "./v2.js";
 
 function postProgress(jobId, percent, step, total, message) {
   self.postMessage({ jobId, type: "progress", percent, step, total, message });
@@ -39,14 +40,36 @@ self.addEventListener("message", async (event) => {
     const gray = await decodeToGrayscale(bytes, lazyDecodeHeic);
 
     postProgress(jobId, 34, 2, 5, "Finding corner squares and straightening page...");
-    const rect = straighten(gray);
+    const markers = findCornerMarkers(gray);
+    const v2Rect = tryStraightenV2(gray, markers, perspectiveCorrect);
+    const rect = v2Rect || straighten(gray);
 
     postProgress(jobId, 56, 3, 5, "Cleaning lighting and isolating letter boxes...");
-    const binary = binarizeSheet(rect.sheet);
-    const seg = segmentSheet(binary, script);
+    let seg;
+    let warnings = [...rect.warnings];
+    let baselineFraction;
+    if (v2Rect) {
+      const binary = binarizeV2Sheet(v2Rect.sheet);
+      const glyphs = cropV2Glyphs(binary, v2Rect.script);
+      checkSheetIsFilled(glyphs);
+      const blank = glyphs.filter((g) => g.bbox === null).map((g) => g.char);
+      if (script && String(script).toLowerCase() !== v2Rect.script) {
+        warnings.push(`Detected ${v2Rect.script.toUpperCase()} v2 guideline sheet barcode. Processed as ${v2Rect.script.toUpperCase()}.`);
+      }
+      seg = { script: v2Rect.script, glyphs, blank, warnings: [] };
+      baselineFraction = getV2BaselineFraction(v2Rect.script);
+    } else {
+      const binary = binarizeSheet(rect.sheet);
+      seg = segmentSheet(binary, script);
+      warnings.push(...seg.warnings);
+    }
 
     postProgress(jobId, 78, 4, 5, "Tracing ink strokes into vector curves...");
-    const font = buildFont(seg.glyphs, { script: seg.script });
+    const font = buildFont(seg.glyphs, {
+      script: seg.script,
+      baselineFraction,
+      turdSize: v2Rect ? 1 : 2,
+    });
 
     postProgress(jobId, 96, 5, 5, "Finalizing installable font...");
     const outBuffer = font.bytes.buffer.slice(
@@ -63,8 +86,9 @@ self.addEventListener("message", async (event) => {
         mimeType: font.mimeType,
         glyphCount: font.glyphCount,
         skippedBlank: seg.blank,
-        warnings: [...rect.warnings, ...seg.warnings],
+        warnings,
         script: seg.script,
+        sheetVersion: v2Rect ? "v2" : "v1",
         familyName: font.familyName,
       },
       [outBuffer]

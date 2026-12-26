@@ -53,6 +53,7 @@ def build_font(
     units_per_em: int = 1000,
     is_ttf: bool = False,
     family_name: str = "INKARI",
+    baseline_fraction: float = 0.78,
 ):
     """Assemble a real font from traced glyphs with proportional optical metrics.
 
@@ -78,7 +79,7 @@ def build_font(
         crop_height = data["crop_height"]
         crop_width = data.get("crop_width", crop_height)
         scale = (units_per_em * BOX_TO_EM_FRACTION) / crop_height if crop_height else 1.0
-        baseline_y = crop_height * 0.78
+        baseline_y = crop_height * baseline_fraction
 
         bbox = data.get("bbox")
         if bbox is not None:

@@ -49,6 +49,7 @@ export async function compileFontInBrowser(file, { script = "bn", consent = true
           skippedBlank: msg.skippedBlank,
           warnings: msg.warnings,
           script: msg.script,
+          sheetVersion: msg.sheetVersion,
           familyName: msg.familyName,
         });
       } else {

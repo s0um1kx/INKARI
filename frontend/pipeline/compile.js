@@ -274,10 +274,17 @@ function buildNameTable(familyName) {
   return w.result();
 }
 
-export function buildFont(glyphs, { script = "bn", familyName = null } = {}) {
+const FAMILY_NAMES = {
+  bn: "INKARI Bangla",
+  hi: "INKARI Hindi",
+  ta: "INKARI Tamil",
+  te: "INKARI Telugu",
+  en: "INKARI Latin",
+};
+
+export function buildFont(glyphs, { script = "bn", familyName = null, baselineFraction = BASELINE_FRACTION, turdSize = 2 } = {}) {
   const s = String(script || "bn").toLowerCase();
-  const family =
-    familyName || (s === "bn" ? "INKARI Bangla" : s === "hi" ? "INKARI Hindi" : "INKARI Latin");
+  const family = familyName || FAMILY_NAMES[s] || "INKARI Latin";
 
   const glyphRecords = [];
   const cpToGid = new Map();
@@ -297,14 +304,14 @@ export function buildFont(glyphs, { script = "bn", familyName = null } = {}) {
       skippedBlank.push(g.char);
       continue;
     }
-    const loops = traceGlyph(g.image);
+    const loops = traceGlyph(g.image, { turdSize });
     if (loops.length === 0) {
       skippedBlank.push(g.char);
       continue;
     }
     const cropH = g.image.height;
     const scale = (UNITS_PER_EM * BOX_TO_EM_FRACTION) / cropH;
-    const baselineY = cropH * BASELINE_FRACTION;
+    const baselineY = cropH * baselineFraction;
     const [minX, , maxX] = g.bbox;
     const inkW = maxX - minX;
     const lsbTarget = Math.max(MIN_LSB, Math.min(MAX_LSB, inkW * scale * LSB_FRACTION));

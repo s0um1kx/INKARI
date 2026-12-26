@@ -12,7 +12,7 @@ from PIL import Image
 from potrace import Bitmap, POTRACE_TURNPOLICY_MINORITY
 
 
-def trace_glyph(img: Image.Image):
+def trace_glyph(img: Image.Image, turdsize: int = 2):
     """Trace a binarized glyph image into a potrace Path.
 
     Expects dark ink on a light background (as produced by
@@ -21,7 +21,7 @@ def trace_glyph(img: Image.Image):
     """
     bitmap = Bitmap(img, blacklevel=0.5)
     return bitmap.trace(
-        turdsize=2,
+        turdsize=turdsize,
         turnpolicy=POTRACE_TURNPOLICY_MINORITY,
         alphamax=1.0,
         opticurve=True,

@@ -199,20 +199,30 @@ def _solve_perspective_coeffs(source_points: list, target_points: list) -> list:
 CORNER_ORDER = ["top_left", "top_right", "bottom_right", "bottom_left"]
 
 
-def perspective_correct(img: Image.Image, marker_centers: dict, turns: int = 0) -> Image.Image:
+def perspective_correct(
+    img: Image.Image,
+    marker_centers: dict,
+    turns: int = 0,
+    canonical_centers: dict | None = None,
+) -> Image.Image:
     """Warp a photo so its 4 detected markers land on the canonical sheet's markers, giving a
     SHEET_WIDTH x SHEET_HEIGHT image that segment.py's grid math can crop directly.
     `turns` assigns the photo's corners to the sheet's corners rotated by that many quarter turns
     (0 = the photo is upright), which is how a sideways or upside-down sheet gets straightened."""
-    canonical_centers = {
-        name: ((x0 + x1) / 2, (y0 + y1) / 2)
-        for name, (x0, y0, x1, y1) in corner_marker_boxes(SHEET_WIDTH, SHEET_HEIGHT).items()
-    }
+    if canonical_centers is None:
+        canonical_centers = {
+            name: ((x0 + x1) / 2, (y0 + y1) / 2)
+            for name, (x0, y0, x1, y1) in corner_marker_boxes(SHEET_WIDTH, SHEET_HEIGHT).items()
+        }
     source_points = [marker_centers[name] for name in CORNER_ORDER]
     target_points = [canonical_centers[CORNER_ORDER[(i + turns) % 4]] for i in range(4)]
 
     coeffs = _solve_perspective_coeffs(source_points, target_points)
     return img.transform((SHEET_WIDTH, SHEET_HEIGHT), Image.PERSPECTIVE, coeffs, Image.BICUBIC)
+
+
+def warp_to_centers(img: Image.Image, marker_centers: dict, canonical_centers: dict, turns: int) -> Image.Image:
+    return perspective_correct(img, marker_centers, turns=turns, canonical_centers=canonical_centers)
 
 
 def _bar_contrast(sheet: Image.Image) -> float:
