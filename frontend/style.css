@@ -618,149 +618,85 @@ code {
   z-index: 120;
   pointer-events: none;
   opacity: 0;
-  transform: translate3d(0, 6px, 0) scale(0.97);
-  transition: opacity 150ms var(--ease-out), transform 180ms var(--ease-out);
+  transform: translate3d(0, 4px, 0);
+  transition: opacity 140ms var(--ease-out), transform 160ms var(--ease-out);
   will-change: transform, opacity;
 }
 
 .artifact-stage.is-visible {
   opacity: 1;
-  transform: translate3d(0, 0, 0) scale(1);
+  transform: translate3d(0, 0, 0);
 }
 
 .artifact-card {
-  box-shadow: 0 22px 54px rgba(0, 0, 0, 0.14), 0 4px 14px rgba(0, 0, 0, 0.06);
+  max-width: calc(100vw - 32px);
+  padding: 20px 24px;
+  background: var(--surface);
+  color: var(--fg);
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.12), 0 2px 8px rgba(0, 0, 0, 0.05);
 }
 
-/* 1. Postcard note */
+/* 1. Note */
 .artifact-note {
-  position: relative;
-  width: 248px;
-  padding: 22px 22px 18px;
-  background: #FAF5EB;
-  border: 1px solid #E8DFCE;
-  border-radius: 10px;
-  transform: rotate(-2deg);
-}
-
-.note-stamp {
-  position: absolute;
-  top: 14px;
-  right: 14px;
-  width: 40px;
-  height: 46px;
-  border: 1.5px dashed #B9AE9A;
-  border-radius: 3px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-family: var(--font-mono);
-  font-size: 9px;
-  letter-spacing: 0.12em;
-  color: #8A7F6B;
+  width: max-content;
+  min-width: 248px;
+  max-width: calc(100vw - 32px);
 }
 
 .note-body {
   font-family: "Caveat", cursive;
   font-weight: 500;
-  font-size: 30px;
-  line-height: 1.16;
-  color: #1A1A1A;
-  max-width: 176px;
+  font-size: 24px;
+  line-height: 1.32;
+  color: var(--fg);
 }
 
 .note-sign {
   display: block;
-  margin-top: 14px;
-  font-family: "La Belle Aurore", "Caveat", cursive;
-  font-size: 18px;
-  color: #4A4338;
+  margin-top: 10px;
+  font-family: "Caveat", cursive;
+  font-weight: 500;
+  font-size: 20px;
+  line-height: 1.2;
+  color: var(--muted);
 }
 
-/* 2. Family recipe index card */
+/* 2. Family recipe */
 .artifact-recipe {
-  width: 264px;
-  padding: 18px 20px 20px;
-  background-color: #FDF9F0;
-  background-image: repeating-linear-gradient(
-    to bottom,
-    transparent 0,
-    transparent 27px,
-    rgba(92, 132, 184, 0.16) 27px,
-    rgba(92, 132, 184, 0.16) 28px
-  );
-  background-position: 0 44px;
-  border: 1px solid #E6DEC8;
-  border-top: 2px solid rgba(210, 39, 27, 0.55);
-  border-radius: 8px;
-  transform: rotate(1.5deg);
+  width: max-content;
+  min-width: 256px;
+  max-width: calc(100vw - 32px);
 }
 
 .recipe-title {
   display: block;
-  font-family: "Caveat", cursive;
-  font-weight: 600;
-  font-size: 24px;
-  line-height: 1;
-  color: #1E1C18;
-  margin-bottom: 10px;
+  margin-bottom: 8px;
+  font-family: "Tiro Bangla", serif;
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.35;
+  color: var(--fg);
 }
 
 .recipe-line {
-  font-size: 20px;
-  line-height: 28px;
-  color: #1A1A1A;
-}
-
-.recipe-bn {
-  font-family: "Galada", "Tiro Bangla", serif;
-  font-size: 21px;
-}
-
-.recipe-hi {
-  font-family: "Kalam", "Tiro Devanagari Hindi", cursive;
-  font-size: 18px;
+  font-family: "Tiro Bangla", serif;
+  font-size: 16px;
+  line-height: 1.65;
+  color: var(--muted);
 }
 
 @media (prefers-color-scheme: dark) {
   .artifact-card {
-    box-shadow: 0 22px 54px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(255, 255, 255, 0.06);
+    background: #171717;
+    border-color: rgba(255, 255, 255, 0.14);
+    box-shadow: 0 20px 48px rgba(0, 0, 0, 0.65), 0 4px 12px rgba(0, 0, 0, 0.35);
   }
 
-  .artifact-note {
-    background: #1E1B16;
-    border-color: #363026;
-  }
-
-  .note-stamp {
-    border-color: #695F4F;
-    color: #A89D88;
-  }
-
-  .note-body {
-    color: #F4EFE4;
-  }
-
-  .note-sign {
-    color: #CFC5B2;
-  }
-
-  .artifact-recipe {
-    background-color: #1C1A15;
-    background-image: repeating-linear-gradient(
-      to bottom,
-      transparent 0,
-      transparent 27px,
-      rgba(125, 160, 210, 0.14) 27px,
-      rgba(125, 160, 210, 0.14) 28px
-    );
-    border-color: #342F25;
-    border-top-color: rgba(224, 53, 41, 0.7);
-  }
-
-  .recipe-title,
+  .note-sign,
   .recipe-line {
-    color: #F2ECE0;
+    color: #C4C4C4;
   }
 }
 

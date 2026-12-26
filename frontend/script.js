@@ -1482,17 +1482,17 @@ function initInkariApp() {
 
     function positionStage(trigger) {
       const rect = trigger.getBoundingClientRect();
-      const stageW = stage.offsetWidth || 256;
-      const stageH = stage.offsetHeight || 160;
+      const stageW = stage.offsetWidth || 268;
+      const stageH = stage.offsetHeight || 140;
       const pad = 16;
 
       let left = rect.left + rect.width / 2 - stageW / 2;
       left = Math.max(pad, Math.min(left, window.innerWidth - stageW - pad));
 
       // Place above trigger when room allows; otherwise place cleanly below.
-      let top = rect.top - stageH - 16;
+      let top = rect.top - stageH - 12;
       if (top < pad) {
-        top = Math.min(rect.bottom + 14, window.innerHeight - stageH - pad);
+        top = Math.min(rect.bottom + 12, window.innerHeight - stageH - pad);
       }
       stage.style.left = `${Math.round(left)}px`;
       stage.style.top = `${Math.round(Math.max(pad, top))}px`;
