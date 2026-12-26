@@ -83,6 +83,13 @@ test("v2 turdSize=1 keeps 2px dot glyphs and Taubin smoothing preserves thin L-s
   assert.ok(loops[0].segments.length >= 4);
 });
 
+test("cropV2Glyphs rejects unknown script cleanly", () => {
+  assert.throws(
+    () => cropV2Glyphs({ width: 10, height: 10, data: new Uint8Array(100).fill(255) }, "xx"),
+    /Unsupported v2 script/
+  );
+});
+
 test("all 5 real v2 sheets run through pure-JS pipeline (when INKARI_V2_RAW_DIR is set)", { skip: !process.env.INKARI_V2_RAW_DIR }, () => {
   const rawDir = process.env.INKARI_V2_RAW_DIR;
   for (const script of ["en", "bn", "hi", "ta", "te"]) {

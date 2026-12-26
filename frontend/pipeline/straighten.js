@@ -301,9 +301,15 @@ export function perspectiveCorrect(img, markerCenters, turns = 0, customBoxes = 
     const row = ty * SHEET_WIDTH;
     for (let tx = 0; tx < SHEET_WIDTH; tx++) {
       const denom = g * tx + h * ty + 1;
+      if (Math.abs(denom) < 1e-6) {
+        out[row + tx] = 255;
+        continue;
+      }
       const sx = (a * tx + b * ty + c) / denom;
       const sy = (d * tx + e * ty + f) / denom;
-      out[row + tx] = Math.round(sampleBilinear(img, sx, sy));
+      out[row + tx] = Number.isFinite(sx) && Number.isFinite(sy)
+        ? Math.round(sampleBilinear(img, sx, sy))
+        : 255;
     }
   }
   return { width: SHEET_WIDTH, height: SHEET_HEIGHT, data: out };
@@ -339,8 +345,8 @@ export function barContrast(sheet) {
   return aroundSum / aroundCount - barSum / barCount;
 }
 
-export function straighten(img) {
-  const markers = findCornerMarkers(img);
+export function straighten(img, precomputedMarkers = null) {
+  const markers = precomputedMarkers || findCornerMarkers(img);
   const sheets = [0, 1, 2, 3].map((turns) => perspectiveCorrect(img, markers, turns));
   const scores = sheets.map((s) => barContrast(s));
   let best = 0;

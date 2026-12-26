@@ -42,7 +42,7 @@ self.addEventListener("message", async (event) => {
     postProgress(jobId, 34, 2, 5, "Finding corner squares and straightening page...");
     const markers = findCornerMarkers(gray);
     const v2Rect = tryStraightenV2(gray, markers, perspectiveCorrect);
-    const rect = v2Rect || straighten(gray);
+    const rect = v2Rect || straighten(gray, markers);
 
     postProgress(jobId, 56, 3, 5, "Cleaning lighting and isolating letter boxes...");
     let seg;

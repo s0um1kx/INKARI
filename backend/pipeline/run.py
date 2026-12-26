@@ -52,7 +52,7 @@ def make_font(photo: Path, out: Path, script: str = "bn") -> dict:
                 )
             script = detected_script
         else:
-            sheet_gray, warnings = straighten(img)
+            sheet_gray, warnings = straighten(gray, markers=markers)
             sheet = binarize_sheet(sheet_gray)
             is_v2 = False
 

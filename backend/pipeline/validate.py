@@ -234,12 +234,13 @@ def _bar_contrast(sheet: Image.Image) -> float:
     return around - bar
 
 
-def straighten(img: Image.Image):
+def straighten(img: Image.Image, markers: dict | None = None):
     """(upright grayscale sheet at SHEET_WIDTH x SHEET_HEIGHT, warnings). Tries all four rotations and
     keeps the one whose orientation bar lands at the top. A sheet with no bar (an older print, or a
     covered bar) is assumed upright, with a warning, since there is nothing to tell it apart by."""
-    gray = to_grayscale_sheet(img)
-    markers = find_corner_markers(gray)
+    gray = img if img.mode == "L" else to_grayscale_sheet(img)
+    if markers is None:
+        markers = find_corner_markers(gray)
     sheets = [perspective_correct(gray, markers, turns) for turns in range(4)]
     scores = [_bar_contrast(sheet) for sheet in sheets]
     best = int(np.argmax(scores))

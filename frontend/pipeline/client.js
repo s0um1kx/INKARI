@@ -68,6 +68,11 @@ export async function compileFontInBrowser(file, { script = "bn", consent = true
 
     worker.addEventListener("message", onMessage);
     worker.addEventListener("error", onError);
-    worker.postMessage({ jobId, fileBuffer: buffer, script, consent }, [buffer]);
+    try {
+      worker.postMessage({ jobId, fileBuffer: buffer, script, consent }, [buffer]);
+    } catch (err) {
+      cleanup();
+      reject(err);
+    }
   });
 }

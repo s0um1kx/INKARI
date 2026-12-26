@@ -320,6 +320,9 @@ export function getV2BaselineFraction(script) {
 export function cropV2Glyphs(binary, script) {
   const s = String(script || "bn").toLowerCase();
   const cfg = SHEETS_V2_SPEC.scripts[s];
+  if (!cfg) {
+    throw new Error(`Unsupported v2 script: ${s}`);
+  }
   const { width: w, height: h, data } = binary;
   const insetX = mmToPxX(V2_CROP_INSET_MM, w);
   const insetY = mmToPxY(V2_CROP_INSET_MM, h);

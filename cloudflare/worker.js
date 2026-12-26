@@ -4,6 +4,7 @@
 // voluntarily shared compiled fonts (~16 KB) and feedback records in Workers KV (no card required).
 
 const MAX_FONT_BYTES = 500 * 1024;
+const MAX_FEEDBACK_BYTES = 16 * 1024;
 const FONT_CACHE_SECONDS = 30 * 24 * 3600;
 const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 
@@ -80,6 +81,41 @@ async function checkRateLimit(limiter, key) {
   return Boolean(result && result.success);
 }
 
+async function readBodyWithLimit(request, maxBytes) {
+  const contentLength = Number(request.headers.get("content-length") || "0");
+  if (Number.isFinite(contentLength) && contentLength > maxBytes) {
+    return null;
+  }
+  if (!request.body) {
+    const buf = await request.arrayBuffer();
+    return buf.byteLength > maxBytes ? null : new Uint8Array(buf);
+  }
+  const reader = request.body.getReader();
+  const chunks = [];
+  let total = 0;
+  try {
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      total += value.byteLength;
+      if (total > maxBytes) {
+        await reader.cancel().catch(() => {});
+        return null;
+      }
+      chunks.push(value);
+    }
+  } finally {
+    reader.releaseLock();
+  }
+  const out = new Uint8Array(total);
+  let offset = 0;
+  for (const chunk of chunks) {
+    out.set(chunk, offset);
+    offset += chunk.byteLength;
+  }
+  return out;
+}
+
 async function handlePublishFont(request, env) {
   if (!env.INKARI_KV) {
     return jsonResponse({ detail: "Font sharing storage is not configured on this instance." }, 503);
@@ -92,16 +128,10 @@ async function handlePublishFont(request, env) {
     );
   }
 
-  const contentLength = Number(request.headers.get("content-length") || "0");
-  if (contentLength > MAX_FONT_BYTES) {
+  const bytes = await readBodyWithLimit(request, MAX_FONT_BYTES);
+  if (bytes === null) {
     return jsonResponse({ detail: "Font file exceeds the 500KB sharing limit." }, 413);
   }
-
-  const buf = await request.arrayBuffer();
-  if (buf.byteLength > MAX_FONT_BYTES) {
-    return jsonResponse({ detail: "Font file exceeds the 500KB sharing limit." }, 413);
-  }
-  const bytes = new Uint8Array(buf);
   const format = detectFontFormat(bytes);
   if (!format) {
     return jsonResponse({ detail: "Invalid font binary. Only compiled .ttf or .otf fonts are accepted." }, 400);
@@ -130,6 +160,7 @@ async function handleDownloadFont(request, env, ctx, id) {
   if (!UUID_RE.test(id)) {
     return jsonResponse({ detail: "Invalid font identifier." }, 400);
   }
+  const normId = id.toLowerCase();
   if (!env.INKARI_KV) {
     return jsonResponse({ detail: "Font storage is unavailable." }, 503);
   }
@@ -137,17 +168,21 @@ async function handleDownloadFont(request, env, ctx, id) {
   const url = new URL(request.url);
   const inline = url.searchParams.get("inline") === "true";
   const requestedFmt = (url.searchParams.get("format") || "").toLowerCase();
+  const normalizedFmt = requestedFmt === "otf" || requestedFmt === "ttf" ? requestedFmt : "";
+  const canonicalUrl = new URL(`${url.origin}/download-font/${normId}`);
+  if (inline) canonicalUrl.searchParams.set("inline", "true");
+  if (normalizedFmt) canonicalUrl.searchParams.set("format", normalizedFmt);
   const cache = caches.default;
-  const cacheKey = new Request(url.toString(), { method: "GET" });
+  const cacheKey = new Request(canonicalUrl.toString(), { method: "GET" });
 
   const cached = await cache.match(cacheKey);
   if (cached) return withSecurityHeaders(cached);
 
-  const candidates = requestedFmt === "otf" ? ["otf", "ttf"] : requestedFmt === "ttf" ? ["ttf", "otf"] : ["ttf", "otf"];
+  const candidates = normalizedFmt === "otf" ? ["otf", "ttf"] : ["ttf", "otf"];
   let body = null;
   let ext = "ttf";
   for (const candidate of candidates) {
-    body = await env.INKARI_KV.get(`fonts/${id}.${candidate}`, { type: "arrayBuffer" });
+    body = await env.INKARI_KV.get(`fonts/${normId}.${candidate}`, { type: "arrayBuffer" });
     if (body) { ext = candidate; break; }
   }
   if (!body) {
@@ -165,7 +200,7 @@ async function handleDownloadFont(request, env, ctx, id) {
     "Access-Control-Allow-Origin": "*",
   });
   if (!inline) {
-    headers.set("Content-Disposition", `attachment; filename="inkari-${id}.${ext}"`);
+    headers.set("Content-Disposition", `attachment; filename="inkari-${normId}.${ext}"`);
   }
 
   const response = new Response(body, { status: 200, headers });
@@ -184,9 +219,14 @@ async function handleFeedback(request, env) {
     );
   }
 
+  const rawBody = await readBodyWithLimit(request, MAX_FEEDBACK_BYTES);
+  if (rawBody === null) {
+    return jsonResponse({ detail: "Feedback payload exceeds the 16KB limit." }, 413);
+  }
+
   let payload;
   try {
-    payload = await request.json();
+    payload = JSON.parse(new TextDecoder().decode(rawBody));
   } catch {
     return jsonResponse({ detail: "Invalid JSON payload." }, 400);
   }
@@ -267,7 +307,7 @@ export default {
       if (!UUID_RE.test(id)) {
         return jsonResponse({ detail: "Invalid font identifier." }, 400);
       }
-      return Response.redirect(`${url.origin}/#font=${id}`, 302);
+      return withSecurityHeaders(Response.redirect(`${url.origin}/#font=${id.toLowerCase()}`, 302));
     }
 
     if (pathname === "/api/feedback" && request.method === "POST") {

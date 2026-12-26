@@ -141,3 +141,73 @@ test("feedback writes isolated per-record JSON object and respects rate limit", 
   );
   assert.equal(blocked.status, 429);
 });
+
+test("streamed bodies exceeding byte limits are rejected without full buffering", async () => {
+  const env = makeMockEnv();
+  const oversizedFontStream = new ReadableStream({
+    start(controller) {
+      controller.enqueue(makeFakeTtf(300 * 1024));
+      controller.enqueue(new Uint8Array(250 * 1024));
+      controller.close();
+    },
+  });
+  const fontRes = await worker.fetch(
+    new Request("https://inkari.org/api/fonts", {
+      method: "POST",
+      headers: { "Content-Length": "100" }, // spoofed smaller header
+      body: oversizedFontStream,
+      duplex: "half",
+    }),
+    env,
+    { waitUntil() {} }
+  );
+  assert.equal(fontRes.status, 413);
+
+  const oversizedFeedback = new Uint8Array(16 * 1024 + 10).fill(0x61);
+  const fbRes = await worker.fetch(
+    new Request("https://inkari.org/api/feedback", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: oversizedFeedback,
+    }),
+    env,
+    { waitUntil() {} }
+  );
+  assert.equal(fbRes.status, 413);
+});
+
+test("uppercase UUIDs normalize, cache key ignores unknown query params, and redirect sets security headers", async () => {
+  const env = makeMockEnv();
+  const pending = [];
+  const ctx = { waitUntil: (pr) => pending.push(pr) };
+
+  const ok = await worker.fetch(
+    new Request("https://inkari.org/api/fonts", { method: "POST", body: makeFakeTtf(128) }),
+    env,
+    ctx
+  );
+  const { id } = await ok.json();
+  const upper = id.toUpperCase();
+
+  const dl1 = await worker.fetch(
+    new Request(`https://inkari.org/download-font/${upper}?inline=true&cb=1`),
+    env,
+    ctx
+  );
+  assert.equal(dl1.status, 200);
+  await Promise.all(pending);
+
+  // Drop KV to verify second request with a different unknown query param hits the canonical cache key
+  env.store.clear();
+  const dl2 = await worker.fetch(
+    new Request(`https://inkari.org/download-font/${id}?inline=true&cb=2`),
+    env,
+    ctx
+  );
+  assert.equal(dl2.status, 200);
+
+  const redir = await worker.fetch(new Request(`https://inkari.org/font/${upper}`), env, ctx);
+  assert.equal(redir.status, 302);
+  assert.equal(redir.headers.get("Location"), `https://inkari.org/#font=${id}`);
+  assert.equal(redir.headers.get("X-Content-Type-Options"), "nosniff");
+});

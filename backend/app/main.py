@@ -205,6 +205,7 @@ async def add_security_headers(request: Request, call_next):
         "font-src 'self' data: blob: https://fonts.gstatic.com; "
         "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; "
         "script-src 'self'; "
+        "worker-src 'self'; "
         "frame-ancestors 'none';"
     )
     path = request.url.path
@@ -318,7 +319,7 @@ async def ingest(request: Request, file: UploadFile = File(...)) -> dict:
                     )
                 tmp.write(chunk)
             tmp.flush()
-        except Exception:
+        except BaseException:
             tmp.close()
             tmp_path.unlink(missing_ok=True)
             raise

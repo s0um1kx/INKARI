@@ -187,7 +187,9 @@ function encodeSimpleGlyph(geom) {
 }
 
 function buildCmapFormat4(cpToGid) {
-  const entries = [...cpToGid.entries()].sort((a, b) => a[0] - b[0]);
+  const entries = [...cpToGid.entries()]
+    .filter(([cp]) => cp >= 0 && cp <= 0xfffe)
+    .sort((a, b) => a[0] - b[0]);
   const segments = [];
   for (const [cp, gid] of entries) {
     const last = segments[segments.length - 1];

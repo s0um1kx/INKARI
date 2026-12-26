@@ -53,7 +53,7 @@ function initInkariApp() {
       matrixTitle: 'Extracted Character Set (90 Glyphs)',
       modalTitle: 'English Guideline Sheet (Latin)',
       modalDesc: 'A4 grid with 90 cells and four corner alignment marks.',
-      rosterTag: '92 Glyphs • All Supported Characters',
+      rosterTag: '90 Glyphs • All Supported Characters',
       rosterGroups: [
         { label: 'Uppercase (A–Z)', text: 'A B C D E F G H I J K L M N O P Q R S T U V W X Y Z' },
         { label: 'Lowercase (a–z)', text: 'a b c d e f g h i j k l m n o p q r s t u v w x y z' },
@@ -187,6 +187,7 @@ function initInkariApp() {
   };
 
   // --- 2. State ---
+  const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
   let currentScript = 'en';
   let activeUploadId = null;
   let activeSelectedFile = null;
@@ -194,7 +195,9 @@ function initInkariApp() {
   let activeFontFormat = 'ttf';
   let activeFontBlobUrl = null;
   let remoteShareId = null;
+  let publishInFlightPromise = null;
   let currentLoadedFontFamily = null;
+  let currentLoadedFontFace = null;
   let isDemoFont = false;
   let skippedBlankGlyphs = new Set();
   let toastTimer = null;
@@ -554,10 +557,15 @@ function initInkariApp() {
       URL.revokeObjectURL(activeFontBlobUrl);
       activeFontBlobUrl = null;
     }
+    if (currentLoadedFontFace && document.fonts && typeof document.fonts.delete === 'function') {
+      document.fonts.delete(currentLoadedFontFace);
+    }
+    currentLoadedFontFace = null;
     activeFontBytes = null;
     activeFontFormat = 'ttf';
     activeUploadId = null;
     remoteShareId = null;
+    publishInFlightPromise = null;
     currentLoadedFontFamily = null;
     isDemoFont = false;
     skippedBlankGlyphs.clear();
@@ -693,8 +701,8 @@ function initInkariApp() {
 
   function handleFileSelected(file) {
     if (!file) return;
-    if (!file.type.match(/^image\/(jpeg|png|heic)$/i) && !file.name.match(/\.(jpg|jpeg|png|heic)$/i)) {
-      alert("Invalid format: Please upload a JPG, PNG, or HEIC photo of the guideline sheet.");
+    if (!file.type.match(/^image\/(jpeg|png|heic|heif)$/i) && !file.name.match(/\.(jpg|jpeg|png|heic|heif)$/i)) {
+      alert("Invalid format: Please upload a JPG, PNG, or HEIC/HEIF photo of the guideline sheet.");
       return;
     }
 
@@ -743,6 +751,7 @@ function initInkariApp() {
 
   function clearSelectedPhoto() {
     activeSelectedFile = null;
+    lastPipelineError = null;
     if (fileInput) fileInput.value = '';
     if (previewImg.src && previewImg.src.startsWith('blob:')) {
       URL.revokeObjectURL(previewImg.src);
@@ -772,50 +781,77 @@ function initInkariApp() {
 
   async function publishCurrentFont() {
     if (remoteShareId) return remoteShareId;
+    if (publishInFlightPromise) return publishInFlightPromise;
     if (!activeFontBytes || !activeFontBytes.byteLength) {
       throw new Error('Compile a font first to generate a share link.');
     }
-    const res = await fetch(`${getApiBase()}/api/fonts`, {
-      method: 'POST',
-      headers: { 'Content-Type': activeFontFormat === 'otf' ? 'font/otf' : 'font/ttf' },
-      body: activeFontBytes,
-    });
-    if (!res.ok) {
-      const errData = await res.json().catch(() => ({}));
-      throw new Error(errData.detail || `Could not publish shared link (HTTP ${res.status}).`);
+    const myGen = compileGeneration;
+    const bodyBytes = activeFontBytes;
+    const fmt = activeFontFormat;
+    const promise = (async () => {
+      const res = await fetch(`${getApiBase()}/api/fonts`, {
+        method: 'POST',
+        headers: { 'Content-Type': fmt === 'otf' ? 'font/otf' : 'font/ttf' },
+        body: bodyBytes,
+      });
+      if (!res.ok) {
+        const errData = await res.json().catch(() => ({}));
+        throw new Error(errData.detail || `Could not publish shared link (HTTP ${res.status}).`);
+      }
+      const data = await res.json();
+      if (myGen === compileGeneration) {
+        remoteShareId = data.id;
+        activeUploadId = data.id;
+        if (window.history && window.history.replaceState) {
+          history.replaceState({ view: 'studio', font: data.id }, '', `#font=${data.id}`);
+        }
+      }
+      return data.id;
+    })();
+    publishInFlightPromise = promise;
+    try {
+      return await promise;
+    } finally {
+      if (publishInFlightPromise === promise) publishInFlightPromise = null;
     }
-    const data = await res.json();
-    remoteShareId = data.id;
-    activeUploadId = data.id;
-    if (window.history && window.history.replaceState) {
-      history.replaceState({ view: 'studio', font: data.id }, '', `#font=${data.id}`);
-    }
-    return data.id;
   }
 
-  async function loadStudioFontFromSource(family, source) {
+  async function loadStudioFontFromSource(family, source, failureMessage = null, expectedGen = compileGeneration) {
     try {
       const face = new FontFace(family, source);
       await face.load();
+      if (expectedGen !== compileGeneration) return false;
+      if (currentLoadedFontFace && document.fonts && typeof document.fonts.delete === 'function') {
+        document.fonts.delete(currentLoadedFontFace);
+      }
       document.fonts.add(face);
+      currentLoadedFontFace = face;
       currentLoadedFontFamily = family;
       const fallbackFont = SCRIPTS[currentScript]?.font || "'INKARI Bangla', 'Tiro Bangla', serif";
       if (previewText) previewText.style.fontFamily = `"${family}", ${fallbackFont}`;
       applyStudioSize();
+      return true;
     } catch (err) {
+      if (expectedGen !== compileGeneration) return false;
       if (previewNote) {
-        const msg = 'Webfont preview could not load inline, but your font file is ready to download below.';
+        const msg = failureMessage || 'Webfont preview could not load inline, but your font file is ready to download below.';
         previewNote.textContent = !previewNote.hidden && previewNote.textContent.trim()
           ? `${previewNote.textContent.trim()} ${msg}`
           : msg;
         previewNote.hidden = false;
       }
+      return false;
     }
   }
 
-  async function loadStudioFont(id) {
+  async function loadStudioFont(id, expectedGen = compileGeneration) {
     const apiBase = getApiBase();
-    await loadStudioFontFromSource(`INKARI-${id}`, `url(${apiBase}/download-font/${id}?inline=true)`);
+    return loadStudioFontFromSource(
+      `INKARI-${id}`,
+      `url(${apiBase}/download-font/${id}?inline=true)`,
+      'This shared font could not be loaded. It may have passed its 30-day retention window.',
+      expectedGen
+    );
   }
 
   function applyStudioSize() {
@@ -1118,12 +1154,6 @@ function initInkariApp() {
     }
   });
 
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') {
-      closeAllSheetDropdowns(true);
-    }
-  });
-
   // Stage tabs & navigation controls
   if (tabStageSheet) tabStageSheet.addEventListener('click', () => setStudioStage('sheet'));
   if (tabStageWorkbench) tabStageWorkbench.addEventListener('click', () => setStudioStage('workbench'));
@@ -1132,11 +1162,16 @@ function initInkariApp() {
   if (linkReadTerms) linkReadTerms.addEventListener('click', openPrivacyModal);
 
   async function loadSharedFont(id) {
-    if (!id) return;
+    if (!id || !UUID_RE.test(id)) {
+      showToast('Invalid shared font link.');
+      switchView('landing', false);
+      return;
+    }
+    const normId = id.toLowerCase();
     resetCompiledFont(false, false);
     const myGen = compileGeneration;
-    activeUploadId = id;
-    remoteShareId = id;
+    activeUploadId = normId;
+    remoteShareId = normId;
     activeFontBytes = null;
     activeFontFormat = 'ttf';
     isDemoFont = false;
@@ -1149,27 +1184,29 @@ function initInkariApp() {
     if (btnShareFont) btnShareFont.hidden = false;
     const apiBase = getApiBase();
     if (downloadFontLink) {
-      downloadFontLink.href = `${apiBase}/download-font/${id}`;
-      downloadFontLink.setAttribute('download', `inkari-${id}.ttf`);
+      downloadFontLink.href = `${apiBase}/download-font/${normId}`;
+      downloadFontLink.setAttribute('download', `inkari-${normId}.ttf`);
       downloadFontLink.textContent = 'Download font (.ttf)';
     }
     if (previewText) {
       previewText.value = SCRIPTS[currentScript]?.text || SCRIPTS.bn.text;
     }
-    await loadStudioFont(id);
+    const loaded = await loadStudioFont(normId, myGen);
     if (myGen !== compileGeneration) return;
-    renderStudioGlyphMatrix();
-    showToast('Loaded shared handwriting font in live tester.');
+    if (loaded) {
+      renderStudioGlyphMatrix();
+      showToast('Loaded shared handwriting font in live tester.');
+    } else {
+      setResultStatus('Font unavailable', true);
+    }
   }
 
   function handleRoute() {
     const hash = window.location.hash || '';
     if (hash.startsWith('#font=')) {
       const fontId = hash.slice(6).trim();
-      if (fontId) {
-        loadSharedFont(fontId);
-        return;
-      }
+      loadSharedFont(fontId);
+      return;
     }
     if (hash === '#studio') {
       switchView('studio', false);
@@ -1182,7 +1219,16 @@ function initInkariApp() {
 
   document.addEventListener('keydown', (e) => {
     if (!e || !e.target) return;
+    const modalOpen =
+      (privacyModal && !privacyModal.hidden) ||
+      (feedbackModal && !feedbackModal.hidden) ||
+      (sheetLightboxModal && sheetLightboxModal.hasAttribute('open'));
     if (e.key === 'Escape') {
+      const openDropdownEl = Array.from(sheetDropdowns).find((dd) => dd.classList.contains('is-open'));
+      if (openDropdownEl) {
+        closeAllSheetDropdowns(true);
+        return;
+      }
       if (privacyModal && !privacyModal.hidden) {
         closePrivacyModal();
         return;
@@ -1196,6 +1242,7 @@ function initInkariApp() {
         return;
       }
     }
+    if (e.ctrlKey || e.metaKey || e.altKey || modalOpen) return;
     if (['INPUT', 'TEXTAREA'].includes(e.target.tagName) || e.target.isContentEditable) return;
     if (e.key === 's' || e.key === 'S') {
       switchView('studio');
@@ -1207,8 +1254,15 @@ function initInkariApp() {
   // File Dropzone Handlers
   if (dropzone && fileInput) {
     dropzone.addEventListener('click', (e) => {
-      if (e.target === btnRemovePhoto) return;
+      if (e.target.closest('#btn-remove-photo, #btn-change-photo')) return;
       fileInput.click();
+    });
+    dropzone.addEventListener('keydown', (e) => {
+      if (e.target !== dropzone) return;
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        fileInput.click();
+      }
     });
 
     ['dragenter', 'dragover'].forEach((evt) => {
@@ -1302,6 +1356,7 @@ function initInkariApp() {
         activeFontFormat = genData.format || 'ttf';
         remoteShareId = null;
         activeUploadId = null;
+        lastPipelineError = null;
         isDemoFont = false;
         if (btnShareFont) btnShareFont.hidden = false;
         const blob = new Blob([activeFontBytes], { type: genData.mimeType || 'font/ttf' });
@@ -1355,7 +1410,7 @@ function initInkariApp() {
         }
 
         const localFamily = `INKARI-local-${Date.now()}`;
-        await loadStudioFontFromSource(localFamily, activeFontBytes);
+        await loadStudioFontFromSource(localFamily, activeFontBytes, null, myGen);
         if (myGen !== compileGeneration) return;
         renderStudioGlyphMatrix();
       } catch (err) {
@@ -1384,10 +1439,14 @@ function initInkariApp() {
       let id = remoteShareId || activeUploadId;
       if (!id && activeFontBytes) {
         try {
+          btnCopyCss.disabled = true;
           showToast('Publishing shareable webfont URL...');
           id = await publishCurrentFont();
         } catch (err) {
           showToast(err.message || 'Could not publish font URL.');
+          return;
+        } finally {
+          btnCopyCss.disabled = false;
         }
       }
       const family = currentLoadedFontFamily || (id ? `INKARI-${id}` : 'INKARI-Personal');

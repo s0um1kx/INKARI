@@ -12,7 +12,7 @@ import {
   SHEET_WIDTH,
   cornerMarkerBoxes,
 } from "../constants.js";
-import { IngestError, detectImageKind, rgbaToGrayscale, validateDimensions, validateUploadBytes } from "../ingest.js";
+import { IngestError, decodeToGrayscale, detectImageKind, peekImageDimensions, rgbaToGrayscale, validateDimensions, validateUploadBytes } from "../ingest.js";
 import { binarizeSheet } from "../cleanup.js";
 import { segmentSheet } from "../segment.js";
 import { BadSheetShape, straighten } from "../straighten.js";
@@ -116,6 +116,26 @@ test("missing corner square throws friendly BadSheetShape naming the corner", ()
     assert.match(err.message, /top-left/);
     return true;
   });
+});
+
+test("peekImageDimensions reads PNG IHDR and JPEG SOF headers before decode", async () => {
+  const png = new Uint8Array(24);
+  png.set([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a], 0);
+  const dv = new DataView(png.buffer);
+  dv.setUint32(12, 0x49484452, false); // IHDR
+  dv.setUint32(16, 12000, false);
+  dv.setUint32(20, 8000, false);
+  assert.deepEqual(peekImageDimensions(png, "png"), { width: 12000, height: 8000 });
+  await assert.rejects(() => decodeToGrayscale(png), /6000px/);
+
+  const jpeg = new Uint8Array([
+    0xff, 0xd8,
+    0xff, 0xc0, 0x00, 0x11, 0x08,
+    0x04, 0xb0, // height = 1200
+    0x03, 0x20, // width = 800
+    0x03, 0x01, 0x11, 0x00, 0x02, 0x11, 0x01, 0x03, 0x11, 0x01,
+  ]);
+  assert.deepEqual(peekImageDimensions(jpeg, "jpeg"), { width: 800, height: 1200 });
 });
 
 test("optional parity mode runs against exported raw fixture directory", { skip: !process.env.INKARI_RAW_DIR }, () => {
