@@ -69,7 +69,40 @@ function simplifyClosedLoop(pts, tol = 0.65) {
   return merged.length >= 3 ? merged : pts.slice(0, 3);
 }
 
-function polygonToQuadraticContour(pts, cornerCos = -0.35) {
+function smoothClosedLoop(pts, cornerCos = -0.35, passes = 2) {
+  // Alternating Taubin smoothing (+lambda / -mu) removes staircase wobble while preserving area and corners.
+  const weights = [0.5, -0.53];
+  let cur = pts;
+  for (let p = 0; p < passes; p++) {
+    for (const w of weights) {
+      const n = cur.length;
+      if (n < 5) return cur;
+      const next = new Array(n);
+      for (let i = 0; i < n; i++) {
+        const prev = cur[(i - 1 + n) % n];
+        const curr = cur[i];
+        const nxt = cur[(i + 1) % n];
+        const v1x = curr[0] - prev[0];
+        const v1y = curr[1] - prev[1];
+        const v2x = nxt[0] - curr[0];
+        const v2y = nxt[1] - curr[1];
+        const l1 = Math.hypot(v1x, v1y);
+        const l2 = Math.hypot(v2x, v2y);
+        if (l1 < 1e-6 || l2 < 1e-6 || (v1x * v2x + v1y * v2y) / (l1 * l2) < cornerCos) {
+          next[i] = curr;
+        } else {
+          const avgX = (prev[0] + nxt[0]) * 0.5;
+          const avgY = (prev[1] + nxt[1]) * 0.5;
+          next[i] = [curr[0] + w * (avgX - curr[0]), curr[1] + w * (avgY - curr[1])];
+        }
+      }
+      cur = next;
+    }
+  }
+  return cur;
+}
+
+function polygonToQuadraticContour(pts, cornerCos = -0.38) {
   // Emit smooth quadratic Beziers while preserving sharp corners (ink strokes & serifs)
   const n = pts.length;
   if (n < 3) return null;
@@ -189,7 +222,8 @@ export function traceGlyph(crop, { turdSize = 2, simplifyTol = 0.65 } = {}) {
         }
       }
       if (compact.length < 3) continue;
-      const simplified = simplifyClosedLoop(compact, simplifyTol);
+      const smoothed = smoothClosedLoop(compact, -0.35, 2);
+      const simplified = simplifyClosedLoop(smoothed, simplifyTol);
       const contour = polygonToQuadraticContour(simplified);
       if (contour) loops.push(contour);
     }

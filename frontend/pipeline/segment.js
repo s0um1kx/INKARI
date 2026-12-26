@@ -4,6 +4,8 @@ import {
   GUTTER_FRAC,
   MARGIN_FRAC,
   MIN_FILLED_BOX_FRACTION,
+  SCRIPT_DETECT_MIN_REF_SCORE,
+  SCRIPT_DETECT_MIN_SCORE,
   SCRIPT_DETECT_RATIO,
   charGrid,
 } from "./constants.js";
@@ -75,10 +77,20 @@ export function detectSheetScript(sheet, requestedScript = "bn") {
   const warnings = [];
   let actual = req;
 
-  if (score9 > score6 * SCRIPT_DETECT_RATIO && (req === "bn" || req === "hi")) {
+  if (
+    score9 >= SCRIPT_DETECT_MIN_SCORE &&
+    score6 >= SCRIPT_DETECT_MIN_REF_SCORE &&
+    score9 > score6 * SCRIPT_DETECT_RATIO &&
+    (req === "bn" || req === "hi")
+  ) {
     actual = "en";
     warnings.push("Detected an English (90-cell) guideline sheet. Automatically processed as English.");
-  } else if (score6 > score9 * SCRIPT_DETECT_RATIO && req === "en") {
+  } else if (
+    score6 >= SCRIPT_DETECT_MIN_SCORE &&
+    score9 >= SCRIPT_DETECT_MIN_REF_SCORE &&
+    score6 > score9 * SCRIPT_DETECT_RATIO &&
+    req === "en"
+  ) {
     actual = "bn";
     warnings.push("Detected a 60-cell guideline sheet. Automatically processed as Bengali/Hindi.");
   }

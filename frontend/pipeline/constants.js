@@ -24,6 +24,8 @@ export const BAR_MIN_MARGIN = 40;
 export const ADAPTIVE_WINDOW = 35;
 export const ADAPTIVE_C = 12;
 export const SCRIPT_DETECT_RATIO = 1.3;
+export const SCRIPT_DETECT_MIN_SCORE = 0.0012;
+export const SCRIPT_DETECT_MIN_REF_SCORE = 0.0004;
 
 export const UNITS_PER_EM = 1000;
 export const ASCENT = 800;

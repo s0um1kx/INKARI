@@ -72,6 +72,10 @@ def char_grid(script: str = "bn") -> list[str]:
     return list(BENGALI_CHARS)
 
 
+SCRIPT_DETECT_MIN_SCORE = 0.0012
+SCRIPT_DETECT_MIN_REF_SCORE = 0.0004
+
+
 def detect_sheet_script(sheet_img: Image.Image, requested_script: str = "bn") -> tuple[str, list[str]]:
     """Detect whether sheet grid is 9 columns (English 90 cells) or 6 columns (Bengali/Hindi 60 cells)."""
     import numpy as np
@@ -96,10 +100,20 @@ def detect_sheet_script(sheet_img: Image.Image, requested_script: str = "bn") ->
     warnings = []
     actual_script = req
 
-    if score9 > score6 * 1.3 and req in ("bn", "hi"):
+    if (
+        score9 >= SCRIPT_DETECT_MIN_SCORE
+        and score6 >= SCRIPT_DETECT_MIN_REF_SCORE
+        and score9 > score6 * 1.3
+        and req in ("bn", "hi")
+    ):
         actual_script = "en"
         warnings.append("Detected an English (90-cell) guideline sheet. Automatically processed as English.")
-    elif score6 > score9 * 1.3 and req == "en":
+    elif (
+        score6 >= SCRIPT_DETECT_MIN_SCORE
+        and score9 >= SCRIPT_DETECT_MIN_REF_SCORE
+        and score6 > score9 * 1.3
+        and req == "en"
+    ):
         actual_script = "bn"
         warnings.append("Detected a 60-cell guideline sheet. Automatically processed as Bengali/Hindi.")
 
