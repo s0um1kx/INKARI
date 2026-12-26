@@ -89,7 +89,7 @@
   --btn-sketch-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 184 56' preserveAspectRatio='none' fill='none'%3E%3Cpath d='M 164 13.5 C 148 4.2, 96 2.8, 42 5.4 C 13 6.8, 3.2 18.2, 4.8 31.8 C 6.4 45.2, 24 53.2, 62 52.6 C 110 51.8, 158 51.2, 174 37.5 C 184 28.8, 179 13.2, 156 8.2 C 139 4.5, 118 5.2, 102 8.0' stroke='%23000' stroke-width='1.55' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
   --btn-sketch-mask-bold: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 184 56' preserveAspectRatio='none' fill='none'%3E%3Cpath d='M 164 13.5 C 148 4.2, 96 2.8, 42 5.4 C 13 6.8, 3.2 18.2, 4.8 31.8 C 6.4 45.2, 24 53.2, 62 52.6 C 110 51.8, 158 51.2, 174 37.5 C 184 28.8, 179 13.2, 156 8.2 C 139 4.5, 118 5.2, 102 8.0' stroke='%23000' stroke-width='2.15' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
   --btn-sketch-mask-wide: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 44' preserveAspectRatio='none' fill='none'%3E%3Cpath d='M 298 10.2 C 272 2.8, 176 2.2, 54 4.4 C 18 5.1, 3.6 14.0, 4.8 24.4 C 6.0 34.8, 22 40.8, 66 40.4 C 164 39.6, 266 41.2, 298 33.4 C 316.5 28.9, 317.2 14.0, 291 8.2 C 266 2.6, 232 4.6, 204 7.0' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
-  --btn-sketch-mask-wide-bold: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 44' preserveAspectRatio='none' fill='none'%3E%3Cpath d='M 298 10.2 C 272 2.8, 176 2.2, 54 4.4 C 18 5.1, 3.6 14.0, 4.8 24.4 C 6.0 34.8, 22 40.8, 66 40.4 C 164 39.6, 266 41.2, 298 33.4 C 316.5 28.9, 317.2 14.0, 291 8.2 C 266 2.6, 232 4.6, 204 7.0' stroke='%23000' stroke-width='2.0' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  --btn-sketch-fill-wide: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 44' preserveAspectRatio='none'%3E%3Cpath d='M 296 6.8 C 264 2.0, 168 2.2, 54 4.0 C 17 4.6, 3.8 12.2, 4.6 23.6 C 5.4 35.0, 21 41.0, 64 40.8 C 164 40.4, 266 41.2, 297 34.4 C 316.2 30.0, 317.0 10.6, 296 6.8 Z' fill='%23000'/%3E%3C/svg%3E");
 
   --shadow-card: 0 24px 60px rgba(0, 0, 0, 0.06);
   --shadow-tile: 0 12px 28px rgba(0, 0, 0, 0.08);
@@ -434,9 +434,40 @@ code {
   opacity: 1;
 }
 
+.btn-primary.btn-full {
+  isolation: isolate;
+  color: var(--cta-fg);
+}
+
+.btn-primary.btn-full > * {
+  position: relative;
+  z-index: 1;
+}
+
 .btn-primary.btn-full::before {
-  mask-image: var(--btn-sketch-mask-wide-bold);
-  -webkit-mask-image: var(--btn-sketch-mask-wide-bold);
+  z-index: -1;
+  background-color: var(--cta-bg);
+  mask: var(--btn-sketch-fill-wide) center / 100% 100% no-repeat;
+  -webkit-mask: var(--btn-sketch-fill-wide) center / 100% 100% no-repeat;
+  opacity: 1;
+  transition: background-color var(--duration) var(--ease-out);
+}
+
+.btn-primary.btn-full:hover:not(:disabled) {
+  color: var(--cta-fg);
+}
+
+.btn-primary.btn-full:hover:not(:disabled)::before {
+  background-color: var(--cta-hover);
+}
+
+.btn-primary.btn-full:disabled {
+  color: var(--muted);
+  opacity: 0.72;
+}
+
+.btn-primary.btn-full:disabled::before {
+  background-color: var(--surface-soft);
 }
 
 .btn-primary:hover:not(:disabled) {
@@ -1301,10 +1332,21 @@ code {
 }
 
 .workbench-script-picker {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 6px;
-  margin-bottom: 24px;
+  display: inline-flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border-radius: var(--radius-pill);
+  background: var(--surface-soft);
+  border: 1px solid var(--line);
+  max-width: 100%;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.workbench-script-picker::-webkit-scrollbar {
+  display: none;
 }
 
 .sheet-script-pill {
@@ -1334,26 +1376,29 @@ code {
 }
 
 .workbench-script-pill {
-  height: 34px;
-  padding: 0 14px;
+  height: 30px;
+  padding: 0 11px;
+  flex-shrink: 0;
   border-radius: var(--radius-pill);
-  border: 1px solid var(--line);
-  background: var(--surface-soft);
-  color: var(--fg);
-  font-size: 12.5px;
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  font-size: 12px;
   font-weight: 500;
   cursor: pointer;
-  transition: background-color var(--duration) var(--ease-out), color var(--duration) var(--ease-out), border-color var(--duration) var(--ease-out);
+  transition: background-color var(--duration) var(--ease-out),
+              color var(--duration) var(--ease-out),
+              box-shadow var(--duration) var(--ease-out);
 }
 
 .workbench-script-pill:hover {
-  border-color: var(--line-strong);
+  color: var(--fg);
 }
 
 .workbench-script-pill.active {
-  background: var(--fg);
-  color: var(--fg-invert);
-  border-color: var(--fg);
+  background: var(--surface);
+  color: var(--fg);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
 }
 
 .sheet-criteria-card {
@@ -1431,8 +1476,8 @@ code {
 
 .atelier-action-row .btn-primary::before {
   background-color: var(--cta-bg);
-  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 44' preserveAspectRatio='none'%3E%3Cpath d='M 296 6.8 C 264 2.0, 168 2.2, 54 4.0 C 17 4.6, 3.8 12.2, 4.6 23.6 C 5.4 35.0, 21 41.0, 64 40.8 C 164 40.4, 266 41.2, 297 34.4 C 316.2 30.0, 317.0 10.6, 296 6.8 Z' fill='%23000'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
-  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 320 44' preserveAspectRatio='none'%3E%3Cpath d='M 296 6.8 C 264 2.0, 168 2.2, 54 4.0 C 17 4.6, 3.8 12.2, 4.6 23.6 C 5.4 35.0, 21 41.0, 64 40.8 C 164 40.4, 266 41.2, 297 34.4 C 316.2 30.0, 317.0 10.6, 296 6.8 Z' fill='%23000'/%3E%3C/svg%3E") center / 100% 100% no-repeat;
+  mask: var(--btn-sketch-fill-wide) center / 100% 100% no-repeat;
+  -webkit-mask: var(--btn-sketch-fill-wide) center / 100% 100% no-repeat;
   opacity: 1;
   transition: background-color var(--duration) var(--ease-out);
 }
@@ -1468,7 +1513,9 @@ code {
   display: grid;
   grid-template-columns: 380px minmax(0, 1fr);
   gap: 24px;
-  align-items: start;
+  align-items: stretch;
+  max-width: 1080px;
+  margin: 0 auto;
 }
 
 .workbench-deck {
@@ -1480,10 +1527,9 @@ code {
 
 .deck-cell {
   padding: 24px;
-  border-radius: var(--radius-card);
+  border-radius: 24px;
   background: var(--surface);
-  border: 1px solid var(--line-soft);
-  box-shadow: var(--shadow-card);
+  border: 1px solid var(--line);
 }
 
 .card-head {
@@ -1539,12 +1585,6 @@ code {
 
 .workbench-script-picker {
   margin-bottom: 0;
-}
-
-.workbench-script-pill {
-  height: 30px;
-  padding: 0 11px;
-  font-size: 12px;
 }
 
 .workbench-dropzone {
@@ -1733,10 +1773,9 @@ code {
 /* Right Workbench Stage */
 .workbench-stage {
   background: var(--surface);
-  border: 1px solid var(--line-soft);
-  border-radius: var(--radius-panel);
-  box-shadow: var(--shadow-card);
-  min-height: 540px;
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  min-height: 492px;
   display: flex;
   flex-direction: column;
   overflow: hidden;
@@ -1750,33 +1789,33 @@ code {
   align-items: center;
   justify-content: center;
   text-align: center;
-  padding: 64px 32px;
+  padding: 56px 32px;
 }
 
 .standby-sample {
-  font-size: 42px;
-  line-height: 1.2;
-  color: var(--sheet-ink);
-  background: var(--sheet-tint);
-  padding: 20px 28px;
-  border-radius: var(--radius-card);
-  margin-bottom: 24px;
+  font-size: 48px;
+  line-height: 1.15;
+  letter-spacing: 0.08em;
+  color: var(--fg);
+  opacity: 0.34;
+  margin-bottom: 20px;
+  user-select: none;
 }
 
 .standby-title {
-  font-size: 28px;
+  font-size: 26px;
   font-weight: 550;
-  letter-spacing: -0.03em;
-  line-height: 1.1;
-  margin-bottom: 10px;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+  margin-bottom: 8px;
 }
 
 .standby-desc {
   font-size: 13.5px;
   line-height: 1.5;
   color: var(--muted);
-  max-width: 36ch;
-  margin-bottom: 24px;
+  max-width: 34ch;
+  margin-bottom: 22px;
 }
 
 .processing-skeleton {
@@ -2374,7 +2413,8 @@ code {
 
 @media (prefers-color-scheme: dark) {
   .studio-stage-tab.active,
-  .sheet-script-pill.active {
+  .sheet-script-pill.active,
+  .workbench-script-pill.active {
     background: #2A2A2A;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.45);
   }

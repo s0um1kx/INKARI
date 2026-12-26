@@ -161,9 +161,30 @@ function initInkariApp() {
     'ा', 'ि', 'ी', 'ु', 'ू', 'ृ', 'े', 'ै', 'ो', 'ौ'
   ];
 
-  const LATIN_STUDIO_GLYPHS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789.,!?\'"()-:;@#$%&*+=/'.split('');
+  const LATIN_STUDIO_GLYPHS = Array.from(SCRIPTS.en.glyphs);
   const TAMIL_STUDIO_GLYPHS = Array.from('அஆஇஈஉஊஎஏஐஒஓஔஃகஙசஞடணதநபமயரலவழளறனஜஶஷஸஹாிீுூெேைொோௌ்௦௧௨௩௪௫௬௭௮௯');
   const TELUGU_STUDIO_GLYPHS = Array.from('అఆఇఈఉఊఋౠఎఏఐఒఓఔంఃఁకఖగఘఙచఛజఝఞటఠడఢణతథదధనపఫబభమయరలవశషసహళఱాిీుూృౄెేైొోౌ్');
+
+  const DEMO_FONTS = {
+    en: {
+      file: 'inkari.otf',
+      family: 'INKARI',
+      font: "'INKARI', 'Kalam', cursive",
+      text: 'The quick brown fox jumps over the lazy dog. 12345'
+    },
+    bn: {
+      file: 'inkari-bengali.otf',
+      family: 'INKARI Bangla',
+      font: "'INKARI Bangla', 'Tiro Bangla', serif",
+      text: 'আমার বাংলা ভাষা ও নিজের হাতের লেখা। INKARI দিয়ে তৈরি আপনার নিজস্ব বাংলা ফন্ট।'
+    },
+    hi: {
+      file: 'inkari-hindi.otf',
+      family: 'INKARI Hindi',
+      font: "'INKARI Hindi', 'Tiro Devanagari Hindi', 'Kalam', serif",
+      text: 'नमस्ते, अपने हाथ की लिखाई को डिजिटल फॉन्ट में बदलें। १२३४५'
+    }
+  };
 
   // --- 2. State ---
   let currentScript = 'en';
@@ -174,6 +195,7 @@ function initInkariApp() {
   let activeFontBlobUrl = null;
   let remoteShareId = null;
   let currentLoadedFontFamily = null;
+  let isDemoFont = false;
   let skippedBlankGlyphs = new Set();
   let toastTimer = null;
 
@@ -254,6 +276,7 @@ function initInkariApp() {
   const stepResult = $('#step-result');
   const downloadFontLink = $('#download-font');
   const btnShareFont = $('#btn-share-font');
+  const resultStatusLabel = $('#result-status-label');
   const previewText = $('#preview-text');
   const previewSize = $('#preview-size');
   const studioSizeVal = $('#studio-size-val');
@@ -486,9 +509,62 @@ function initInkariApp() {
     const matrixDrawerTitle = $('#matrix-drawer-title');
     if (matrixDrawerTitle && s.matrixTitle) matrixDrawerTitle.textContent = s.matrixTitle;
 
+    if (studioLoadDemoBtn) {
+      studioLoadDemoBtn.hidden = !DEMO_FONTS[key];
+    }
+
+    if (isDemoFont) {
+      if (DEMO_FONTS[key]) {
+        applyDemoFont(key, false);
+      } else {
+        isDemoFont = false;
+        currentLoadedFontFamily = null;
+        if (stepResult) stepResult.hidden = true;
+        if (studioEmptyState) studioEmptyState.hidden = false;
+        if (btnShareFont) btnShareFont.hidden = false;
+        if (resultStatusLabel) resultStatusLabel.textContent = 'Ready to install';
+        showToast(`Sample preview is available for English, Bengali, and Hindi. Upload a filled ${s.name} sheet to preview.`);
+      }
+    }
+
     populateCharacterMatrix(key);
     renderStudioGlyphMatrix();
     updateSpecimenDeck(key);
+  }
+
+  function applyDemoFont(scriptKey, announce = true) {
+    const demo = DEMO_FONTS[scriptKey];
+    if (!demo) return;
+    isDemoFont = true;
+    activeUploadId = null;
+    remoteShareId = null;
+    activeFontBytes = null;
+    activeFontFormat = 'otf';
+    if (activeFontBlobUrl) {
+      URL.revokeObjectURL(activeFontBlobUrl);
+      activeFontBlobUrl = null;
+    }
+    skippedBlankGlyphs.clear();
+    if (previewNote) previewNote.hidden = true;
+    if (studioEmptyState) studioEmptyState.hidden = true;
+    if (studioProcessingState) studioProcessingState.hidden = true;
+    if (stepResult) stepResult.hidden = false;
+    if (resultStatusLabel) resultStatusLabel.textContent = 'Sample font';
+    if (btnShareFont) btnShareFont.hidden = true;
+    if (downloadFontLink) {
+      downloadFontLink.textContent = 'Download sample (.otf)';
+      downloadFontLink.href = demo.file;
+      downloadFontLink.setAttribute('download', demo.file);
+    }
+    if (previewText) {
+      previewText.style.fontFamily = demo.font;
+      previewText.value = demo.text;
+    }
+    currentLoadedFontFamily = demo.family;
+    renderStudioGlyphMatrix();
+    if (announce) {
+      showToast(`${SCRIPTS[scriptKey].name} sample font loaded.`);
+    }
   }
 
   function setStudioStage(stage) {
@@ -1009,11 +1085,15 @@ function initInkariApp() {
     activeUploadId = id;
     remoteShareId = id;
     activeFontBytes = null;
+    activeFontFormat = 'ttf';
+    isDemoFont = false;
     switchView('studio', false);
     setStudioStage('workbench');
     if (studioEmptyState) studioEmptyState.hidden = true;
     if (studioProcessingState) studioProcessingState.hidden = true;
     if (stepResult) stepResult.hidden = false;
+    if (resultStatusLabel) resultStatusLabel.textContent = 'Ready to install';
+    if (btnShareFont) btnShareFont.hidden = false;
     const apiBase = getApiBase();
     if (downloadFontLink) {
       downloadFontLink.href = `${apiBase}/download-font/${id}`;
@@ -1163,6 +1243,9 @@ function initInkariApp() {
         activeFontFormat = genData.format || 'ttf';
         remoteShareId = null;
         activeUploadId = null;
+        isDemoFont = false;
+        if (resultStatusLabel) resultStatusLabel.textContent = 'Ready to install';
+        if (btnShareFont) btnShareFont.hidden = false;
         const blob = new Blob([activeFontBytes], { type: genData.mimeType || 'font/ttf' });
         activeFontBlobUrl = URL.createObjectURL(blob);
         skippedBlankGlyphs = new Set(genData.skippedBlank || []);
@@ -1231,10 +1314,17 @@ function initInkariApp() {
         }
       }
       const family = currentLoadedFontFamily || (id ? `INKARI-${id}` : 'INKARI-Personal');
-      const fmtHint = activeFontFormat === 'otf' ? 'opentype' : 'truetype';
-      const fontUrl = id
-        ? `${window.location.origin}/download-font/${id}`
-        : `${window.location.origin}/download-font/demo`;
+      const demo = isDemoFont ? DEMO_FONTS[currentScript] : null;
+      const fmtHint = (demo ? 'otf' : activeFontFormat) === 'otf' ? 'opentype' : 'truetype';
+      const fontUrl = demo
+        ? `${window.location.origin}/${demo.file}`
+        : id
+          ? `${window.location.origin}/download-font/${id}`
+          : '';
+      if (!fontUrl) {
+        showToast('Compile or share a font first to get a @font-face URL.');
+        return;
+      }
       const fallback = (SCRIPTS[currentScript]?.font || "'Tiro Bangla', serif").replace(/^'INKARI[^']*',\s*/, '');
       const snippet = `/* INKARI Handwriting Web Font */\n@font-face {\n  font-family: "${family}";\n  src: url("${fontUrl}") format("${fmtHint}");\n  font-display: swap;\n}\n\nbody, .handwriting {\n  font-family: "${family}", ${fallback};\n}`;
 
@@ -1292,44 +1382,11 @@ function initInkariApp() {
   // Demo font loader
   if (studioLoadDemoBtn) {
     studioLoadDemoBtn.addEventListener('click', () => {
-      if (currentScript === 'ta' || currentScript === 'te') {
-        showToast(`Demo handwriting font is available for English, Bengali, and Hindi. Upload a filled ${SCRIPTS[currentScript].name} sheet to test it.`);
+      if (!DEMO_FONTS[currentScript]) {
+        showToast(`Sample preview is available for English, Bengali, and Hindi. Upload a filled ${SCRIPTS[currentScript].name} sheet to preview.`);
         return;
       }
-      if (studioEmptyState) studioEmptyState.hidden = true;
-      if (studioProcessingState) studioProcessingState.hidden = true;
-      if (stepResult) stepResult.hidden = false;
-      skippedBlankGlyphs.clear();
-      if (downloadFontLink) {
-        downloadFontLink.textContent = 'Download font (.otf)';
-        if (currentScript === 'en') {
-          downloadFontLink.href = 'inkari.otf';
-          downloadFontLink.setAttribute('download', 'inkari.otf');
-        } else if (currentScript === 'hi') {
-          downloadFontLink.href = 'inkari-hindi.otf';
-          downloadFontLink.setAttribute('download', 'inkari-hindi.otf');
-        } else {
-          downloadFontLink.href = 'inkari-bengali.otf';
-          downloadFontLink.setAttribute('download', 'inkari-bengali.otf');
-        }
-      }
-      if (previewText) {
-        if (currentScript === 'en') {
-          previewText.style.fontFamily = "'INKARI', 'Kalam', cursive";
-          previewText.value = 'The quick brown fox jumps over the lazy dog. 12345';
-          currentLoadedFontFamily = 'INKARI';
-        } else if (currentScript === 'hi') {
-          previewText.style.fontFamily = "'INKARI Hindi', 'Tiro Devanagari Hindi', 'Kalam', serif";
-          previewText.value = 'नमस्ते, अपने हाथ की लिखाई को डिजिटल फॉन्ट में बदलें। १२३४५';
-          currentLoadedFontFamily = 'INKARI Hindi';
-        } else {
-          previewText.style.fontFamily = "'INKARI Bangla', 'Tiro Bangla', serif";
-          previewText.value = 'আমার বাংলা ভাষা ও নিজের হাতের লেখা। INKARI দিয়ে তৈরি আপনার নিজস্ব বাংলা ফন্ট।';
-          currentLoadedFontFamily = 'INKARI Bangla';
-        }
-      }
-      renderStudioGlyphMatrix();
-      showToast('Demo handwriting font loaded in tester.');
+      applyDemoFont(currentScript, true);
     });
   }
 

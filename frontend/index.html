@@ -22,7 +22,7 @@
   <meta name="theme-color" content="#FAFAFA" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#0D0D0D" media="(prefers-color-scheme: dark)" />
 
-  <link rel="stylesheet" href="style.css?v=8.13" />
+  <link rel="stylesheet" href="style.css?v=8.15" />
 </head>
 <body>
 
@@ -298,10 +298,10 @@
                 <div class="hw standby-sample" aria-hidden="true">অ अ Aa</div>
                 <h3 class="standby-title">Your font canvas</h3>
                 <p class="standby-desc">
-                  Upload your filled sheet to compile it here so you can type and inspect every character.
+                  Upload your filled sheet to type and inspect every character here.
                 </p>
                 <button type="button" class="btn btn-outline" id="studio-load-demo-btn">
-                  Test with demo handwriting
+                  Preview sample font
                 </button>
               </div>
 
@@ -322,7 +322,7 @@
                   <div>
                     <span class="status-badge">
                       <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12" /></svg>
-                      Ready to install
+                      <span id="result-status-label">Ready to install</span>
                     </span>
                     <h3 class="result-title">Live preview</h3>
                   </div>
@@ -493,6 +493,6 @@
   <!-- Toast Notification -->
   <div id="toast" class="toast-pill" role="status" aria-live="polite" hidden></div>
 
-  <script type="module" src="script.js?v=8.0"></script>
+  <script type="module" src="script.js?v=8.1"></script>
 </body>
 </html>
