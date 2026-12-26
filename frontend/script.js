@@ -1557,6 +1557,37 @@ function initInkariApp() {
   }
 
   // --- 6. Initial Page Boot ---
+  function initThemeFavicon() {
+    if (typeof window.matchMedia !== 'function') return;
+    const templates = Array.from(document.querySelectorAll('link[rel="icon"][media]')).map((el) => ({
+      scheme: el.getAttribute('media').includes('dark') ? 'dark' : 'light',
+      type: el.getAttribute('type'),
+      sizes: el.getAttribute('sizes'),
+      href: el.getAttribute('href'),
+    }));
+    if (!templates.length) return;
+    // Recreate matching icon links without media so browsers repaint live on theme switch.
+    const apply = (isDark) => {
+      const scheme = isDark ? 'dark' : 'light';
+      document.querySelectorAll('link[rel~="icon"]').forEach((el) => el.remove());
+      for (const spec of templates) {
+        if (spec.scheme !== scheme) continue;
+        const link = document.createElement('link');
+        link.rel = 'icon';
+        if (spec.type) link.type = spec.type;
+        if (spec.sizes) link.sizes = spec.sizes;
+        link.href = spec.href;
+        document.head.appendChild(link);
+      }
+    };
+    const darkQuery = window.matchMedia('(prefers-color-scheme: dark)');
+    apply(darkQuery.matches);
+    if (typeof darkQuery.addEventListener === 'function') {
+      darkQuery.addEventListener('change', (e) => apply(e.matches));
+    }
+  }
+
+  initThemeFavicon();
   initLandingArtifacts();
   setScript('en');
   setStudioStage('sheet');
